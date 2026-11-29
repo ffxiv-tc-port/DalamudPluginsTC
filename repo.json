@@ -116,7 +116,7 @@
     "Author": "Det",
     "Name": "AutoHook",
     "InternalName": "AutoHook",
-    "AssemblyVersion": "7.30.0.22",
+    "AssemblyVersion": "7.30.0.23",
     "Description": "自動釣魚：依咬鉤型態與等待時間自動提鉤，並可用預設為每種魚、每種釣餌設定釣法。\n- 自動拋竿、以小釣大、換釣餌，自動施放釣魚技能與使用道具\n- 自動刺魚：依魚的尺寸與速度出手\n- 出海垂釣：上船後整趟自動拋竿、換預設與釣餌；每趟手動開始，走到船邊需搭配 vnavmesh\n- 「天氣與時段」分頁：顯示各種魚的天氣與時間條件，只顯示、不會自動開始或停止釣魚\n- 社群預設：取得其他玩家分享的預設，也能匯出自己的\n- 釣到稀有魚時請塔塔露出聲提醒（需搭配 TataruPraise）",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoHook",
@@ -144,10 +144,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoHook.png",
     "Punchline": "自動拋竿、提鉤與刺魚，可為每種魚設定釣法。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/804411037",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/804411037",
-    "Changelog": "- 宇宙探索釣魚：要湊幾種不同魚的任務，咬鉤可能是還沒釣到的魚種就照提；還有不需要魚影的魚沒釣到時，放滿謙遜之餌沒出魚影也不收竿（預設開，設定頁可關）",
-    "LastUpdate": 1795867305
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286601",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286601",
+    "Changelog": "- 宇宙探索釣魚：任務時間快到、已讀到剩不到 10 秒之後計時列消失，改成當作時間到不再拋竿（原本會在時間到那一刻又拋一竿、放撒餌）",
+    "LastUpdate": 1795954580
   },
   {
     "Author": "кайт машина (Puni.sh)",
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.88",
+    "AssemblyVersion": "7.30.0.89",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/805406485",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/805406485",
-    "Changelog": "- AI：詠唱技能因為腳下危險被暫緩時，不再同時擋住移動（原本會站著不動、技能也放不出來）\n- 創造機構阿尼德羅學院 克察爾科亞特爾：AI 去吃電球改成先以約 8 秒（電球連線到首領）為期限早點動身，還沒被吃的球到被吸走前仍會去吃\n- 創造機構阿尼德羅學院 克察爾科亞特爾：吃電球的 AI 提示改用電球真正被首領吸走的時間，不再整段把詠唱技能卡住\n- 水晶塔 暗之世界補上首領之間整段路的障礙物圖；地下靈殿塔姆・塔拉墓園、創造機構阿尼德羅學院、暗之世界原有的圖補上錄影裡站過卻被當成牆的幾格：AI 尋路會避開牆、不再卡在站得到的地方\n- 神兵要塞帝國南方堡 莉維亞：「魔導電漿」增幅版（讀條後連打 3 下全體傷害）補上全體傷害預告，WrathCombo 的自動減傷與補血會照時機處理\n- 新增死化奇美拉討伐戰模組：雷電咆哮標成甜甜圈（貼近王反而安全）、嘈雜的噪音出現後就標出它約 4.7 秒後爆開的範圍，吐息、蠍尾、寒冰眼照讀條畫\n- 水晶塔 暗之世界：安格拉・曼紐戰的「凶眼注目」（絕惡之魔的 3.7 秒讀條）標為全體傷害，戰鬥循環可以先開減傷\n- 水晶塔 暗之世界：地獄三頭犬「閃電」（沒有讀條也沒有標記，落在隨機一人腳下）改為照時間預測，判定前約 3 秒提示全員散開 8 碼\n- 水晶塔 暗之世界：暗黑之雲「潛地式波動砲」追擊範圍改成實際大小（追擊半徑 3、第一下半徑 8，原本一律畫成半徑 10），並改為追滿 17 下（原本 10 下，後段不再提示）",
-    "LastUpdate": 1795887201,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286947",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286947",
+    "Changelog": "- 水晶塔 暗之世界 安格拉・曼紐：「100級火光」改成以頭上有標記的人為圓心的 12 碼散開提示（原本把範圍畫在首領附近的固定點，那裡實際打不到人）",
+    "LastUpdate": 1795954655,
     "CategoryTags": [
       "Jobs"
     ]
