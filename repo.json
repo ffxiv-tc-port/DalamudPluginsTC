@@ -644,7 +644,7 @@
     "Author": "53m1k0l0n/Gidedin (Puni.sh)",
     "Name": "LazyLoot",
     "InternalName": "LazyLoot",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "以指令執行擲骰，支援 need | needonly | greed | pass | passall 等各種參數。\n可設定聊天與跳出訊息輸出，以及擲骰延遲。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LazyLoot",
@@ -670,10 +670,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LazyLoot.png",
     "Punchline": "打怪但懶得選骰的擲骰插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/762743320",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/762743320",
-    "Changelog": "- 每擲一件戰利品就在記錄檔寫一行（物品、格號、擲骰狀態、選擇的選項），方便對照 7.3 的擲骰行為\n- 自動擲骰開著時，聊天訊息先看類別再比對文字，不再每一則都整則轉碼",
-    "LastUpdate": 1794993790
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812168718",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812168718",
+    "Changelog": "- 擲骰名單：每件戰利品列出誰已擲骰、誰還沒看到擲骰（或已放棄），貼在擲骰視窗旁；視窗沒開時戰利品卡住才浮出小視窗（/lazy rolls 可立刻叫出）",
+    "LastUpdate": 1796033760
   },
   {
     "Author": "NightmareXIV",
