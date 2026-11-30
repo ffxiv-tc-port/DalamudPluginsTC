@@ -1444,7 +1444,7 @@
     "Author": "liza, qstxiv, & various contributors",
     "Name": "Questionable",
     "InternalName": "Questionable",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "自動跑任務的插件：按下開始後依序導航到任務目標，處理對話、互動與戰鬥，隨時可停止。\n- 支援主線與支線任務、部分友好部族任務與採集類任務\n- 需搭配 vnavmesh、Lifestream、TextAdvance，以及一款戰鬥插件（BossModReborn 等）\n- 友好部族日常：一次排多個任務時先做最近的目標，排入的任務全部交完就停下\n- 自動接續（預設關）：沒有任務可做時繼續等下一個任務\n- 走到需要手動處理的步驟會停下並提示，可搭配 NotificationMaster 跳系統通知、TataruPraise 出聲提醒\n- 指令 /qst 開啟任務視窗，/qst start、/qst stop 開始與停止",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Questionable",
@@ -1468,10 +1468,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Questionable.png",
     "Punchline": "自動導航並完成主線、支線等任務。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646294",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646294",
-    "Changelog": "- 7.35 任務路線預先同步上游：Yok Huy 友好部族、The White Wanderer、Hildibrand 支線、Pilgrimage of Light（7.35 開放後才會用到）\n- 白魔法師職業任務「角尊的寶貝」路線同步上游：第 4 段先走到中繼點再前往下一站，進單人任務前離得遠會先傳送",
-    "LastUpdate": 1796042543
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812733924",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812733924",
+    "Changelog": "- 設定新增「下一步在別張地圖時，自動傳送到最近的乙太之光」開關（預設開）\n- 任務路線同步上游：Yok Huy 友好部族日常「Worth Their Salt」改靠自動傳送前往委託人（7.35 開放後才會用到）\n- 自動任務：下一步的目標在別張地圖時，自動傳送到那張地圖離目標最近、已開啟的乙太之光",
+    "LastUpdate": 1796044047
   },
   {
     "Author": "NightmareXIV",
@@ -1857,7 +1857,7 @@
     "Author": "alydev",
     "Name": "GatheringPathRenderer",
     "InternalName": "GatheringPathRenderer",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "[Questionable 開發用插件]：使用 Pictomancy 繪製採集點路徑，供路徑資料編輯者使用。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Questionable",
@@ -1878,10 +1878,10 @@
     "LoadPriority": 0,
     "Punchline": "[Questionable 開發用] 繪製採集路徑點",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646312",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646312",
-    "LastUpdate": 1796042543,
-    "Changelog": "- 7.35 任務路線預先同步上游：Yok Huy 友好部族、The White Wanderer、Hildibrand 支線、Pilgrimage of Light（7.35 開放後才會用到）\n- 白魔法師職業任務「角尊的寶貝」路線同步上游：第 4 段先走到中繼點再前往下一站，進單人任務前離得遠會先傳送"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812733923",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812733923",
+    "LastUpdate": 1796044047,
+    "Changelog": "- 設定新增「下一步在別張地圖時，自動傳送到最近的乙太之光」開關（預設開）\n- 任務路線同步上游：Yok Huy 友好部族日常「Worth Their Salt」改靠自動傳送前往委託人（7.35 開放後才會用到）\n- 自動任務：下一步的目標在別張地圖時，自動傳送到那張地圖離目標最近、已開啟的乙太之光"
   },
   {
     "Author": "WildWolf",
