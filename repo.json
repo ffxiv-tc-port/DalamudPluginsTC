@@ -2174,7 +2174,7 @@
     "Author": "MidoriKami",
     "Name": "Mappy",
     "InternalName": "Mappy",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "以獨立視窗取代遊戲內建的地圖，按地圖鍵開啟的就是它。輸入 /mappy 開啟設定。\n\n- 地圖視窗可縮放、鎖定、淡出，每種圖示可個別設定是否顯示、大小與顏色\n- 搜尋地圖、乙太之光與興趣點；任務、F.A.T.E.、旗標紀錄各有清單視窗，點一下就置中地圖\n- 好友與公會成員分色顯示；新月島與博茲雅的緊急遭遇戰顯示階段、剩餘時間與參加人數\n- 右鍵「移動到這裡」、點都市傳送網標記傳送（需搭配 Lifestream）\n- 在地圖上畫出 vnavmesh 正在走的路線（需搭配 vnavmesh）\n- 其他插件可以把標記與路線畫到這張地圖上",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Mappy",
@@ -2197,10 +2197,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Mappy.png",
     "Punchline": "取代遊戲內建地圖，可自訂圖示並加上搜尋與清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812158256",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812158256",
-    "LastUpdate": 1796033527,
-    "Changelog": "- 地圖搜尋：乙太之光結果直接顯示是否已開啟、傳送費與距離，旁邊加傳送按鈕"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812231763",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812231763",
+    "LastUpdate": 1796034888,
+    "Changelog": "- 跟隨玩家時拖曳地圖，改成只是暫時離開跟隨：放開後角色一移動，地圖就平滑移回角色（可改成閒置幾秒後／地圖失去焦點時，或在設定裡關掉回到原本「一拖就關掉跟隨」）\n- 地圖畫面空白時在中間寫出原因：「這個區域沒有地圖」「正在載入地圖…」「地圖圖片讀取失敗（詳情見記錄檔）」，不再只是一片黑分不出狀況\n- 隱藏視窗邊框時，地圖左上角多一張地點卡：灰色小字是上層地名、下面一行是目前所在的區域；放不下時截斷，滑鼠移上去看完整地點\n- 地圖工具列改成頂部置中的圓角浮動卡片，分成導覽／視角／工具／設定四組，滑鼠離開地圖一秒後淡出；座標改成底部小卡，點角色座標就能複製（Shift＋點擊連地圖名一起複製）\n- 地圖工具列加「標記篩選」按鈕：不用開設定頁，就能暫時關掉某個插件放的標記或路線；有來源被關掉時按鈕右上角亮一個藍點\n- 地圖上同一點有好幾個標記時，滑鼠移上去改成一張整理好的懸停卡：依旗標、任務、插件標記、路線、傳送、連結的順序排，最多 4 列，其餘寫「還有 N 個標記在這裡」\n- 地圖工具列與座標列的高度改成跟著字級放大：預設字型改大時，按鈕不再擠出工具列、座標文字下緣不再被切掉"
   },
   {
     "Author": "MidoriKami",
