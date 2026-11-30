@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.89",
+    "AssemblyVersion": "7.30.0.90",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286947",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/808286947",
-    "Changelog": "- 水晶塔 暗之世界 安格拉・曼紐：「100級火光」改成以頭上有標記的人為圓心的 12 碼散開提示（原本把範圍畫在首領附近的固定點，那裡實際打不到人）",
-    "LastUpdate": 1795954655,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812475228",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812475228",
+    "Changelog": "- 荒野秘境仙人掌谷 酒桶仙人掌怪：「酒桶散花」召出仙人掌後、還不知道接擊退或直接引爆前，不再把仙人掌範圍當危險區，自動模式先留在場地中央 5 米內，等下一招讀條出來再躲\n- 吟遊詩人自動循環（xan）：靈魂吟唱滿 100 時不再為了等猛者強擊而憋著絕峰箭，除非猛者強擊兩個 GCD 內就好",
+    "LastUpdate": 1796039373,
     "CategoryTags": [
       "Jobs"
     ]
