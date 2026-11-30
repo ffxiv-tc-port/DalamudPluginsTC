@@ -697,6 +697,19 @@ def build_source_archive(source_repo, tag):
         return archive_path
 
 
+COMPAT_MARKER = "【相容性】"
+COMPAT_NOTICE = (COMPAT_MARKER + "台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；"
+                 "請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。")
+
+
+def with_compat_notice(description):
+    """在說明結尾空一行接 COMPAT_NOTICE；已含 COMPAT_MARKER、非字串或空白則原樣回傳（冪等）。"""
+    if not isinstance(description, str) or not description.strip() or COMPAT_MARKER in description:
+        return description
+    nl = "\r\n" if "\r\n" in description else "\n"
+    return description.rstrip() + nl + nl + COMPAT_NOTICE
+
+
 def load_json(path, default):
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
@@ -1044,6 +1057,9 @@ def mirror_one(internal_name, source_repo, state, by_internal, report=None):
             m = re.search(r"\d+\.\d+\.\d+\.\d+", tag)
             if m:
                 entry["AssemblyVersion"] = m.group(0)
+        # manifest 的 Description 不帶提醒，每次鏡像都會蓋回原文，所以在這裡補上。
+        if "Description" in entry:
+            entry["Description"] = with_compat_notice(entry["Description"])
         zip_asset = next(
             (a["name"] for a in assets_to_fetch if a["name"].endswith(".zip")), None
         )
