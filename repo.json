@@ -81,7 +81,7 @@
     "Author": "Herculezz",
     "Name": "AutoDuty",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "7.30.0.15",
+    "AssemblyVersion": "7.30.0.16",
     "Description": "讓角色沿著內建路線自動通過副本：按下開始後才接手，隨時可停止。可用親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。\n- 需搭配 vnavmesh、BossModReborn 與一款戰鬥循環插件（WrathCombo，或 BossModReborn 的自動循環）\n- 自動升等：依等級挑選合適的副本循環練等，可自動換上最佳裝備\n- 排程器：多個副本依序跑，可存成播放清單重複使用\n- 輪次之間可自動修理、精製魔晶石、分解、籌備稀有品繳交，並交給 AutoRetainer 處理僱員\n- 同一場副本死亡達設定次數會自動停下；自己停下時發出通知，可搭配 TataruPraise 語音提醒\n- 指令 /ad 開啟主視窗，/ad start、/ad stop 開始與停止",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoDuty",
@@ -107,10 +107,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoDuty.png",
     "Punchline": "沿著內建路線自動通過副本，戰鬥交給戰鬥插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/794619232",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/794619232",
-    "Changelog": "- 澤梅爾要塞魔導終端：站上去時若有怪在打玩家，先照常閃避、等分隊坦克把怪接走再站著，不再同時吃怪的攻擊和偏屬性水晶",
-    "LastUpdate": 1795674666
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812706399",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812706399",
+    "Changelog": "- 撿寶箱時比對寶箱是否已開（只記紀錄、不改行為）：選到已經開過的寶箱時寫一行紀錄，供日後決定要不要跳過已開的寶箱",
+    "LastUpdate": 1796043554
   },
   {
     "Author": "Det",
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.91",
+    "AssemblyVersion": "7.30.0.92",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646751",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812646751",
-    "Changelog": "- 「技能調整」新增開關「目標被標成「不要打」時取消詠唱」（預設開，行為同前；關閉後不會因為這個原因取消詠唱，包含自己按下的詠唱）\n- 詠唱中目標被副本模組標成「不要打」（例如打了會滅團）時，自動取消詠唱；不受「目標死亡時取消詠唱」開關影響\n- 絕 光暗未來殲滅戰「絕對零度」中場：中間的大冰晶在蓋亞的「碎冰擊」之前打到一半血量以下，AI 就先不再打它（碎冰擊會直接打掉一半）\n- 絕 亞歷山大殲滅戰「時空潛行陣列」：每顆審判結晶出現後畫出 21 米的危險圈，結晶破碎後移除\n- 絕 龍詩戰爭 第五階段「至天之陣：風槍」：俯衝點名的安全點改看第五階段新出現、活著的沙里貝爾（原本可能拿到中場已死的那隻，安全點指錯方向）\n- 設定檔裡某一項的值讀不懂時，只有那一項回到預設，同一頁排在它後面的設定不再一起被清成預設\n- AI 自動移動：任務戰變身（角色扮演）開打前沒有任何目標區時，會走到選中的敵人 3 碼內，讓任務戰可以自動開打\n- AI 自動移動：飛行或潛水中不再自己決定往哪走（地面的尋路判斷在空中不成立；飛行中之前會把方向算成往上或往下衝）\n- 下坐騎：副本模組要求下坐騎時，任務載具這類不會自動下的坐騎也會照樣下；技能被坐騎擋住時的自動下坐騎仍只對一般坐騎\n- 預先加入台服 7.35 Guardian Arkveld 殲滅戰首領模組（7.35 開放後才會生效）\n- 預先加入台服 7.35 Guardian Arkveld 殲滅戰（極）首領模組（7.35 開放後才會生效）\n- 預先加入台服 7.35 The Final Verse（量子版）首領模組（7.35 開放後才會生效）\n- 預先加入台服 7.35 深層迷宮 Pilgrim's Traverse 的 10 個首領模組與各層小怪讀條提示（7.35 開放後才會生效）\n- 預先加入台服 7.35 深層迷宮 Pilgrim's Traverse 的自動攻略支援：認得傳送裝置、銅寶箱、99 樓首領層與變身狀態（7.35 開放後才會生效，其他深層迷宮行為不變）",
-    "LastUpdate": 1796042509,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812707321",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812707321",
+    "Changelog": "- 寶箱已開的兩種判斷並行比對（只記紀錄、不改行為）：開寶箱封包和遊戲的寶箱已開旗標對不上時寫一行紀錄，供日後決定要不要改用旗標",
+    "LastUpdate": 1796043600,
     "CategoryTags": [
       "Jobs"
     ]
