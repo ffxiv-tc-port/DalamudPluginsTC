@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.92",
+    "AssemblyVersion": "7.30.0.93",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812707321",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812707321",
-    "Changelog": "- 寶箱已開的兩種判斷並行比對（只記紀錄、不改行為）：開寶箱封包和遊戲的寶箱已開旗標對不上時寫一行紀錄，供日後決定要不要改用旗標",
-    "LastUpdate": 1796043600,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812783566",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812783566",
+    "Changelog": "- 寶物庫：還沒輪到的曼德拉戰隊成員可供其他插件查詢（新介面「範圍技不可波及的敵人」，給 WrathCombo 自動循環避開；BossMod 自己的行為不變）",
+    "LastUpdate": 1796044947,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 赤魔道士單體進階模式：新增「連擊中途出界時用短兵相接回到近戰」（預設關，在近戰連擊選項底下）：魔回刺或魔交擊斬之後被擠出近戰距離時衝回目標接完連擊，只在 BossMod(Reborn) 明確判定落點安全時才衝\n- 赤魔道士突進版起手：短兵相接因落點危險被跳過（或沒有可用次數）而人不在近戰距離時，輪到魔回刺、交劍等近戰步驟就立刻放棄起手改走一般循環，不再原地空等 4 秒\n- 赤魔道士：58 級以下（還沒學會鼓勵）站著輸出時也會放促進與即刻詠唱，不再只在移動時才放；58 級以上行為不變",
+    "Changelog": "- 自動循環：寶物庫裡範圍技不再波及還沒輪到的曼德拉戰隊（照 BossMod(Reborn) 排的擊殺順序；新設定預設開，在自動循環的「深層迷宮：開打前先問 BossMod(Reborn)」下面）：會波及時改交給單體功能，單體循環裡的範圍技先不放；需要新版 BossModReborn",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812565687",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812565687",
-    "LastUpdate": 1796041044,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812782731",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812782731",
+    "LastUpdate": 1796044889,
     "CategoryTags": [
       "Jobs"
     ]
