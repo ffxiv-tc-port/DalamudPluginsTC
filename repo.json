@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.34",
+    "AssemblyVersion": "7.30.0.35",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/793238890",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/793238890",
-    "Changelog": "- 製作巨集：巨集頁的 CP 合計把「加工連攜（精煉加工路線）」照實際順序算（先加工 18、接上的精煉加工 24），之前順序對調，用了單數次時多算 6 CP\n- 製作模擬：精煉加工只有接在加工後面才多疊一層內靜，和遊戲一致（之前不論前一招是什麼都多算一層，預測的內靜與品質偏高）",
-    "LastUpdate": 1795642609
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812354613",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812354613",
+    "Changelog": "- 專家配方解算器（專精）：高品質／最高品質要加工而改革沒有生效時，先放快速改革\n- 專家配方解算器：堅信開場後先放工匠的絕技，讓接下來加成的高速製作／集中製作不扣耐久（必要品質配方照舊留給坯料加工）\n- 專家配方解算器：內靜 10 層之後遇到高效，掌握／精修需要預留的 CP 少算一組加工，高效更常拿來半價補耐久\n- 專家配方解算器：內靜累積到 10 層之前遇到高效，先用半價補耐久（掌握／精修／巧奪天工），不再把高效花在不耗 CP 的高速製作或工匠的絕技上",
+    "LastUpdate": 1796037148
   },
   {
     "Author": "Herculezz",
