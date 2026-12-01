@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.32",
+    "AssemblyVersion": "7.30.0.33",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 學者輸出循環：連環計放不出去時（目標已有別的學者的連環計、血量低於設定門檻等）不再為它保留吸取能量，乙太超流不會跟著卡住\n- 學者輸出循環：乙太超流快轉好時，吸取能量依手上剩幾層提早開始清（每層多留一個 GCD），不再把乙太超流推遲；設定的秒數改當最低值\n- 學者自動團減：野戰治療陣改放在範圍內隊友最多的隊員腳下，不再固定放自己腳下；4 人以上的隊伍罩不到 3 人就不放，乙太超流留給吸取能量",
+    "Changelog": "- 機工士連擊：過熱期間高熱衝擊波／烈焰彈偶爾一瞬間放不出來時改為稍等，不再混進狙擊彈、熱分裂彈或鑽頭吃掉一層過熱\n- 機工士進階連擊：鑽頭因為要留給野火而暫緩時，整備也跟著等，不再先放出去再落到普通連擊上\n- 機工士連擊：學會狙擊彈之前（25 級以下）不再在獨頭彈之後放整備，避免整備落到分裂彈上白白浪費",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817620917",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817620917",
-    "LastUpdate": 1796132803,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817803261",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817803261",
+    "LastUpdate": 1796135658,
     "CategoryTags": [
       "Jobs"
     ]
