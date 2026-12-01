@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.103",
+    "AssemblyVersion": "7.30.0.104",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818557219",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818557219",
-    "Changelog": "- 萬魔殿 煉淨之獄3（一般）：跟進上游補上不滅者的導枝之後的三平台與橋、半神閃灼、半神超勁風擊退、阿提斯的葉刃連發、塔與生命之果的預告（大場地維持碰撞地板的半徑 20）\n- 萬魔殿 煉淨之獄2（一般）：跟進上游補上乙太方陣格子預測、寄生之旋整段旋轉與寄生傳染的噴氣方向提示（地圖效果對不上時照讀條畫格子）\n- 萬魔殿 煉淨之獄1（一般）：跟進上游補上灼熱射線、紅寶石反射、黃寶石射線、毒池擴散、窮凶極餓跳躍路徑、衝擊與酸性唾液（保留毒液飛濺全隊分攤）\n- 萬魔殿 邊境之獄4（一般）：跟進上游補上換位強襲（劍的扇形／披風的擊退）、地獄穿刺、板畫的噴水擊退與雷電、附魔佩羅涅的塔與爆炸球（保留熔岩板畫全隊分攤）\n- 萬魔殿 邊境之獄3（一般）：跟進上游補上劫火焚天、十字地火五段、前後方亂流、暗之瞳、獄炎之焰、左右翼焚燒、光之炎與小鳥分開拉的提示（保留兩名坦克各自的獄炎炎擊圈）\n- 萬魔殿 邊境之獄1（一般）：跟進上游補上監獄場地切換、冰火侵蝕冷熱格、爆鎖扇區與懲罰連擊擊退（保留照錄影修過的純正神聖分攤與懲罰抽擊扇形）",
-    "LastUpdate": 1796147528,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818586427",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818586427",
+    "Changelog": "- 複製工廠廢墟 9S：俯衝轟炸後的連炸危險段往回多留 1.5 碼，AI 不再貼著下一下炸點的邊緣站\n- 複製工廠廢墟 恩格斯：換場後的碾輪夾擊（左右手 11.7 秒讀條）畫出範圍，放熱攻擊（連續 3 次全體傷害、沒有讀條）補上預告\n- 複製工廠廢墟 路上小怪 中型多腳那群：小型飛行體放出的能量球（直線慢飄、碰到就爆）畫出前方範圍，AI 會繞開\n- 複製工廠廢墟 路上小怪 飛行裝置：追蹤飛彈轟炸（連線後從飛行裝置往被連線者方向連炸 7 下）改成連線時就標出整道、開炸後預告後面每一下，周邊飛彈轟炸補上全體傷害預告\n- 複製工廠廢墟 路上小怪 大型戰車：全方位能量彈（圓→三圈甜甜圈依序炸）改成只標下一圈，中心炸完 AI 會走回內圈，不再一路往外逃；中型自爆炸前 5 秒標出 10 碼範圍",
+    "LastUpdate": 1796148022,
     "CategoryTags": [
       "Jobs"
     ]
