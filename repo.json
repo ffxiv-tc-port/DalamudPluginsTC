@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.100",
+    "AssemblyVersion": "7.30.0.101",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818394317",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818394317",
-    "Changelog": "- 電腦夢境斯提格瑪四：三個首領模組改為正式（Contributed），預設設定也會載入（跟進上游）\n- 電腦夢境斯提格瑪四：拉姆達總領「波動砲」（2.2 秒讀條、蓋住大半個場地的半圓）改成最後一段衝撞落地就先標出來，AI 多約 1.7 秒可以繞到首領背後\n- 電腦夢境斯提格瑪四：拉姆達總領「突擊機動」連續衝撞的 4 段路線改成每段從預兆出現一直畫到首領真的衝過那段為止（原本預兆讀條一結束就消失，首領約 2.7 秒後才衝過來）\n- 電腦夢境斯提格瑪四：拉姆達總領「狙擊式波動砲」改成從頭上有數字標記的人連到對應砲台的直線（標記後約 7.5 秒照當下位置發射，AI 不再站進別人的線）；歐米茄原型「燃燒」標散開、「前方迎擊火箭」補扇形、芥末炸彈改成死刑範圍、導向飛彈周圍標危險區；斯提格瑪四「精神入侵」標為全體傷害\n- 新增電腦夢境斯提格瑪四的整座副本障礙物圖，最終決戰天幕魔導城、山中戰線澤梅爾要塞、國境防線基姆利特暗區的圖補上錄影裡站過卻被當成牆的格子：AI 尋路會避開牆、不再卡在站得到的地方",
-    "LastUpdate": 1796144848,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818415115",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/818415115",
+    "Changelog": "- 燦爛神域阿格萊亞 比爾格：比爾格之塔（寬直線）前要先站到「地板移完才出現的安全格」旁邊那半格，AI 改成移動前就站過去，不再等地板移完才從遠處起跑被打中\n- 複製工廠廢墟 9S：俯衝轟炸結算後沿著那一道往前連炸 7 下的飛彈命中改成持續標危險（炸過的後段才可以站），AI 不再一閃開俯衝就走回還沒炸到的那一段",
+    "LastUpdate": 1796145171,
     "CategoryTags": [
       "Jobs"
     ]
