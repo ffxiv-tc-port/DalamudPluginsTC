@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.45",
+    "AssemblyVersion": "7.30.0.46",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823385072",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823385072",
-    "Changelog": "- 耐力模式：停用狀態的判斷改成同一幀內一致（行為不變）\n- 清單編輯器：「加入清單」按鈕與「自動精製魔晶石」的停用判斷改成同一幀內一致（行為不變）\n- 耐力模式說明視窗：關閉按鈕不再壓到文字，高度依內文自動、寬度隨字級放大\n- 製作清單資料夾清單：停用狀態的判斷改成同一幀內一致（行為不變）\n- 清單編輯器的素材表說明視窗：高度改成依內文自動，「關閉說明」按鈕不再壓在文字上；寬度隨字級放大\n- 製作清單分頁：頂端兩段說明收進標題旁的 (?)，滑鼠移上去才顯示；還沒選清單時按鈕區顯示一行操作提示；底部按鈕區高度依按鈕數計算，選了清單後 Teamcraft 的匯出、合併按鈕不用捲動就看得到\n- 不帶參數的 /artisan 改成開在上次在側欄點的分頁（沒有紀錄時照舊開總覽）；/artisan lists、settings 等帶參數的指令不變",
-    "LastUpdate": 1796233534
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823524014",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823524014",
+    "Changelog": "- 宇宙探索連續製作任務：必要品質的中間素材改照 Raphael 進展後置的固定巨集製作，奇蹟之材留給成品",
+    "LastUpdate": 1796236029
   },
   {
     "Author": "Herculezz",
