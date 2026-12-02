@@ -377,7 +377,7 @@ def run_dry_pick(internal_name, asset_names):
              ("latest_release", "gh", "resolve_download_url", "_dry_run")}
     picked = []
     try:
-        m.latest_release = lambda repo: {"tag": "v9.9.9.9",
+        m.latest_release = lambda repo, **_: {"tag": "v9.9.9.9",
                                          "assets": [{"name": n} for n in asset_names]}
         m.gh = lambda *a, **k: "[]"  # feed 上已有這顆 release、但沒有 source 資產 ⇒ 不會被判 up to date
         m.resolve_download_url = \

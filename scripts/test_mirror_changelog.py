@@ -209,7 +209,7 @@ def main():
                 calls.append(args)
                 return ""
             m.gh = gh
-            m.latest_release = lambda repo: {"tag": TAG, "published": "2026-10-11T00:00:00Z",
+            m.latest_release = lambda repo, **_: {"tag": TAG, "published": "2026-10-11T00:00:00Z",
                                              "assets": [{"name": "Fake.zip", "url": "u1"}, {"name": "Fake.json", "url": "u2"}]}
 
             def download(url, dest):

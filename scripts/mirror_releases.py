@@ -270,7 +270,11 @@ def gh(*args, check=True):
     return result.stdout.strip()
 
 
-def latest_release(repo):
+_RELEASE_SHAPE_JQ = ("{tag: .tag_name, published: .published_at, "
+                     "assets: [(.assets // [])[] | {name, url}]}")
+
+
+def latest_release(repo, report=None):
     """這個外掛最新的一個 release（含資產清單），沒有 release 就回 None。
 
     `published_at` feeds repo.json's LastUpdate, which is what Dalamud's
@@ -300,15 +304,53 @@ def latest_release(repo):
     `git push --tags` 救不回 Release）。外層 `if length == 0` 擋住這個形狀，
     `.assets // []` 是同一類防禦再補一層（個別 release 物件本身 `assets`
     為 null 的情況，目前沒實例，但代價是零）。
+
+    🔴 列表端點會落後（新 release 已能用 tag／latest 查到、列表還沒有），落後時
+    只看列表＝印 `[up to date]`、新版永遠不同步。所以列表之後再查 `releases/latest`，
+    它的版號較新就整筆改用它（含資產）並印 `[list-lag]`。latest 只是備援：404 照常
+    （沒有正式版）、其他失敗記 warn 後沿用列表，不讓這個插件變 FAIL。
     """
     out = gh("api", f"repos/{repo}/releases", "--jq",
               "if length == 0 then null else "
               "(sort_by(.published_at) | reverse | .[0] "
-              "| {tag: .tag_name, published: .published_at, "
-              "assets: [(.assets // [])[] | {name, url}]}) end")
-    if not out or out == "null":
+              f"| {_RELEASE_SHAPE_JQ}) end")
+    listed = None if not out or out == "null" else json.loads(out)
+    latest = _latest_endpoint_release(repo, report)
+    if latest is None:
+        return listed
+    if listed is None:
+        print(f"[list-lag] {repo}: list=(empty) latest={latest['tag']}")
+        return latest
+    list_ver, latest_ver = _tag_version(listed["tag"]), _tag_version(latest["tag"])
+    if list_ver is not None and latest_ver is not None and latest_ver > list_ver:
+        print(f"[list-lag] {repo}: list={listed['tag']} latest={latest['tag']}")
+        return latest
+    return listed
+
+
+_TAG_VERSION_RE = re.compile(r"\d+\.\d+\.\d+\.\d+")
+
+
+def _tag_version(tag):
+    """tag 裡第一段四節版號的 int tuple（與 mirror_one 從 tag 取 AssemblyVersion 同規則），沒有回 None。"""
+    m = _TAG_VERSION_RE.search(tag or "")
+    return tuple(int(x) for x in m.group(0).split(".")) if m else None
+
+
+def _latest_endpoint_release(repo, report=None):
+    """`releases/latest` 那一筆（形狀同 latest_release）；404＝沒有正式版回 None，其餘失敗記 warn 回 None。"""
+    try:
+        out = gh("api", f"repos/{repo}/releases/latest", "--jq", _RELEASE_SHAPE_JQ)
+        return json.loads(out) if out and out != "null" else None
+    except (RuntimeError, ValueError) as exc:
+        if "HTTP 404" in str(exc):
+            return None
+        reason = f"releases/latest 查詢失敗，只用列表結果：{exc}"
+        if report is not None:
+            report.warn("latest-check", repo, reason)
+        else:
+            print(f"[warn] latest-check {repo}: {_flatten(reason)}")
         return None
-    return json.loads(out)
 
 
 def download_asset(asset_url, dest):
@@ -915,7 +957,7 @@ def mirror_one(internal_name, source_repo, state, by_internal, report=None):
     feed repo and update its repo.json entry in place. Returns True if
     this repo's state actually changed (new release mirrored or asset
     fixed up), False for a no-op (up to date / no releases yet)."""
-    rel = latest_release(source_repo)
+    rel = latest_release(source_repo, report=report)
     if rel is None:
         print(f"[skip] {internal_name}: no releases found on {source_repo}")
         return False
@@ -1145,7 +1187,7 @@ def main(only=None, url_shape=DEFAULT_URL_SHAPE, dry_run=False, rewrite_urls=Fal
     """Mirror releases into this repo's releases + repo.json.
 
     `only` restricts the run to specific InternalNames; None sweeps everything.
-    A full sweep costs >= 2 `gh` calls per plugin (latest_release + release view)
+    A full sweep costs >= 3 `gh` calls per plugin (latest_release's list + latest, release view)
     plus one per icon - a few hundred round-trips across the whole feed even when
     nothing has changed - so release_plugin.py passes just the plugins it released.
 

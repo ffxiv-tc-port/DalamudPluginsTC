@@ -49,7 +49,7 @@ def unit():
 
 
 def run_mirror(tmp, entry, manifest):
-    m.latest_release = lambda repo: {"tag": TAG, "published": "2026-11-30T00:00:00Z",
+    m.latest_release = lambda repo, **_: {"tag": TAG, "published": "2026-11-30T00:00:00Z",
                                      "assets": [{"name": "Fake.zip", "url": "u1"}, {"name": "Fake.json", "url": "u2"}]}
 
     def download(url, dest):
