@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.108",
+    "AssemblyVersion": "7.30.0.109",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820927865",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820927865",
-    "Changelog": "- 新增極 無瑕靈君、極 光之戰士、極 須佐之男首領模組（移植上游，未經台服實戰）\n- 蒼天地城首領模組跟進上游補完（移植上游，未經台服實戰）：新增冰雪廢堡暮衛塔三王、黑渦傳說破艦島 紅血 羅絲溫；空中神域不獲島、地脈靈燈天狼星燈塔、神聖遺跡無限城市街古跡、黑渦傳說破艦島、秘本寶庫迦巴勒幻想圖書館、天山深境索姆阿爾靈峰的首領改用上游完整模組；另新增暗鱗黑龍征討戰三場危命任務與龍騎士職業任務「飛槍遊隼」\n- 魔航船虛無方舟、禁忌城邦瑪哈、影之國的首領模組跟進上游大幅補完（移植上游，未經台服實戰）：小怪與連線、水泡／血池等場地殘留、塔、追蹤彈等補上提示與 AI 走位；我方的台服場地、AI 依職能／減傷換目標、坦克拉開分身、上層蛛網／分割通道換場地都保留\n- 亞歷山大機神城（一般）各章改用上游的完整首領模組（移植上游，未經台服實戰）：新增啟動之章1 浮士德、啟動之章2、律動之章2 四台機器、律動之章3、律動之章4 猛攻者、天動之章1；其餘各章換成上游版本（首領 OID 改用上游實測值，不再多個候選一起註冊）；天動之章4 保留時空門下層房間的場地切換\n- 新增蒼天的極神首領模組（移植上游，未經台服實戰）：極 俾斯麥、極 羅波那、極 魔神賽菲羅特、極 尼德霍格、極 女神索菲亞、極 鬼神祖爾宛；圓桌騎士殲滅戰第二次中場「兩名騎士靠太近」的提示改成兩名都還在場時才出現\n- 新增蒼天的討伐戰首領模組（移植上游，未經台服實戰）：羅波那、圓桌騎士、尼德霍格征龍戰；魔神賽菲羅特、女神索菲亞改用上游的完整模組（首領 OID 改用上游實測值，不再三個候選一起註冊）",
-    "LastUpdate": 1796192598,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960952",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960952",
+    "Changelog": "- 綠寶石武器破壞作戰、鑽石武器捕獲作戰改用上游的完整首領模組（移植上游，未經台服實戰）：補上兩場大部分招式的提示與 AI 走位；我方的台服場地、分而治之死刑圈、追加的魔導究極全場提示保留\n- 綠寶石武器破壞作戰：不再把綠寶石武器的分身當成首領另外啟動一份模組\n- 新增極 綠寶石武器、極 鑽石武器首領模組（移植上游，未經台服實戰）；一般版不再誤認極神版的首領",
+    "LastUpdate": 1796193276,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1339,7 +1339,7 @@
     "Author": "daemitus, croizat",
     "Name": "YesAlready",
     "InternalName": "YesAlready",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "照你設定的清單自動按掉確認對話框，不用每次手動按「是」。\n\n- 自訂清單：依文字比對（支援 /正規表示式/）自動按是／否確認框、「確定」框、選單與對話，可限定區域\n- 內建多種遊戲視窗的自動處理，每種可個別開關：分解、精選、魔晶石鑲嵌、僱員探險委託、老主顧交易、任務準備完成確認等\n- 視窗徽章：在能自動處理的遊戲視窗標題旁顯示徽章，點一下就能開關那些選項（預設關）\n- 玩家交易自動確認：只對白名單裡的對象，或在你手動開始的限時期間內生效（預設關）\n- 按住快捷鍵可暫時停用插件，或強制按「是」\n- 其他插件自動執行時可以讓本插件暫時停手\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/YesAlready",
@@ -1364,10 +1364,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/YesAlready.png",
     "Punchline": "自動點擊你指定的各種確認對話框。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812997453",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812997453",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
-    "LastUpdate": 1796048365
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960503",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960503",
+    "Changelog": "- 其他選項：每項的說明平常收成 (?)，滑鼠移上看全文、點一下展開；含警示的照舊常駐；頂端可切換顯示全部說明",
+    "LastUpdate": 1796193234
   },
   {
     "Author": "KangasZ",
