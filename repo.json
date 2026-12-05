@@ -1617,7 +1617,7 @@
     "Author": "Ice",
     "Name": "Ice's Cosmic Exploration",
     "InternalName": "ICE",
-    "AssemblyVersion": "7.30.0.89",
+    "AssemblyVersion": "7.30.0.90",
     "Description": "宇宙探索自動化：按下開始後自動接取、執行並回報宇宙探索任務，依你勾選的任務與優先順序進行，隨時可停止。\n- 採集、釣魚、製作任務代為完成：採集需搭配 vnavmesh，釣魚需搭配 AutoHook，製作需搭配 Artisan\n- 任務挑選規則：階級順序、沒金星的優先、取得金星後自動停用；任務表可依金星率、平均耗時等效益欄排序\n- 「全職業研究進度」視窗：一頁看各職業的宇宙工具階段與研究項目進度，可直接換到該職業\n- 自動購買宇宙信用點數商店的道具、轉宇宙好運道；達到指定等級或點數時自動停止\n- 機甲行動只顯示資訊（技能範圍、冷卻、事件時間），不施放技能、不走位、不報名\n- 指令 /ice 開啟主視窗，/ice start、/ice stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ICE",
@@ -1640,10 +1640,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ICE.png",
     "Punchline": "自動接取並完成宇宙探索任務，累積研究進度。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836075329",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836075329",
-    "Changelog": "- 宇宙探索：修正 12-03 起每次存設定畫面都會頓一下（約 0.06 秒）\n- 機甲行動：渴望灣水晶場（宇宙鑽頭）自動施放等動畫鎖結束才放，不再連續出現「施放被拒」紀錄\n- 機甲行動：協助員自動參加在事件開始後改看全場進度估結束時刻——多解任務會留約 90 秒打金牌就收手，估計到場前就結束的那一場直接略過、讓 ICE 繼續解任務（聊天欄會說明）\n- 機甲行動：協助員自動參加的遲到上限與多解任務容許晚到，最大值從 300 秒放寬到 600 秒（事件時限）",
-    "LastUpdate": 1796463044
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836235283",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836235283",
+    "Changelog": "- 點數購物與宇宙好運道：設定頁手動跑一輪時確實暫停 YesAlready，避免購買／轉盤確認框被兩邊同時按\n- 點數購物：新增「立即依清單購買一輪」按鈕（不必勾選購買道具、不看點數門檻，買完就停）\n- 點數購物清單：點欄位標題就依那一欄排序（再點一次反過來），並新增「#」欄顯示實際購買順位\n- 宇宙好運道與點數購物：依市價時只算 3 天內有成交的道具（天數可調），賣不掉的照手動權重／手動順序",
+    "LastUpdate": 1796466348
   },
   {
     "Author": "Liza Carvelli",
