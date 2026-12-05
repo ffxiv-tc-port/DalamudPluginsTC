@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.29",
+    "AssemblyVersion": "7.30.0.30",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837274757",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837274757",
-    "Changelog": "- 兵裝庫搬移：登出前沒等到轉區確認的，改在下次登入同一角色時比對並記一行（相符幾件／不符幾件）\n- 換角診斷：登出、選角清單出現、點角色、按登入確認、登入完成各記一行（[CharSwitch]，帶與上一步的時間差）\n- 多角色診斷：本輪做完、在等下一個到期時，[RelogGate] 改記「本輪做完，等待下一個到期」，不再誤記成「仍未放行」\n- 內部整理：「跑一輪就回來」找角色資料改用共用的 OfflineDataManager.FindOfflineData（功能不變）\n- 跑一輪就回來：按下時 Lifestream 還在移動，先等它結束再開始（最多 60 秒，聊天欄會提示）\n- Artisan 整合：別的插件壓制 AutoRetainer 時不再接手 Artisan、不再叫它停（ICE 宇宙製作不會每隔幾秒被打斷一次）\n- 內部整理：兵裝庫搬移「MoveItemSlot 解不到」的理由字串集中成一個常數（功能不變）\n- 內部整理：移除兩個沒有任何呼叫端的函式（功能不變）\n- 內部整理：重載後恢復讀兩筆排程紀錄的重複程式併成一支（功能不變）\n- 內部整理：三份「依角色 ID 找離線資料」的相同函式併成一份（功能不變）",
-    "LastUpdate": 1796486222,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837481471",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837481471",
+    "Changelog": "- 多角色模式診斷：背包一直讀不到、決定被擋超過 30 秒時記一行（不再只在結束那一刻才看得到）\n- 潛水艇：別的插件正在使用 AutoRetainer 時，進入航行管制面板不再自動開始派遣（等它結束、人還在面板才補開；手動開照常），聊天欄提示一次\n- 改版防護：AutoRetainer 寫死的資料表列號缺列時不再讓插件載入到一半就停（改用內建文字並記一行）\n- 跑一輪就回來：結束通知只留最新一張，不再每跑一趟就在畫面上多疊一張\n- 跑一輪就回來：做完時直接換回原角色，不再先繞去優先角色（或先登出到標題）再換回來\n- 跑一輪就回來：途中插件更新或重新載入後，接著跑完同一趟並照樣換回原角色（不再變成多角色模式一直開著）\n- 對外 IPC：別的插件開啟多角色模式時來源記成「其他插件」，艦隊急停時「跑一輪就回來」的結果正確記為急停\n- 潛水艇：航線計算失敗時立刻中止這一步並說明，不再把任務佇列佔住最長 60 分鐘\n- 多角色模式：背包暫時讀不到的那幾幀不下任何決定（不再把「讀不到」當成「僱員做完了」而立刻換角），並記下等了多久\n- 讓位：稀有品繳交循環跑著的整段都要求 YesAlready／TextAdvance 暫停（包含直接取裝備、搬兵裝庫那幾步）\n- 讓位：AutoRetainer 會替排程點 Talk 的每一種情況，都先要求 TextAdvance 暫停（避免兩邊同幀搶按對話框）\n- 自動前進：走向房屋／工房入口途中逾時、任務被中止或插件更新時，AutoRetainer 會把自己開的自動前進關掉（角色不再一路跑走）\n- 對外事件：別的插件處理 AutoRetainer 事件時出錯，不再連帶中止 AutoRetainer 的任務佇列（只記一行）\n- 角色收尾：等待中的插件被卸載或重載時，AutoRetainer 自動停止等待並在聊天欄提示一次（清空任務佇列不再讓多角色模式卡住）\n- 稀有品繳交循環：一輪繳交一件都沒交出去就停下並說明原因（不再無限往返或謊報「全部繳完」）",
+    "LastUpdate": 1796490006,
     "CategoryTags": [
       "Inventory"
     ]
@@ -1714,7 +1714,7 @@
     "Author": "Chalkos",
     "Name": "Marketbuddy",
     "InternalName": "Marketbuddy",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "市場佈告板上架、改價與下架的操作輔助。每個動作都要你自己按下才開始，不會被遊戲事件或別的插件觸發；補上架、巡檢與多角色重掛預設關閉。\n- 調整價格：一併開啟市場上的標價與交易履歷，點一列就填入比它低 1 Gil 的價格；按住 Ctrl 沿用剪貼簿的價格，按住 Shift 暫時略過\n- 批次重掛與下架：按一下依市場最低價重新定價這位僱員的商品，也可逐一拜訪所有僱員；附異常低價保護，可改參考最近成交價（預設關）\n- 全僱員補上架、背包上架到有空位的僱員（手動開始、預設關）：逐名僱員把你勾選的道具上架，可指定不自動上架的道具\n- 跨世界價格巡檢（手動開始、預設關）：在每個世界按一次掃描，查自己掛售中道具的當地行情；只查價，不改價、不買\n- 多角色重掛（每一輪都要你手動啟動、預設關）需搭配 AutoRetainer；巡檢涵蓋所有角色需搭配 InventoryTools，換世界需搭配 Lifestream\n- 指令 /mbuddy 開啟設定視窗，/mbuddy survey 開啟巡檢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Marketbuddy",
@@ -1739,10 +1739,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Marketbuddy.png",
     "Punchline": "市場佈告板上架、改價、下架與比價的操作輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823975724",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823975724",
-    "Changelog": "- 效能：兩台巡檢連線不再每一幀配置記憶體（行為不變）",
-    "LastUpdate": 1796243483
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837480650",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837480650",
+    "Changelog": "- 內部整理：兩台巡檢連線的「另一台對遠端指令的答覆」改成一次換整份的不可變紀錄，畫面讀到的編號、結果、原因一定屬於同一則（顯示不變）\n- 兩台巡檢：關掉或改設定重開連線時，若另一台剛送來的指令還在等遊戲主執行緒處理，不再讓遊戲卡住約 2 秒；那則指令改回「closing」、之後也不會補做；等到逾時才回的指令同樣不會在回了「逾時」之後才執行\n- 全市場掃描向 Universalis 查更新時間失敗（429、5xx 或連不上）之後，所有 Universalis 查詢一起先退避 30 秒（以前這條路失敗不登記退避，其他查詢照常馬上送）\n- 兩台巡檢：另一台送來的觀測、世界進度或成交時間比這台的時鐘快超過 5 分鐘時拒收（以前最多容許快 1 天，時鐘快了幾小時的那台會一直壓過真的新資料）\n- 低於門檻記憶、低價下架紀錄、巡檢觀測檔讀不到時（例如被別的程式鎖住），不再當成空紀錄再整份覆寫原檔；改成讀到之前不使用、不覆寫，每隔一段時間重讀\n- 兩台巡檢連線：另一台認證完立刻斷掉時，主機不再留下一條顯示「已連線」卻收發不了的假連線\n- 待處理清單：InventoryTools 的 inventories.csv 欄位版面對不上時，不再拿可能錯位的欄位顯示掛單位置（改成忽略並記一行），與巡檢清單那條讀取同一個判準\n- 跨世界價格巡檢：多角色巡迴正在幫 AutoRetainer 做角色收尾的期間，也算 AutoRetainer 在忙，巡檢不會開始、續跑或換世界，跑到一半會讓路暫停\n- 兩台巡檢：代掃那台在本機按過暫停、停止、解除武裝或急停之後，主機遠端的「開始」「繼續」一律拒絕，直到在那台親手按一次開始／繼續（或重新勾選允許主機控制）；那台聊天欄提示一次，主機畫面顯示拒絕原因\n- 跨世界價格巡檢的每幀處理出錯時只跳過自己那一格，不再連帶讓多角色巡迴（含 2 小時兜底計時）那一幀整個被跳過\n- 紀錄檔（銷售、巡檢、採購、觀測）被別的程式鎖住寫不進去時不再整批丟掉：留在記憶體裡每隔幾秒重試，解鎖後補寫；仍失敗時每 10 分鐘回報一次（以前整個工作階段只報一次）\n- 查價節流：上一件掛單超過 80 筆（9 頁以上）時，下一件改等 4.5 秒再送（以前等 2.7 秒仍幾乎必被拒、要重送）；61～80 筆維持 2.7 秒，2 秒地板不變\n- 上架視窗點比價列時，讀不到那一列的單價就不填價、也不自動確認，聊天欄提示一次（以前會被算成 1 Gil，自動確認開著時直接以 1 Gil 上架）\n- 內部整理：行情查詢視窗改用價格巡檢視窗那份滑鼠提示與「幾分鐘前」文字（畫面不變）\n- 內部整理：重掛與只查價共用同一段「板上最低價從哪裡來」（定價結果不變）\n- 內部整理：跨世界價格巡檢的開始／接續／自動續跑共用同一組讓路檢查（判斷與提示不變）\n- 內部整理：引擎開始不了時的聊天欄提示收成一份（提示文字與時機不變）\n- 內部整理：五份整份重寫的紀錄檔改用同一份存檔迴圈（存檔時機與檔案內容不變）",
+    "LastUpdate": 1796489966
   },
   {
     "Author": "Faye",
