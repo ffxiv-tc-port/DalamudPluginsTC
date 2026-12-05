@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.51",
+    "AssemblyVersion": "7.30.0.52",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/832459100",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/832459100",
-    "Changelog": "- 僱員換裝：主手換不成時說明是空間不足、哪裡已滿\n- 僱員換裝：套用完就能直接換下一個僱員，不用等最後確認也不用按停止\n- 原生視窗快捷列：修好整條快捷列不出現（開地圖、任務搜尋器時一直報錯）",
-    "LastUpdate": 1796393537
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837357015",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837357015",
+    "Changelog": "- 前線戰績：結算名單裡找不到自己的場次（多半是遊戲更新後資料讀錯）另存到 unverified 資料夾、不算進報表，模組列上會說明\n- 顯示主線任務進度：記一行冒險筆記標題欄原本的資料型別，供確認遊戲改版後寫入的位置還對不對\n- 全艦隊急停：熱鍵改由插件最先掛上的每幀檢查負責，其他模組每幀出錯也不會讓急停熱鍵失效\n- 公會特效自動使用：全艦隊急停時當場中止，並出現在急停結果的「TC Toolbox 自己」那一列\n- 內部整理：公會特效庫存計數的比對方法補說明為什麼插件內沒人呼叫還留著（功能不變）\n- 內部整理：更正「換 World 面板」查價失敗記錄那段過期的節流說明（功能不變）\n- 查價服務：別的插件一次要超過 500 件時，在記錄裡寫一行說明哪些沒去查（每小時最多一行）\n- 查價服務：等 2 秒再一起送（原本 0.25 秒），ICE 一件一件問價時會併成同一個請求，少用每小時額度\n- 查價服務：查到的市價與「這一小時已送幾個請求」在插件重新載入後接著用，不再一重載就整包重查（新鮮期照舊：有價 6 小時、沒資料 24 小時、失敗 10 分鐘）\n- 查價服務：Universalis 重試也算進「每小時最多 60 個請求」，額度用完就不再重試（10 分鐘後再查），最壞從每小時 240 個降到 60 個\n- 原生視窗快捷列：「回自宅」改成直接請 Lifestream 回個人房屋（插件間呼叫，不再送聊天指令）；Lifestream 忙或沒載入時聊天欄會說明\n- 插件載入時，4 個模組「視窗已經開著就補做一次」改在遊戲主執行緒上做（顯示主線任務進度、天書格子點擊直接開副本、天書奇談換格建議、招募說明可選取）\n- 內部整理：修飾鍵判斷與「選觸發鍵」下拉選單收成一份（功能不變）\n- 內部整理：三個投影台取出模組的急停與「停止＋進度」列收進共用執行器（功能不變）\n- 內部整理：8 個模組「全艦隊急停＝清掉佇列」的同一段程式收成一份（功能不變）\n- 內部整理：問遊戲「夠不夠近能互動」的兩份相同程式收成一份（功能不變）\n- 內部整理：「找背包第一個空格」兩份相同的程式收成一份（功能不變）\n- 內部整理：8 個有獨立視窗的模組停用時收視窗的程式收成一份（功能不變）\n- 內部整理：移除 51 個檔裡沒用到的 using（功能不變）\n- 內部整理：移除沒有任何呼叫點的方法、欄位與常數（功能不變）",
+    "LastUpdate": 1796487654
   },
   {
     "Author": "daemitus, MidoriKami",
