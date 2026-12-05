@@ -81,7 +81,7 @@
     "Author": "Herculezz",
     "Name": "AutoDuty",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "7.30.0.25",
+    "AssemblyVersion": "7.30.0.26",
     "Description": "讓角色沿著內建路線自動通過副本：按下開始後才接手，隨時可停止。可用親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。\n- 需搭配 vnavmesh、BossModReborn 與一款戰鬥循環插件（WrathCombo，或 BossModReborn 的自動循環）\n- 自動升等：依等級挑選合適的副本循環練等，可自動換上最佳裝備\n- 排程器：多個副本依序跑，可存成播放清單重複使用\n- 輪次之間可自動修理、精製魔晶石、分解、籌備稀有品繳交，並交給 AutoRetainer 處理僱員\n- 同一場副本死亡達設定次數會自動停下；自己停下時發出通知，可搭配 TataruPraise 語音提醒\n- 指令 /ad 開啟主視窗，/ad start、/ad stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoDuty",
@@ -107,10 +107,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoDuty.png",
     "Punchline": "沿著內建路線自動通過副本，戰鬥交給戰鬥插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824910269",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824910269",
-    "Changelog": "- 解除限制：AutoDuty 報名結束時，把遊戲的「解除限制」設定改回開跑前的值",
-    "LastUpdate": 1796260459
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561236",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561236",
+    "Changelog": "- 內部整理：刪掉兩段沒有呼叫端的碼，修正開跑前自訂指令的除錯訊息印錯數量（功能不變）\n- 冒險者小隊互動步驟途中遇怪時，不再叫 TCToolbox 自動選中目標讓開，避免玩家站著不打\n- Wrath Combo 拒絕或取消租借、AutoDuty 因此關掉「自動管理連段插件狀態」時，會在聊天欄提示原因與恢復方法\n- 路線資料夾大量變動（例如一次下載很多路線）時合併成一次重新讀取，不再每個檔案事件都整個重掃、清掉主視窗的副本選取\n- 導航中找附近寶箱不再每幀排序整張物件表，減少每幀負擔（挑中的寶箱不變）\n- 停止或卸載時不再把 YesAlready 交回之後又馬上重新壓住\n- 死亡復活後的接續不再重複觸發；路線跑完還沒退本時死亡不再每半秒報錯\n- 停止時收尾的某一步出錯，其餘步驟（停導航、停各項輔助動作、交回 Wrath Combo 租約）照樣做完，狀態一定回到停止；排程中的動作出錯不再卡住之後的排程\n- 「最後一輪也跑迴圈間動作」開著時，收工指令與完成音效改在修裝、分解、雇員等動作都跑完之後才執行\n- 路線的「暫停自動循環」段途中停止時，「自動管理連段插件狀態」會還原成原本的開，不再被存成關\n- 多開用戶端「只接受副本確認」不再一開始就自己停止，會等到進副本或逾時\n- 內部整理：路線清單的步驟文字少一份重複組法，移除已被取代的舊繪製函式（顯示不變）\n- 內部整理：分隊先發的卸載與換領地共用同一段放棄等待與恢復 Wrath 的紀錄（功能不變）\n- 內部整理：Wrath Combo 暫停自動循環與暫改選目標共用同一套前提檢查（功能不變）",
+    "LastUpdate": 1796490640
   },
   {
     "Author": "Det",
@@ -1748,7 +1748,7 @@
     "Author": "Faye",
     "Name": "Better Occult Crescent & Chest Helper Interface",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "讓你在「蜃景幻界新月島」玩得更順手。\n- 不用再自己走路、自己找寶箱。\n- 小巧的 F.A.T.E. 與緊急遭遇戰面板，會顯示該場獎勵，還能自動幫你導航過去。\n- 附贈一個非常違規的「非法模式」，給那些寧可出去曬太陽的人。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BOCCHI",
@@ -1780,10 +1780,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/BOCCHI.png",
     "Punchline": "讓你在「蜃景幻界新月島」玩得更順手。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996613",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996613",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
-    "LastUpdate": 1796048374
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561138",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561138",
+    "Changelog": "- 返回營地與魔路傳送：等走到魔路旁最多 30 秒，到不了就照原流程往下並在聊天視窗提示，不再空等 10 分鐘\n- 幸運胡蘿蔔巡迴：黃金財寶箱 15 秒沒出現或 20 秒沒開成就放棄這一根、接著跑，不再拖到整趟巡迴判定卡住而停下\n- 寶箱巡迴讀不到或對不上寶箱生成點、或規劃路線出錯時，改成停下並在聊天視窗說原因，不再卡住或誤報「跑完了」\n- 自動打怪／寶箱模組在設定裡取消「啟用」時，正在跑的自動打怪或寶箱巡迴會一併停下並在聊天視窗說明\n- 倒地／登出自動停止與急停排隊改在每一幀最先檢查：別的功能出錯時這些安全停止照樣生效\n- 新月島外不再處理聊天訊息：離島後每則聊天不再多跑一次經驗值比對",
+    "LastUpdate": 1796490656
   },
   {
     "Author": "ffxiv-tc-port",
