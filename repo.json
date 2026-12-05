@@ -2428,8 +2428,8 @@
     "Author": "Jukkales",
     "Name": "HoardFarm 天之御柱自動刷寶",
     "InternalName": "HoardFarm",
-    "AssemblyVersion": "7.30.0.5",
-    "Description": "在天之御柱反覆進出、挖埋藏的寶藏。你手動按下開始後才會動，預設關閉。\n\n- 自動傳送到紅玉海找九星、用選好的存檔進入、使用魔陶器「感知寶藏」「隱形」，挖到寶藏後退出再重複（需事先準備好第 11 層以後的存檔）\n- 可設定趟數、寶藏數或時間上限\n- 兩趟之間僱員探險回來時可停下並提示（不會替你開啟 AutoRetainer）\n- 載入插件、進區、登入都不會自己開始；取消勾選、/hoardfarm stop 或 TC Toolbox 的急停指令 /tcstopall 可立即停下\n- 不會把任何資料送給原作者或第三方\n- 需搭配 vnavmesh\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "AssemblyVersion": "7.30.0.6",
+    "Description": "在天之御柱反覆進出、挖埋藏的寶藏。你手動按下開始後才會動，預設關閉。\n\n- 自動傳送到紅玉海找九星、用選好的存檔進入、使用魔陶器「感知寶藏」「隱形」，挖到寶藏後退出再重複（需事先準備好第 11 或第 21 層的存檔）\n- 可設定趟數、寶藏數或時間上限\n- 兩趟之間僱員探險回來時可停下並提示（不會替你開啟 AutoRetainer）\n- 載入插件、進區、登入都不會自己開始；取消勾選、/hoardfarm stop 或 TC Toolbox 的急停指令 /tcstopall 可立即停下\n- 不會把任何資料送給原作者或第三方\n- 需搭配 vnavmesh\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/HoardFarm",
     "Tags": [
@@ -2453,10 +2453,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/HoardFarm.png",
     "Punchline": "在天之御柱自動反覆挖埋藏的寶藏。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998790",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998790",
-    "LastUpdate": 1796048374,
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837843881",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837843881",
+    "LastUpdate": 1796496826,
+    "Changelog": "- 執行中只在天之御柱裡記錄周圍物件的位置，在紅玉海等待時不再每秒掃物件表、累積用不到的資料\n- 沒在跑 HoardFarm 時自己打天之御柱或按全艦隊急停，不再每次都寫一次設定檔、也不再把狀態列改成「等待中」或清空\n- 九星選單旁「開啟 HoardFarm」按鈕的顯示判斷改成先看設定與視窗，在紅玉海時不再每幀掃整張物件表\n- 走向寶藏或九星的尋路要求改成至多每 2 秒重送一次，目標走不到時不再每幀重算路徑\n- 主視窗與九星選單旁的按鈕依字級縮放：把字放大時欄位不再重疊，最下方的錯誤說明不會被切掉\n- 停止時只停 HoardFarm 自己送出的 vnavmesh 導航，不會連同其他插件正在走的路一起停（vnavmesh 舊版沒有這個功能時照舊全停，並在聊天欄提示一次）\n- 別的玩家在說話、小隊、悄悄話、公會、通訊貝等頻道打出和寶藏訊息相同的字，不再讓 HoardFarm 放棄這一層或灌寶藏統計\n- 按開始時存檔視窗已經開著，會先關掉再從九星的「進入」重新叫出，不再直接對可能是重置存檔模式的視窗選存檔\n- 進入天之御柱後深層迷宮狀態視窗沒開時先叫出來等它，不再誤報「準備不足」；真的讀不到視窗時訊息會和「魔陶器不夠」分開\n- 執行中 vnavmesh 被卸載時，主視窗的勾選框仍可取消來停止；卸載超過 10 秒會自己停下並在聊天欄提示\n- 「僱員回來時停下」只看有派探險的僱員：沒派探險的不再被當成已經回來，選「任一僱員」時不會一開始就停\n- 感知寶藏改成等遊戲回答「有／沒有寶藏」才判斷：沒回應就隔幾秒重送，用盡才退出；退出前才收到「有寶藏」會取消退出照常找寶藏\n- 傳送、上坐騎或進場一直失敗時不再無限重試：連續多輪沒有進展就停下並在聊天欄說明；達到時間等停止條件時人不在天之御柱就直接停\n- 進到天之御柱第 31 層以後的地區時立刻停下並在聊天欄說明，不再反覆嘗試傳送；說明改為存檔要在第 11 或第 21 層"
   },
   {
     "Author": "Caraxi",
