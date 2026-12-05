@@ -644,8 +644,8 @@
     "Author": "53m1k0l0n/Gidedin (Puni.sh)",
     "Name": "LazyLoot",
     "InternalName": "LazyLoot",
-    "AssemblyVersion": "7.30.0.7",
-    "Description": "以指令執行擲骰，支援 need | needonly | greed | pass | passall 等各種參數。\n可設定聊天與跳出訊息輸出，以及擲骰延遲。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "AssemblyVersion": "7.30.0.8",
+    "Description": "以指令 /lazy need | greed | pass、拾取視窗旁的按鈕，或自動擲骰（/fulf，預設關閉）對戰利品擲骰；/lazy rolls 叫出擲骰名單，列出誰擲了、誰還沒擲。\n可設定放棄條件、聊天與跳出訊息輸出，以及擲骰延遲。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LazyLoot",
     "Tags": [
@@ -670,10 +670,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LazyLoot.png",
     "Punchline": "打怪但懶得選骰的擲骰插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936107",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936107",
-    "Changelog": "- 設定頁：自動擲骰（FULF）開關與模式移到「功能」頁最上面，指令表收進「指令說明」，說明文字改成 (?) 提示",
-    "LastUpdate": 1796242837
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837463008",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837463008",
+    "Changelog": "- 手動 /lazy 或擲骰視窗按鈕沒有可擲的戰利品時，聊天欄回一行「目前沒有等待擲骰的戰利品。」（自動擲骰 FULF 照舊保持安靜）\n- 更新 README（程式碼不變）：補上擲骰視窗按鈕、擲骰名單、/lazy rolls 與這一版的改動\n- 設定視窗與搜尋彈窗的欄寬、按鈕、圖示、間距改成跟著字級縮放（字放大時不再擠在一起）\n- 內部整理：重複的判斷收成一處（拾取格空格／HQ 判定、聊天型別遮罩、擲骰視窗位置、六種「已解鎖就放棄」），行為不變\n- 出貨包拿掉沒有用到的 HtmlAgilityPack.dll（約 160 KB）；卸載插件時確實停止設定視窗的繪製\n- 遊戲資料改版後若找不到「請擲骰」或週限任務的訊息，會在聊天欄提示一次並記錄（原本自動擲骰會靜默失效、完全沒有 log）\n- 設定頁「道具間的擲骰延遲」下限改成 1.5 秒並加上說明：實際等待是「至少 1.5 秒」與設定範圍取較大者，低於 1.5 秒的值原本就沒有作用\n- 「放棄目前職業無法使用的道具」：劍術士／騎士武器套組的判斷只認騎士類的套組，不再把一般裝備箱與其他職業的武具當成騎士套組放棄\n- 設定頁與 /fulf 改了就存檔（原本多數選項要等關閉設定視窗或卸載插件才存，中途當機或關遊戲會遺失）\n- /lazy 與 /fulf 的參數改成整個字比對：打錯或看不懂的參數會在聊天欄回一行用法，不再誤判（原本 /fulf none 會開啟自動擲骰、/lazy passive 會全部放棄）\n- 聊天欄訊息繁中化：每週次數限制任務的暫停／解除、「不是目前職業可用而放棄」、「查不到道具而放棄」與 /lazy test 的查詢訊息改成中文\n- 擲骰名單統計（log）加一欄「分配類訊息則數」，用來查分配訊息為什麼從沒對上\n- /lazy test 試算改成與實際擲骰同一套判斷（原本「不處理」規則會顯示需求、不看任務規則），試算不再改動並存檔診斷設定；匯入限制清單時同一 ID 只保留第一筆\n- 擲骰判斷更省資源：只有開了「放棄已解鎖道具」或「放棄已解鎖褪色樂譜」才去查褪色樂譜對應的正本，查過的結果記住\n- 設定視窗開著時更省資源：搜尋道具／任務只在搜尋字串變了才重查，軍票換算只在數值變了才重算\n- 擲骰名單：畫面資料改成內容有變才重建（原本不論有沒有變都每 0.25 秒整份重建，浮動視窗沒顯示也照算），降低記憶體配置\n- 設定頁「新增道具／任務」搜尋彈窗：修正清單區塊少收一次尾，避免介面堆疊錯位\n- 修正載入當下的第一幀可能出錯：每幀處理改到擲骰名單視窗建好之後才開始\n- 設定檔有不合法的值時（例如手動改過），載入時自動修正並記錄，不再每幀出錯；處理聊天訊息出錯時不再連帶讓擲骰名單漏記\n- 每週次數限制任務：自動擲骰關著時也會偵測並暫停 /lazy 與拾取視窗按鈕；暫停中按了會在聊天欄說明、不再偷偷排隊等解除後才擲\n- 擲骰名單：浮動小視窗的關閉鈕現在有效（關掉後本輪不再出現，下一輪拾取再出現；原本按了下一幀又被打開）\n- 自動擲骰：判斷某一件時出錯，改為這一輪跳過那一件並在聊天欄提示，其餘照常擲（原本會一直卡在同一件、後面全部不擲）\n- 自動擲骰：同一件連續 3 次沒擲成就跳過並在聊天欄提示（原本會無限重試、結果件數變成負數）；找不到遊戲擲骰函式時只提示一次並結束這一輪",
+    "LastUpdate": 1796489632
   },
   {
     "Author": "NightmareXIV",
