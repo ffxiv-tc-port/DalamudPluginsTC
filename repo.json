@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.27",
+    "AssemblyVersion": "7.30.0.28",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820994749",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820994749",
-    "Changelog": "- 設定頁加搜尋框：打字只留下名稱或說明含有那些字的設定，所在分節自動展開；中文或英文原文都搜得到",
-    "LastUpdate": 1796193857
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837573542",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837573542",
+    "Changelog": "- 自動採集：背包滿或中止時若在釣魚會先收竿；回家指令不是 auto 時在旅店／住宅也照指令傳送；插件偵測改讀 Dalamud 公開清單\n- 內部整理：右鍵選單「採集／加入自動採集清單」讀道具 id 改用 ClientStructs 欄位，遊戲改版時跟著更新（功能不變）\n- 自動採集：沒東西可採或讓位給 AutoRetainer 時先停下自己的移動，急停不再被擋；同一錯誤不再每幀洗版\n- 自動採集：清單混有魚時不再每幀出錯卡住；伊修加德基礎層往雲冠群島改用蒼天街傳送（台服原本必定失敗）\n- 內部整理：釣魚交給 AutoHook 收尾時的錯誤訊息串接合成一處，並移除重複的 using（功能不變）\n- 內部整理：其他插件加道具進自動採集清單的兩個入口共用「加新項目再設數量」與「有沒有世界座標」判斷（功能不變）\n- 內部整理：自動採集挑下一個目標與挑魚共用一份挑選流程，並拿掉已沒人呼叫的「清單有沒有魚」判斷（功能不變）\n- 內部整理：vnavmesh／Lifestream 的 11 個安全呼叫共用同一段「對方剛卸載就當沒裝」處理（功能不變）",
+    "LastUpdate": 1796491749
   },
   {
     "Author": "img02",
