@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837205433",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837205433",
-    "Changelog": "- 跑一輪就回來：途中被 AutoRetainer 自己停下多角色模式（錯誤過多、重複登入、青磷水或修理材料不足、背包已滿、排程關機等）時也跳出警告通知並念「注意！」，寫明原因；原角色不在清單時聊天欄改說清楚\n- 跑一輪就回來：做完自動關閉多角色模式時跳出通知，並請塔塔露念「注意！」（和過場結束同一句，可在設定關閉）",
-    "LastUpdate": 1796484943,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837274757",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837274757",
+    "Changelog": "- 兵裝庫搬移：登出前沒等到轉區確認的，改在下次登入同一角色時比對並記一行（相符幾件／不符幾件）\n- 換角診斷：登出、選角清單出現、點角色、按登入確認、登入完成各記一行（[CharSwitch]，帶與上一步的時間差）\n- 多角色診斷：本輪做完、在等下一個到期時，[RelogGate] 改記「本輪做完，等待下一個到期」，不再誤記成「仍未放行」\n- 內部整理：「跑一輪就回來」找角色資料改用共用的 OfflineDataManager.FindOfflineData（功能不變）\n- 跑一輪就回來：按下時 Lifestream 還在移動，先等它結束再開始（最多 60 秒，聊天欄會提示）\n- Artisan 整合：別的插件壓制 AutoRetainer 時不再接手 Artisan、不再叫它停（ICE 宇宙製作不會每隔幾秒被打斷一次）\n- 內部整理：兵裝庫搬移「MoveItemSlot 解不到」的理由字串集中成一個常數（功能不變）\n- 內部整理：移除兩個沒有任何呼叫端的函式（功能不變）\n- 內部整理：重載後恢復讀兩筆排程紀錄的重複程式併成一支（功能不變）\n- 內部整理：三份「依角色 ID 找離線資料」的相同函式併成一份（功能不變）",
+    "LastUpdate": 1796486222,
     "CategoryTags": [
       "Inventory"
     ]
