@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.31",
+    "AssemblyVersion": "7.30.0.32",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586960",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586960",
-    "Changelog": "- 遠航探索設定頁的欄位寬度與標籤位置跟著字型大小縮放，字放大後不再擠成一團",
-    "LastUpdate": 1796491982,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652969",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652969",
+    "Changelog": "- Lifestream 忙碌時交易請求交給 Lifestream 拒絕，不再兩個插件同時按同一個交易視窗",
+    "LastUpdate": 1796493207,
     "CategoryTags": [
       "Inventory"
     ]
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823383982",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823383982",
-    "Changelog": "- 宇宙探索建設階段的紀錄改成分星球判斷：換星球不再誤寫成「推進」",
-    "LastUpdate": 1796233553
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652479",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652479",
+    "Changelog": "- 插件載入時重複初始化 ClientStructs 的那段改成失敗也不影響載入\n- 換區或重新載入取消導航網格建置時，剩下的區塊不再繼續在背景建置，建置進度也不再被前一次干擾\n- 遊戲改版後步行／飛行移動或鏡頭轉向失效時，主視窗與 DTR 會列出被停用的項目，不再只在載入時寫一行 log\n- 導航網格快取記下遊戲版本，遊戲改版後各區第一次進入會自動重建，不再沿用改版前的舊網格\n- 寫導航網格快取失敗時不再把剛建好的網格一起丟掉，也不會留下寫到一半的快取檔\n- 讀寫導航網格快取改經緩衝，進入有快取的大地圖時載入約快 3.5 倍\n- 導航網格與尋路排隊時，被取消的請求不再讓後面的工作插隊並行；換區時已作廢的網格讀完也不再發佈",
+    "LastUpdate": 1796493247
   },
   {
     "Author": "Team Wrath",
