@@ -141,7 +141,10 @@ def check(label, cond, detail=""):
 # ── 案例 1：一個外掛炸掉 → warn，其餘照常，炸掉那個沿用既有條目 ──────────
 print("[case 1] 單一外掛失敗 → [warn] + 沿用既有條目")
 report, feed, state, summary, out = run_case(["Alpha", "Bravo", "Charlie"], explode=["Bravo"])
-check("離開碼 0", exit_code_of(report) == 0)
+check("離開碼 3（有外掛沒更新、其餘照寫）", exit_code_of(report) == 3)
+check("尾端 summary 醒目列出沒更新的外掛與原因",
+      any(l.startswith("[summary]") and "沒有更新" in l and "Bravo" in l for l in out.splitlines())
+      and any(l.startswith("[summary]") and "- Bravo:" in l and "retry later" in l for l in out.splitlines()))
 check("hard_fail=False", report.hard_fail is False)
 check("1 筆 warn", len(report.warns) == 1, str(report.warns))
 check("warn 種類是 mirror/Bravo", report.warns[0][:2] == ("mirror", "Bravo"))

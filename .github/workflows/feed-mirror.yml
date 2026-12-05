@@ -107,7 +107,9 @@ jobs:
           # rc 沒被設到（上一步整個沒跑完）也會落進這裡——空字串 != 0，往安全的
           # 方向倒：當成硬失敗。
           rc="${{ steps.mirror.outputs.rc }}"
-          if [ "$rc" != "0" ]; then
+          # rc=3＝有外掛沿用舊條目、其餘照常：這裡不能停，否則成功的外掛也寫不進 feed；
+          # 最後一步（feed 寫完之後）才把 run 標成失敗。
+          if [ "$rc" != "0" ] && [ "$rc" != "3" ]; then
             echo "::error title=mirror 硬失敗::mirror_releases.py 離開碼 '$rc' —— 這一輪不寫 feed（分級與原因見 run summary）"
             exit 1
           fi
@@ -123,7 +125,7 @@ jobs:
             echo "::notice title=mirror 有警告::這一輪不是全綠；那些外掛沿用 feed 既有條目，明細見 run summary"
             grep -n '^\[warn\]' mirror.log
           fi
-          echo "分級通過（離開碼 0、無行首 [FAIL]）。"
+          echo "分級通過（離開碼 $rc、無行首 [FAIL]）。"
 
       - name: 🔴 repo.json 保險（RepoUrl 不可變）
         shell: bash
@@ -194,3 +196,15 @@ jobs:
             echo ""
             echo "\`$subject\`"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # 🔴 一定要排在 commit + push 之後：離開碼 3＝有外掛沒更新（例如建 mirror release 時 GitHub 回 5xx、
+      # 就地重試仍失敗），但其餘外掛已經寫進 feed。把 run 標成失敗才不會「失敗表現成成功」。
+      # if: always() 讓前面某步失敗時也照樣印出沒更新的名單。
+      - name: 🔴 有插件沒更新就標成失敗
+        if: always() && steps.mirror.outputs.rc == '3'
+        shell: bash
+        run: |
+          echo "以下插件沒有更新（沿用舊 feed 條目，下一班排程會重試）："
+          grep '^\[summary\]' mirror.log | grep -v '^\[summary\] targets=' || true
+          echo "::error title=有插件沒有更新::mirror_releases.py 離開碼 3 —— 其餘插件已寫入 feed，名單見上"
+          exit 1

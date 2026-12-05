@@ -19,6 +19,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 import zipfile
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -268,6 +269,56 @@ def gh(*args, check=True):
         # 原樣回傳會被當成正常輸出（曾把 {"message":"Not Found"…} 寫進 feed 的 Changelog）。
         return ""
     return result.stdout.strip()
+
+
+# GitHub 寫入（release create／upload）的就地重試：5xx 與連線錯誤才重試，4xx 一律不重試。
+# 12-06 實例：feed-mirror 建 release 時兩個插件同時收到 HTTP 500，沿用舊條目、run 顯示成功、feed 沒變。
+WRITE_RETRY_DELAYS = (5, 15, 45)
+_sleep = time.sleep
+_HTTP_STATUS_RE = re.compile(r"HTTP (\d{3})")
+_TRANSIENT_MARKERS = ("timed out", "timeout", "connection reset", "connection refused",
+                      "connection closed", "unexpected eof", "eof", "tls handshake",
+                      "no such host", "dial tcp", "temporary failure", "error connecting",
+                      "server error", "bad gateway", "service unavailable", "gateway time-out")
+
+
+def is_transient_error(text):
+    """gh 的錯誤訊息是否屬暫時性（5xx／連線錯誤）。有 4xx 狀態碼就一律不是。"""
+    text = text or ""
+    codes = [int(c) for c in _HTTP_STATUS_RE.findall(text)]
+    if any(400 <= c < 500 for c in codes):
+        return False
+    if any(c >= 500 for c in codes):
+        return True
+    low = text.lower()
+    return any(m in low for m in _TRANSIENT_MARKERS)
+
+
+def gh_write(*args, done_check=None):
+    """gh() 的寫入版：暫時性錯誤就地重試（間隔 WRITE_RETRY_DELAYS），用盡才把最後一個例外丟出去。
+
+    done_check：重試前呼叫；回 True 代表上一次其實已經寫成功（5xx 但伺服器端已建好），直接收工，
+    避免重試撞 422 already exists。
+    """
+    attempt = 0
+    while True:
+        try:
+            return gh(*args)
+        except RuntimeError as exc:
+            if attempt >= len(WRITE_RETRY_DELAYS) or not is_transient_error(str(exc)):
+                raise
+            delay = WRITE_RETRY_DELAYS[attempt]
+            attempt += 1
+            print(f"[retry] gh {' '.join(args[:3])} 暫時性失敗，{delay} 秒後第 {attempt}/"
+                  f"{len(WRITE_RETRY_DELAYS)} 次重試: {_flatten(str(exc), 160)}")
+            _sleep(delay)
+            if done_check is not None:
+                try:
+                    if done_check():
+                        print(f"[retry] 重試前確認 gh {' '.join(args[:3])} 已在伺服器端完成，不再重送")
+                        return ""
+                except Exception:  # noqa: BLE001
+                    pass
 
 
 _RELEASE_SHAPE_JQ = ("{tag: .tag_name, published: .published_at, "
@@ -865,6 +916,19 @@ class MirrorReport:
         with self._lock:
             return bool(self.fatals)
 
+    @property
+    def stale_plugins(self):
+        """沿用舊 feed 條目的外掛 [(name, reason)]（kind==mirror 的 warn）。"""
+        with self._lock:
+            return [(n, r) for k, n, r in self.warns if k == "mirror"]
+
+    @property
+    def exit_code(self):
+        """2＝硬失敗（不寫 feed）；3＝有外掛沒更新但其餘照寫（workflow 要讓 feed 先 commit 再顯示失敗）；0＝全綠。"""
+        if self.hard_fail:
+            return 2
+        return 3 if self.stale_plugins else 0
+
     def print_tail(self):
         """把結果重印一次在 log 尾巴，這樣光看 log 最後 20 行就知道發生什麼事。
         前綴 `[summary]` 是刻意的：workflow 那道「行首 [FAIL] 就停」的保險不能被
@@ -877,6 +941,12 @@ class MirrorReport:
             print(f"[summary][warn] {kind} {name}: {reason}")
         for kind, name, reason in self.fatals:
             print(f"[summary][FAIL] {kind} {name}: {reason}")
+        stale = self.stale_plugins
+        if stale:
+            print(f"[summary] 🔴 {len(stale)} 個插件沒有更新（沿用舊 feed 條目）："
+                  + "、".join(n for n, _ in stale))
+            for n, r in stale:
+                print(f"[summary]    - {n}: {r}")
 
     def _table(self, rows):
         out = ["| 外掛 | 類別 | 原因 |", "| --- | --- | --- |"]
@@ -912,7 +982,7 @@ class MirrorReport:
             lines.append("")
             lines.append(f"其餘 {len(self.ok)} 個外掛照常更新。`mirror` 類的警告代表該外掛"
                          "**沿用 feed 既有條目**（沒有寫入半套資料），下一班（15 分鐘後）"
-                         "自動重試。")
+                         "自動重試；有 `mirror` 類警告時這個 run 會在 feed 寫完後標成失敗。")
             lines.append("")
             lines += self._table(self.warns)
         else:
@@ -1053,14 +1123,22 @@ def mirror_one(internal_name, source_repo, state, by_internal, report=None):
                 raise RuntimeError(f"帳號痕跡閘門不放行上傳：{why}")
 
         if not release_exists:
-            gh("release", "create", public_tag,
-               *[str(f) for f in local_files], str(named_src_zip),
-               "--repo", PUBLIC_REPO,
-               "--title", f"{internal_name} {tag}",
-               "--notes", f"Mirrored from {source_repo}@{tag}")
+            want_names = {Path(str(f)).name for f in local_files} | {named_src_zip.name}
+
+            def _created():
+                got = gh("release", "view", public_tag, "--repo", PUBLIC_REPO,
+                         "--json", "assets", "--jq", "[.assets[].name]", check=False)
+                return bool(got) and want_names <= set(json.loads(got))
+
+            gh_write("release", "create", public_tag,
+                     *[str(f) for f in local_files], str(named_src_zip),
+                     "--repo", PUBLIC_REPO,
+                     "--title", f"{internal_name} {tag}",
+                     "--notes", f"Mirrored from {source_repo}@{tag}",
+                     done_check=_created)
         elif not has_source_asset:
-            gh("release", "upload", public_tag, str(named_src_zip),
-               "--repo", PUBLIC_REPO, "--clobber")
+            gh_write("release", "upload", public_tag, str(named_src_zip),
+                     "--repo", PUBLIC_REPO, "--clobber")
             print(f"[uploaded source asset] {internal_name}: {public_tag}")
         else:
             print(f"[already mirrored] {internal_name}: {public_tag} exists with source asset, "
@@ -1640,6 +1718,7 @@ if __name__ == "__main__":
     _names, _url_shape_arg, _dry_run_arg, _rewrite_urls_arg = _parse_argv(sys.argv[1:])
     _report = main(only=_names or None, url_shape=_url_shape_arg, dry_run=_dry_run_arg,
                    rewrite_urls=_rewrite_urls_arg)
-    # 🔴 離開碼在這裡、而且只在這裡決定。0 = 成功（可能帶 warn），2 = 硬失敗。
-    # workflow 靠這個離開碼決定要不要繼續走到 commit + push。
-    sys.exit(2 if _report.hard_fail else 0)
+    # 🔴 離開碼在這裡、而且只在這裡決定。0 = 成功（可能帶非 mirror 類 warn），2 = 硬失敗，
+    # 3 = 有外掛沿用舊條目（其餘已寫）。workflow 靠它決定要不要走到 commit + push：2 停，0／3 繼續，
+    # 3 在 push 之後才把 run 標成失敗。
+    sys.exit(_report.exit_code)
