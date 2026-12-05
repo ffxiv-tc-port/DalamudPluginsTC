@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.30",
+    "AssemblyVersion": "7.30.0.31",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837481471",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837481471",
-    "Changelog": "- 多角色模式診斷：背包一直讀不到、決定被擋超過 30 秒時記一行（不再只在結束那一刻才看得到）\n- 潛水艇：別的插件正在使用 AutoRetainer 時，進入航行管制面板不再自動開始派遣（等它結束、人還在面板才補開；手動開照常），聊天欄提示一次\n- 改版防護：AutoRetainer 寫死的資料表列號缺列時不再讓插件載入到一半就停（改用內建文字並記一行）\n- 跑一輪就回來：結束通知只留最新一張，不再每跑一趟就在畫面上多疊一張\n- 跑一輪就回來：做完時直接換回原角色，不再先繞去優先角色（或先登出到標題）再換回來\n- 跑一輪就回來：途中插件更新或重新載入後，接著跑完同一趟並照樣換回原角色（不再變成多角色模式一直開著）\n- 對外 IPC：別的插件開啟多角色模式時來源記成「其他插件」，艦隊急停時「跑一輪就回來」的結果正確記為急停\n- 潛水艇：航線計算失敗時立刻中止這一步並說明，不再把任務佇列佔住最長 60 分鐘\n- 多角色模式：背包暫時讀不到的那幾幀不下任何決定（不再把「讀不到」當成「僱員做完了」而立刻換角），並記下等了多久\n- 讓位：稀有品繳交循環跑著的整段都要求 YesAlready／TextAdvance 暫停（包含直接取裝備、搬兵裝庫那幾步）\n- 讓位：AutoRetainer 會替排程點 Talk 的每一種情況，都先要求 TextAdvance 暫停（避免兩邊同幀搶按對話框）\n- 自動前進：走向房屋／工房入口途中逾時、任務被中止或插件更新時，AutoRetainer 會把自己開的自動前進關掉（角色不再一路跑走）\n- 對外事件：別的插件處理 AutoRetainer 事件時出錯，不再連帶中止 AutoRetainer 的任務佇列（只記一行）\n- 角色收尾：等待中的插件被卸載或重載時，AutoRetainer 自動停止等待並在聊天欄提示一次（清空任務佇列不再讓多角色模式卡住）\n- 稀有品繳交循環：一輪繳交一件都沒交出去就停下並說明原因（不再無限往返或謊報「全部繳完」）",
-    "LastUpdate": 1796490006,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586960",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586960",
+    "Changelog": "- 遠航探索設定頁的欄位寬度與標籤位置跟著字型大小縮放，字放大後不再擠成一團",
+    "LastUpdate": 1796491982,
     "CategoryTags": [
       "Inventory"
     ]
@@ -425,7 +425,7 @@
     "Author": "Snowy, KangasZ",
     "Name": "Eureka Helper",
     "InternalName": "EurekaHelper",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "禁地優雷卡的追蹤與輔助工具，也支援新月島的魔法甕尋寶。輸入 /eurekahelper 開啟。\n\n- 追蹤器：加入或建立社群追蹤器，依區域顯示各 NM 的出現狀態\n- NM 天氣時段提醒、鬧鐘、變異怪物追蹤\n- 聖靈位置紀錄、禁地兵裝進度、兵武塔專用面板\n- 尋寶：依幸運胡蘿蔔或魔法聖靈藥的提示推算寶藏位置，標在畫面與地圖上（畫面標示需搭配 Splatoon）\n- 自動上傳到社群追蹤器的動作全部預設關閉\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EurekaHelper",
@@ -459,10 +459,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EurekaHelper.png",
     "Punchline": "禁地優雷卡的 NM 追蹤器、天氣提醒與尋寶輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996574",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996574",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
-    "LastUpdate": 1796048350
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837585925",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837585925",
+    "Changelog": "- 設定視窗與鬧鐘視窗的欄位寬度、清單高度跟著字型大小縮放，字放大後不再擠成一團",
+    "LastUpdate": 1796491958
   },
   {
     "Author": "The Combat Reborn Team",
@@ -541,7 +541,7 @@
     "Author": "Critical_Impact",
     "Name": "Allagan Tools",
     "InternalName": "InventoryTools",
-    "AssemblyVersion": "7.30.0.30",
+    "AssemblyVersion": "7.30.0.31",
     "Description": "追蹤你所有角色、僱員與公會儲物櫃裡的道具，隨時查得到東西放在哪。輸入 /allagantools 開啟。\n\n- 道具清單：用篩選條件建立清單，符合的道具會在背包裡高亮顯示，方便整理與取用\n- 製作規劃：算出所需材料並對照現有庫存；缺的材料標出哪裡買，並可前往商人（需搭配 ItemVendorLocation 與 Lifestream）\n- 市場佈告板價格：透過 Universalis 查詢各世界的價格與成交數\n- 貨幣兌換價值排行：比較各種貨幣換成哪些道具拿到市場上最值錢\n- 道具資訊視窗與滑鼠提示：商人、取得來源、放在哪些地方\n- 任務、怪物、NPC、飛空艇與潛水艇的資料查詢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/InventoryTools",
@@ -569,10 +569,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/InventoryTools.png",
     "Punchline": "追蹤所有角色、僱員與公會儲物櫃的道具，並規劃製作。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837497997",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837497997",
-    "Changelog": "- 市場價格查詢減量：Universalis 不穩時暫停後補查、不再拆成小批多送；重新載入插件後不再把持有道具整批重查",
-    "LastUpdate": 1796490235
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586808",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586808",
+    "Changelog": "- 製作視窗與物品視窗的側欄、上方列、按鈕與圖示尺寸跟著字型大小縮放，字放大後不再擠成一團",
+    "LastUpdate": 1796491976
   },
   {
     "Author": "electr0sheep, Nuko",
@@ -679,7 +679,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "7.30.0.19",
+    "AssemblyVersion": "7.30.0.20",
     "Description": "用 /li 指令、傳送面板或地圖，快速前往其他世界、城內乙太之晶與住宅。\n- 跨界傳送：/li <世界名稱> 前往其他世界或資料中心；/li 不帶參數會回到自己原本的世界\n- 城內乙太之晶：/li <目的地>，或直接點區域地圖上的城內乙太之晶標記\n- 快捷目的地：市場佈告板、個人房屋、公會房屋、公寓、旅店、大國防聯軍、無人島、新月島、渴望灣與行星法恩娜等\n- 傳送面板與收藏視窗（/li panel）：搜尋、收藏與備註傳送點；乙太之光可設定自訂落點，抵達後自動走過去（需搭配 vnavmesh）\n- 地址簿、自訂指令別名、經好友名單前往好友的房屋（/li friend <好友名字>）\n- /li stop 中止目前所有傳送與移動\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Lifestream",
@@ -706,10 +706,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Lifestream.png",
     "Punchline": "用指令或面板快速前往其他世界、城內乙太之晶與住宅。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823385263",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823385263",
-    "Changelog": "- 設定的「一般」分頁各區段改成可收合，點區段名稱展開或收起，開合狀態會記住；第一次打開全部收起、只顯示區段名\n- 撤回「換回原始世界後找不到公會房屋／公寓時多等 5 秒重查」：那次是真的還沒有房屋，行為回到原本\n- 回公會房屋／公寓：從別的世界換回原始世界後，傳送清單一時還沒列出房屋時改為最多再等 5 秒重查，不再立刻判找不到；仍找不到會在聊天欄說明並建議從乙太之光手動前往",
-    "LastUpdate": 1796232548
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837587025",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837587025",
+    "Changelog": "- 內部整理：地圖點擊讀滑鼠座標時直接讀地圖視窗本身，不再先複製一份（行為不變）\n- 內部整理：判斷角色是否還在空中改用遊戲自己的函式，不再讀寫死的記憶體位移（行為不變）\n- 通訊錄與「/li 地址」看得懂中文住宅區名：例如「/li 巴哈姆特 海霧村 5 10」，原本的英文寫法照常可用\n- 自動移動途中換區或登出時停止並清掉剩下的路線，進新區域後不再往舊座標亂走\n- 傳送送出後 5 秒沒開始詠唱或轉場就自動重送一次；再不行就停止並在聊天欄說明原因，不再空等 30 秒\n- 主城都市傳送網先比完全相同的名稱：「陸行鳥廣場」不再傳到「陸行鳥廣場（寵物廣場）」，已站在目的地時提示不傳送\n- 「/li TP 地名」大寫也能正確解析目的地；其他插件在角色未登入時查詢是否有房屋不再收到錯誤\n- Lifestream 自動移動中（任務鏈已空、只剩走路）也會替你拒絕交易請求，並在記錄寫一行說明\n- 「/li 世界 mb」這類以空白接指令的寫法恢復可用；「/li 甲,乙」的第二段不再被自己的抵達提醒擋下\n- 內部整理：宇宙探索直達流程裡重複的提示、選單判斷與轉場判斷各併成一份（功能不變）\n- 內部整理：乙太網路線之後「等讀取畫面」的兩步改成共用一份（功能不變）\n- 內部整理：沒裝 vnavmesh 時的地圖插旗與「vnavmesh 有沒有載入」判斷改成共用一份（功能不變）\n- 內部整理：傳送面板「直接進渴望灣／行星法恩娜／無人島」三顆按鈕共用同一段前置檢查（功能不變）",
+    "LastUpdate": 1796491988
   },
   {
     "Author": "apetih",
@@ -1339,7 +1339,7 @@
     "Author": "daemitus, croizat",
     "Name": "YesAlready",
     "InternalName": "YesAlready",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "照你設定的清單自動按掉確認對話框，不用每次手動按「是」。\n\n- 自訂清單：依文字比對（支援 /正規表示式/）自動按是／否確認框、「確定」框、選單與對話，可限定區域\n- 內建多種遊戲視窗的自動處理，每種可個別開關：分解、精選、魔晶石鑲嵌、僱員探險委託、老主顧交易、任務準備完成確認等\n- 視窗徽章：在能自動處理的遊戲視窗標題旁顯示徽章，點一下就能開關那些選項（預設關）\n- 玩家交易自動確認：只對白名單裡的對象，或在你手動開始的限時期間內生效（預設關）\n- 按住快捷鍵可暫時停用插件，或強制按「是」\n- 其他插件自動執行時可以讓本插件暫時停手\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/YesAlready",
@@ -1364,10 +1364,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/YesAlready.png",
     "Punchline": "自動點擊你指定的各種確認對話框。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960503",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820960503",
-    "Changelog": "- 其他選項：每項的說明平常收成 (?)，滑鼠移上看全文、點一下展開；含警示的照舊常駐；頂端可切換顯示全部說明",
-    "LastUpdate": 1796193234
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586276",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586276",
+    "Changelog": "- 內部整理：拿掉沒有用到的程式碼（按著 Esc 時每一幀的多餘配置也一併拿掉），功能不變\n- 其他選項拿掉「隱藏宇宙探索公告」開關：對應的功能目前停用中，勾了也沒有作用\n- 數量輸入框：讀到的上下限型別不對或下限大於上限時這次不自動送出，不會用錯的範圍送出數量\n- 小修：視窗徽章的遊戲函式沒對上時改寫進一般等級的記錄檔；設定視窗列出「被誰暫停」時不再因別的插件同時改清單而出錯；清單選項記錄多一道防護\n- 別的插件（例如巨集）把某項自動按窗關掉時，設定視窗與狀態列提示會列出是哪幾項，記錄檔也會寫一行\n- 「加入上次看到的」：/yesalready lastok 加的規則改放進「確定」分頁；數量分頁的那顆按鈕改成真的建出數量規則\n- 被別的插件暫停期間放開強制「是」鍵後，恢復接手的那一瞬間不會再被當成還按著而直接按「是」\n- 僱員探險派遣與晚出現的確認框：同一扇視窗只按一次，上一扇沒按成的動作不會跑去按下一扇\n- 自訂回呼：同一個視窗有兩條以上啟用的條目、或有條目沒填視窗名稱時，不再對同一個視窗連送好幾次\n- 「限定區域」的規則在讀不到目前區域時（例如剛開遊戲的標題、選角畫面）改成不按，不再當成不限區域照按\n- 老主顧交易自動交納：判斷不出報酬會不會超過持有上限時，改成這個視窗不自動交並在聊天欄提示，不再每一幀報錯\n- 阻擋清單：會自己每秒補回登記的插件（例如 ICE 跑超過兩小時）不再被時間逾時拿掉，YesAlready 不會在它跑到一半時醒來搶按\n- 插件載入的那一瞬間，別的插件來請 YesAlready 暫停某項自動按窗時改回報「還沒準備好」，對方就不會以為它不會按而跟著按",
+    "LastUpdate": 1796491968
   },
   {
     "Author": "KangasZ",
@@ -1477,7 +1477,7 @@
     "Author": "NightmareXIV",
     "Name": "TextAdvance",
     "InternalName": "TextAdvance",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "跑任務加速插件：\n- 自動跳過任務對話字幕與過場動畫\n- 自動確認任務接取與完成\n- 自動處理委託視窗與相關互動\n- 可整合 Splatoon 標示任務物件、vnavmesh 自動導航至任務目標\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TextAdvance",
@@ -1502,10 +1502,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TextAdvance.png",
     "Punchline": "跑任務加速工具，自動跳過過場動畫",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837205260",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837205260",
-    "Changelog": "- 以物易物：交易後自動合併同一道具的殘疊，下一筆的「任務需求」就選得到夠數量的那一疊（預設開）",
-    "LastUpdate": 1796484912
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837587132",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837587132",
+    "Changelog": "- 設定頁的欄位寬度跟著字型大小縮放，字放大後不再擠成一團",
+    "LastUpdate": 1796491949
   },
   {
     "Author": "Styr1x, PlusoneChiang",
