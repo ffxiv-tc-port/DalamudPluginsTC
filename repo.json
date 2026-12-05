@@ -1617,7 +1617,7 @@
     "Author": "Ice",
     "Name": "Ice's Cosmic Exploration",
     "InternalName": "ICE",
-    "AssemblyVersion": "7.30.0.93",
+    "AssemblyVersion": "7.30.0.94",
     "Description": "宇宙探索自動化：按下開始後自動接取、執行並回報宇宙探索任務，依你勾選的任務與優先順序進行，隨時可停止。\n- 採集、釣魚、製作任務代為完成：採集需搭配 vnavmesh，釣魚需搭配 AutoHook，製作需搭配 Artisan\n- 任務挑選規則：階級順序、沒金星的優先、取得金星後自動停用；任務表可依金星率、平均耗時等效益欄排序\n- 「全職業研究進度」視窗：一頁看各職業的宇宙工具階段與研究項目進度，可直接換到該職業\n- 自動購買宇宙信用點數商店的道具、轉宇宙好運道；達到指定等級或點數時自動停止\n- 機甲行動只顯示資訊（技能範圍、冷卻、事件時間），不施放技能、不走位、不報名\n- 指令 /ice 開啟主視窗，/ice start、/ice stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ICE",
@@ -1640,10 +1640,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ICE.png",
     "Punchline": "自動接取並完成宇宙探索任務，累積研究進度。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836700324",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/836700324",
-    "Changelog": "- 探索計畫票據換證書：補上「任務需求」交出票據那一步（選一疊夠數量的票據再按交給），張數改成受單一疊限制；送出後連對話框都沒出現就改成 1 張再試一次並在聊天欄提示",
-    "LastUpdate": 1796475473
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837373632",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837373632",
+    "Changelog": "- 機甲協助員自動參加：「多解一個任務」改用該任務最近的 P90 耗時估時（和原本估法取大）、這一輪有製作失敗就不再多解；開多解時 ICE 暫停提前量依估時往前推\n- 限定任務票據補位：票據張數相同時，先挑預估耗時短的任務（再比要不要換職業）；補位那行 log 列出各候選的預估秒數\n- 內部整理：轉盤的中止出口改呼叫排程共用的 AbortToStateCheck，刪掉兩個沒有呼叫點的方法（功能不變）\n- 內部整理：確認框文字改用 ECommons 的 SelectYesno.Text，刪掉兩份自寫的讀字函式（功能不變）\n- 內部整理：角色不可用（登出、讀取中）時，協助員自動施放沒在跑就不再每幀組一次停止原因文字（功能不變）\n- 改版防呆：機甲行動系統訊息列號、加入行動的 Condition 101、確認框比對用的 Addon 列號對不上時，各記一行 Information\n- IPC 新增唯讀端點 ICE.PausedByMechaJoin：分辨「機甲協助員自動參加讓 ICE 暫停中（打完會自動接回）」和「跑完這輪就停」\n- 機甲協助員自動參加：和 NPC 對話時，Talk 視窗翻頁前先確認目標還是機甲行動 NPC（換成別的目標就不翻）\n- 機甲協助員自動參加：判斷「別的插件正在用 vnavmesh 移動你」改問 vnavmesh 在走的是不是 ICE 自己的路（ICE 送過路之後也認得出別人）\n- 機甲協助員自動參加：限定任務「等開放」期間（手上沒有任務）也算安全點，整串要 ICE 暫停時不必等滿 20 分鐘\n- 手動跑一輪與協助員自動參加互不搶：整串在跑時三個「立即跑一輪」按鈕停用並說明；手動那一輪進行中整串先等；偵錯視窗的轉盤／購物鈕也會暫停 YesAlready\n- 機甲協助員自動按「加入行動」：職業不是能工巧匠／大地使者就不按並請你換職業；按下後遊戲回「職業不符／未完成特定任務」就本場不再按\n- 機甲協助員自動參加：讀不準駕駛申請／中選旗標（遊戲改版後位置對不上）時不讓整串開始，並說明原因\n- 機甲協助員：ICE 停下時連帶停下自動參加／自動施放，聊天欄改為照實寫停止原因（不再一律寫「停止或緊急停止」）\n- 內部整理：宇宙信用點道具 ID 兩處字面值改用 Shop_Cosmocredits.CosmocreditItemId（功能不變）\n- /ice only 改了勾選的任務後會存檔（重載插件不再回到舊的勾選）\n- 點數購物：等購買結果時跳出的確認框，只有這次真的送出購物才按「是」，不是購物開的照「未預期的確認框」設定處理（預設取消）\n- 票據換證書與點數購物：買不到／換不成時，這次啟動不再每個任務後都回基地重試（重新開始 ICE 或手動跑一輪才再試）\n- 卸載 ICE 時不再留下擋住 AutoRetainer 最多 5 分鐘的壓制租約\n- 宇宙好運道：開著「轉盤視窗出現就啟動 ICE」時，設定頁的「立即執行一次」不再把整套任務自動化叫起來\n- 內部整理：拿掉三個沒有呼叫點的成員（功能不變）\n- 內部整理：點數購物與票據換證書「立即跑一輪」的共同前提檢查收成一份（功能不變）\n- 內部整理：緊急警報與限定任務空檔填補共用同一段「這個任務用哪個職業做」判斷（功能不變）\n- 內部整理：修理、兌換、研究員、轉盤四種 NPC 的「目前區域找不到 NPC 就中止」收成一個方法（功能不變）\n- 內部整理：商店與兌換視窗的五份 AtkValue 邊界檢查讀取收成一份（功能不變）\n- ...and 1 more commits",
+    "LastUpdate": 1796487968
   },
   {
     "Author": "Liza Carvelli",
