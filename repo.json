@@ -780,7 +780,7 @@
     "Author": "Jukka",
     "Name": "NecroLens",
     "InternalName": "NecroLens",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "深層迷宮輔助工具。提供怪物雷達、仇恨、視野範圍等各種資訊。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/NecroLens",
@@ -808,10 +808,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/NecroLens.png",
     "Punchline": "真正的死靈術士永遠瞭若指掌深層迷宮……其他人只是用了高科技而已！",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812997952",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812997952",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
-    "LastUpdate": 1796048343
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197524",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197524",
+    "Changelog": "- 內部整理：移除沒有用到的服務、欄位與函式（插件行為不變）\n- 介面：自動開箱說明加註與 Bossmod Reborn 擇一；主視窗字放大時不再被裁；翻譯回報改指本 org\n- 陷阱名稱改成跟著語言設定切換；怪物資料載入失敗時 log 會記下原因\n- 深層迷宮判定：地圖清單之外再認遊戲資料表標成深層迷宮的地圖，日後新地圖不必等插件更新\n- /pomander：換層讀取中改成提示現在不能用；巡禮道第一個專屬魔陶器也找得到\n- 系統訊息比對：「無法獲得更多的…將其重新放回了寶箱中」單行版本改成比對得到\n- 擬態怪：新梯段或資料未知時，自動開箱不開銀、金寶箱；補上依名稱認擬態怪與友方\n- 自動開箱：關掉疊加層也照樣會開箱；深宮內重新載入插件不再洗出錯誤\n- 自動開箱：銅寶箱改回走近到約 3 米才開，沒開到會再試幾次",
+    "LastUpdate": 1796547305
   },
   {
     "Author": "NightmareXIV",
@@ -1406,7 +1406,7 @@
     "Author": "MidoriKami",
     "Name": "DailyDuty",
     "InternalName": "DailyDuty",
-    "AssemblyVersion": "7.30.0.13",
+    "AssemblyVersion": "7.30.0.14",
     "Description": "追蹤各項每日與每週任務的進度，用待辦清單、重置倒數與聊天訊息提醒你還沒做的項目。\n- 追蹤項目：隨機任務、理符任務、怪物通緝令、友好部族任務、老主顧交易、天書奇談、時尚品鑑、仙人微彩與仙人仙彩等\n- 待辦清單與每日／每週重置倒數計時疊在遊戲畫面上；副本收藏品總表列出各副本還缺哪些收藏品\n- 「帶我去」：按一下就傳送並走到對應的 NPC 或告示板前，隨時可取消；可搭配 Lifestream 傳送、vnavmesh 走路\n- 怪物通緝令：可在抵達告示板後自動接取、接近通緝目標後自動開打（兩項都預設關），開打可交給 WrathCombo\n- 指令 /dd 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/DailyDuty",
@@ -1435,10 +1435,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DailyDuty.png",
     "Punchline": "追蹤每日與每週任務進度，提醒還沒做的項目。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552241",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552241",
-    "Changelog": "- 每週通緝令自動接續在登出當下就停止，換角色登入後不會再多跳一次「沒有接續」的訊息\n- 任務搜尋器隨機任務清單上色：改成遊戲先填好整列再上色，清單資料不完整時只略過上色",
-    "LastUpdate": 1796533098
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197640",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197640",
+    "Changelog": "- 仙人彩／仙人微彩：選著發放員時收到的事件編號記一行診斷（插件行為不變）\n- 待辦清單關掉「可點擊連結」後立刻不能點；任務搜尋器清單標頭還沒建好時不建每日重置計時\n- 挑戰筆記設定：「全部清除」與「任務搜尋器警告」開關改了之後會存檔，下次登入不再回到舊值\n- 討伐輔助只停自己送出的 vnavmesh 路徑與 Lifestream 傳送；走到告示板前卡住時照樣在 5 分鐘時限或進入戰鬥時停下\n- 從別的角色複製設定後，大型任務／團隊任務等清單模組不再永久載入失敗；清單改版時保留仍存在項目的勾選\n- 用角色管理視窗複製設定之後，待辦清單與計時器的樣式不再被舊樣式蓋回",
+    "LastUpdate": 1796547274
   },
   {
     "Author": "liza, qstxiv, & various contributors",
@@ -2206,7 +2206,7 @@
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2230,10 +2230,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/764313177",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/764313177",
-    "LastUpdate": 1795022784,
-    "Changelog": "- 勾了重新排列未排序物品但沒套規則時也會排序；/sortakinda sort 會回報是否排入、沒排入不再吃冷卻"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197714",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197714",
+    "LastUpdate": 1796547290,
+    "Changelog": "- 設定檔讀不懂時只重建一份預設值、寫一次檔（插件行為不變）"
   },
   {
     "Author": "Ice",
@@ -2362,7 +2362,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "塔塔露誇獎",
     "InternalName": "TataruPraise",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "遊戲裡發生事情的時候，用塔塔露的聲音喊一句極短的提示——「完美收工！」「後面！」「排到了！」。不是要太多對話，只是要有聲音。每個情境一句、全部 8 個字以內，情境有副本完成／升等／登入／Gil 里程碑／血量低／背後有人／收到密語／副本排到／組隊邀請／交易請求等，各自獨立開關（預設全部關閉）。播的是事先合成好的語音檔，執行期完全不連網。語音來自本機的 GPT-SoVITS 橋接（預設 http://127.0.0.1:9882），沒有橋接就只是不出聲，不會卡遊戲。設定視窗可以直接編輯每個情境的短句；資訊列上有一格，點一下切換總開關。指令 /tataru 開啟設定視窗，/tataru test 試播一句。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TataruPraise",
@@ -2385,10 +2385,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TataruPraise.png",
     "Punchline": "遊戲裡有事發生就喊一句極短提示，純本機、預設全關。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837496919",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837496919",
-    "LastUpdate": 1796490222,
-    "Changelog": "- 設定頁的輸入欄與冷卻欄寬度跟著字型大小縮放，字放大後不再擠成一團"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197244",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197244",
+    "LastUpdate": 1796547279,
+    "Changelog": "- 設定視窗的滑桿改成放開時才存檔、情境描述的說明框會自動換行；清掉沒人用的舊程式並更新說明文件\n- 別的插件要塔塔露念的句子（例如 AutoRetainer 的「注意！」）會記下來一起預合成，改短句也不會再把它們的語音刪掉；換聲線後可一鍵全部重新合成\n- 前線的兩條 PvP 警示（被大量敵人標記、敵人從後面來）現在真的會響：改用遊戲的隊伍資料判敵我"
   },
   {
     "Author": "yagi2",
