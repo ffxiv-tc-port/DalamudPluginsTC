@@ -220,7 +220,7 @@
     "Author": "NeNeppie",
     "Name": "Avant-Garde",
     "InternalName": "AvantGarde",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "本插件為社群共同維護的專案，目標是為所有提示分類提供完整的裝備清單。\n如需了解如何參與貢獻，請參閱 GitHub 頁面。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AvantGarde",
@@ -244,10 +244,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AvantGarde.png",
     "Punchline": "在時尚品鑑小遊戲的提示旁顯示符合條件的裝備清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817747875",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/817747875",
-    "Changelog": "- 物品詳細視窗的取得方式「可由（職業）製作」改顯示中文職業名（原本是 CRP 這類英文簡稱）",
-    "LastUpdate": 1796134741
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840513887",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840513887",
+    "Changelog": "- 時尚品鑑裝備清單的槽位名改成繁中（頭部、身體、右指…），設定視窗的大小跟著字級放大\n- 時尚品鑑裝備清單：已擁有判斷不再每幀重算；道具彈出視窗的商人與地點改用清單同一筆，地圖旗標插在商人所在的那張圖",
+    "LastUpdate": 1796553704
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1923,7 +1923,7 @@
     "Author": "d87",
     "Name": "BigPlayerDebuffs",
     "InternalName": "BigPlayerDebuffs",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "放大目標狀態欄中由你施加的強化狀態與弱化狀態圖示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BigPlayerDebuffs",
@@ -1946,10 +1946,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/BigPlayerDebuffs.png",
     "Punchline": "放大自己施加的弱化狀態效果",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411344",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411344",
-    "LastUpdate": 1794907193,
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840514019",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840514019",
+    "LastUpdate": 1796553706,
+    "Changelog": "- 停用插件後第一列第 15 個狀態圖示不再被推到第二列；目標狀態欄重建後放大照常套用；拖縮放滑桿時只在放開才存檔"
   },
   {
     "Author": "Infi, PunishedPineapple",
