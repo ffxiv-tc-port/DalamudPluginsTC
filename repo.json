@@ -425,7 +425,7 @@
     "Author": "Snowy, KangasZ",
     "Name": "Eureka Helper",
     "InternalName": "EurekaHelper",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "禁地優雷卡的追蹤與輔助工具，也支援新月島的魔法甕尋寶。輸入 /eurekahelper 開啟。\n\n- 追蹤器：加入或建立社群追蹤器，依區域顯示各 NM 的出現狀態\n- NM 天氣時段提醒、鬧鐘、變異怪物追蹤\n- 聖靈位置紀錄、禁地兵裝進度、兵武塔專用面板\n- 尋寶：依幸運胡蘿蔔或魔法聖靈藥的提示推算寶藏位置，標在畫面與地圖上（畫面標示需搭配 Splatoon）\n- 自動上傳到社群追蹤器的動作全部預設關閉\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EurekaHelper",
@@ -459,10 +459,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EurekaHelper.png",
     "Punchline": "禁地優雷卡的 NM 追蹤器、天氣提醒與尋寶輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837585925",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837585925",
-    "Changelog": "- 設定視窗與鬧鐘視窗的欄位寬度、清單高度跟著字型大小縮放，字放大後不再擠成一團",
-    "LastUpdate": 1796491958
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226530",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226530",
+    "Changelog": "- 更新插件時不再多出 4 行「Not connected to Splatoon」警告；幾處與事實不符的註解改正\n- 陷阱標記的「看過幾次」改成來訪次數，並在離開時存檔\n- 優雷卡內少做白工：仇恨範圍只替看得到的怪建圖形，離開優雷卡後聊天訊息不再逐句比對擊倒訊息\n- 進區時讀伺服器 ID 改用安全讀取，對不上就自己停用；在區外剛加入的追蹤器進副本後不再被自己離開\n- 鬧鐘：編輯時改的音效存得回去；天氣不在該區天氣表的鬧鐘不再讓插件卡住或載入失敗\n- 尋寶提示換區或登出就清掉，不再跟下一區的提示混著篩候選點；手動觸發走向用自己的旗標時急停也停得到\n- 社群回報的 NM 時間另存一欄，不再被追蹤器更新清掉；重連時的舊快照不再蓋掉較新的時間或重新上傳\n- 變異怪提示圈與仇恨範圍預設表改用台服怪物名，原本永遠對不到的 15 隻變異怪現在會顯示",
+    "LastUpdate": 1796547865
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1091,7 +1091,7 @@
     "Author": "NightmareXIV",
     "Name": "Splatoon",
     "InternalName": "Splatoon",
-    "AssemblyVersion": "7.30.0.11",
+    "AssemblyVersion": "7.30.0.12",
     "Description": "在遊戲世界裡疊加你自訂的圖形與文字，把機制範圍、站位與重要物件標示出來。只顯示在你自己的畫面上，其他玩家看不到。\n\n- 圖形與文字標籤數量不限，可放在固定座標，或跟著物件、玩家移動\n- 依區域、戰鬥狀態等條件自動顯示或隱藏\n- 腳本：在腳本分頁瀏覽可用的腳本清單，逐一按鈕安裝；新安裝的腳本預設停用\n- 清單會標示哪些腳本啟用後會自己操作遊戲\n- /sf 依名稱尋找周遭的物件\n- 插件本身不附帶任何預設，需自行製作或匯入\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Splatoon",
@@ -1116,16 +1116,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Splatoon.png",
     "Punchline": "在遊戲畫面上疊加自訂的範圍、路標與提示。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552440",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552440",
-    "Changelog": "- 版面編輯的觸發條件／距離限制／凍結／區域選單、多語字串欄、腳本設定與優先順序選單的欄位寬度跟著字型大小縮放，字放大後不再擠成一團",
-    "LastUpdate": 1796533116
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227430",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227430",
+    "Changelog": "- 設定備份前段失敗時不再照樣產生空備份檔\n- 腳本載入更穩：初始化失敗不留半套、關遊戲時不載入、監看安裝目錄不再無限重載，過期快取自動清掉\n- 畫面修正：線段擷取座標、AND 模式的名牌圖示條件、注意視窗佇列上限，繪製中途出錯不再弄亂介面\n- 腳本載入失敗清單記對檔案、垃圾桶不會再刪到正常的腳本；腳本快取壞掉時自動重編\n- 設定檔存檔不再丟掉暫時關掉的觸發器、距離限制與凍結設定；匯出字串維持原樣\n- 舊繪製引擎的填色迴圈加上限：極端的錐形角度、甜甜圈寬度或矩形長度不再讓遊戲卡死\n- 匯入欄位為空的圖層不再讓整份設定存不了檔；單一圖層或腳本出錯只略過它自己，其他照常繪製\n- 腳本來源信任判準改比正規化後的網址：帶「..」的連結與非 HEAD 的版本不再被當成可信來源",
+    "LastUpdate": 1796547885
   },
   {
     "Author": "Infi",
     "Name": "Submarine Tracker",
     "InternalName": "SubmarineTracker",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "+ 追蹤目前的潛水艇配置、航線與所需時間\n+ 潛水艇配置建構器，協助改良配置並最佳化經驗值\n+ 可自訂的返航與維修通知\n+ 內建豐富資訊的 Helpy 助手\n+ 自訂戰利品總覽，含歷史紀錄與匯出功能\n+ 多種疊加層輔助你完成每日任務\n+ 支援多個公會\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SubmarineTracker",
@@ -1150,10 +1150,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SubmarineTracker.png",
     "Punchline": "潛水艇的事，不能說。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/792963872",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/792963872",
-    "Changelog": "- 總覽「返回後顯示維修狀態」勾選框恢復作用：取消勾選時顯示目前記錄的最低耐久，不再扣除本次航線的預估損耗",
-    "LastUpdate": 1795637160
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226706",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226706",
+    "Changelog": "- 主選單拿掉連到上游翻譯網站的「在地化」項目（原本誤連到 Discord）\n- 航點名稱不再重複字母，解鎖進度與物品出處只列台服已有的航點，地圖名稱改用遊戲內繁中名稱\n- 名稱顯示選「縮寫」不再出錯，公會順序與隱藏設定只在完整讀到資料庫後才整理，InventoryTools 沒回應時只提示一次\n- 戰利品紀錄：日期改用本地時間顯示與篩選，自訂期間沒設結束日＝不限，刪除收藏會存檔，計數讀不到時視窗不再出錯\n- 返回通知：同時返回的多艘潛水艇都會送出 Discord 通知，未登入期間返回的登入後補送，重載插件不再重送舊的；離線模式沒有上傳許可權時改由本機送出\n- 配置器與航線疊加層：計算出錯不再永遠停在「載入中」、升級路線沒有可用組合會說明，「只顯示目前公會」與燃料持有數恢復作用",
+    "LastUpdate": 1796547858
   },
   {
     "Author": "MgAl2O4",
@@ -1193,7 +1193,7 @@
     "Author": "veyn, croizat",
     "Name": "Visland",
     "InternalName": "visland",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "自動化採集、開拓工坊排班等無人島相關作業。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/visland",
@@ -1220,10 +1220,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/visland.png",
     "Punchline": "自動化無人島各項活動",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820895250",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/820895250",
-    "Changelog": "- 採集路線視窗：開著時不再每幀重算航點標籤與乙太之光清單，減少卡頓",
-    "LastUpdate": 1796191947
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226681",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226681",
+    "Changelog": "- 開拓工房請求整合：「最小／最大」系列模式換掉的改成當天最後一份排程，補出來的生產日不再打掉中間那份\n- 採集路線：IPC 與 exectemp 開始的路線照第一步的尋路設定走；採集點標記配對修正；第一步也能「在上方／下方插入」\n- 出口、耕地、牧場：事件處理器指標為空時不再解參考（出口這一次不出售並寫 log，除錯頁畫「?」）\n- 採集路線匯入：剪貼簿內容格式不對時一律在聊天欄說明，不再從視窗繪製擲出錯誤；匯入的空白欄位補回預設\n- 採集：自動採集沒開時，打開採集視窗不再排入用不到的等待工作，也不再在視窗關掉後留下錯誤或 20 秒逾時\n- 採集路線與一鍵巡島改用 vnavmesh 帶擁有者的移動端點，停的時候只停 visland 自己送的路徑\n- 一鍵巡島：途中 YesAlready 壓不住了就停下；停止與急停時停 vnavmesh 出錯也確實停得下來\n- 採集路線：副本暫停後因逾時、回到別張地圖或沒開自動接續而不接續時，在聊天欄提示路線維持暫停與接續方法\n- 開拓工房：排程分頁的待辦步驟擲例外或等不到無人島資料時，不再讓整頁一直停用\n- 採集路線：精選結果與精製魔晶石確認框改成先請 YesAlready 讓開再按，兩個插件不會同一扇窗各按一次\n- 介面：缺料總表的需求範圍、採集路線進階選項等下拉選單的開關次數修正，不再開了沒關或關兩次\n- 採集路線：開始新路線時先收掉正在跑的那條並清掉暫停，暫停時不會再被推著往航點走\n- 採集路線：航點比站得到的地面高一點時也算到點，不再在站位上跳兩下後停下路線\n- 採集路線：精製魔晶石、精選、傳送、換職業、上坐騎、互動、等採集力不再無限重試，卡住時跳過或停下並在聊天欄說明",
+    "LastUpdate": 1796547851
   },
   {
     "Author": "veyn",
@@ -1583,7 +1583,7 @@
     "Author": "Ice",
     "Name": "Chilled Leves",
     "InternalName": "ChilledLeves",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "理符任務輔助工具：讓你挑選想接的理符任務，並自動前往接取、執行與繳交。注意：必須先安裝 vnavmesh 才能使用。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChilledLeves",
@@ -1608,10 +1608,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChilledLeves.png",
     "Punchline": "理符任務，冰鎮上桌。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996500",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996500",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白",
-    "LastUpdate": 1796048360
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226531",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226531",
+    "Changelog": "- 清理理符插件沒有用到的程式碼（插件行為不變）\n- 理符插件診斷：記下確認框文字、都市傳送網選單內容、到達時的高度差（只寫 log，不改行為）\n- 理符插件的視窗與自動化每幀少做重複工作（工作清單、主視窗、vnavmesh 狀態、已接理符判斷）\n- 優先理符刷取：執行中打開「選擇 NPC」不再讓自動化自己停掉；職業下拉只列支援的漁師並正確顯示；換提醒音效不必重載\n- 交納理符後不再於交納視窗關閉中的那幾幀重複按交納鈕\n- 卸載或更新插件時，執行中被跳過的理符不再從工作清單消失；按停止時先撤掉自己送給 vnavmesh 的移動\n- 理符自動化：釣魚理符只接清單上那一張、額度不夠的大規模理符改做下一張、卡住會自己停下並在聊天欄說明原因",
+    "LastUpdate": 1796547859
   },
   {
     "Author": "Ice",
@@ -2462,7 +2462,7 @@
     "Author": "Caraxi",
     "Name": "Simple Tweaks Plugin",
     "InternalName": "SimpleTweaksPlugin",
-    "AssemblyVersion": "7.30.0.14",
+    "AssemblyVersion": "7.30.0.15",
     "Description": "收錄聊天、指令、介面、提示、便利性等各類小調整，在不大幅改變遊戲的前提下讓日常操作更順手。每一項都能個別開關，預設全部關閉。\n- 輸入 /tweaks 開啟設定視窗，逐項啟用與設定\n- 例：修正「/target」指令、總是選「是」、HP 條顯示護盾、顯示食物與藥品的預期數值\n- 內建台服用語的繁體中文介面\n- 不上報使用統計\n- 遊戲改版後有項目對不上時，只停用受影響的項目，其他照常運作\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SimpleTweaksPlugin",
@@ -2487,9 +2487,9 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SimpleTweaksPlugin.png",
     "Punchline": "收錄各類可個別開關的小調整，讓日常操作更順手。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824911338",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/824911338",
-    "Changelog": "- 副本確認視窗職業切換：先確認職業圖示存在才修改，避免在確認視窗開著時啟用這個功能讓遊戲崩潰",
-    "LastUpdate": 1796260444
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227463",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227463",
+    "Changelog": "- 「鍵盤遊戲模式」與「螢幕截圖增強」快捷鍵停用時，鍵盤監聽執行緒會真的結束，不再每開關一次留下一條\n- 「鍵盤遊戲模式」與「螢幕截圖增強」快捷鍵的鍵盤監聽改用正確的系統訊息結構，收到系統訊息時不再寫壞記憶體\n- 幾個小修正：固定呼喊頻道關掉再開仍有效、改進製作筆記不再卡住、總是選「是」先判節點型別、內建繁中時不顯示「更新翻譯」按鈕\n- 出錯自動停用 tweak 時，停用途中再出錯不會讓其餘出錯的 tweak 漏停；「/tweaks 不存在的名稱」會回報無效名稱；載入途中被卸載時不再重新掛上\n- 沒啟用的 tweak 卸載時不再把設定檔蓋回預設值；搜尋 tweak 時標籤恢復作用\n- 追蹤陳舊的樂譜：打勾只改滑過的那一張，不再影響別的插件查解鎖狀態；提示相關特徵碼對不上時只停用相依的部分\n- 修正「/target」指令：/選中、/ta 也能用名字選目標；打過不帶名字的選中指令後，戰鬥中的其他錯誤訊息不再清掉目標",
+    "LastUpdate": 1796547835
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "EurekaHelper": "v7.30.0.8",
+  "EurekaHelper": "v7.30.0.9",
   "Accountant": "v7.30.0.2",
   "AutoRetainer": "v7.30.0.34",
   "Saucy": "v7.30.0.11",
@@ -10,12 +10,12 @@
   "WrathCombo": "v7.30.0.43",
   "LatihasChocobo": "v7.30.0.3",
   "Artisan": "v7.30.0.66",
-  "Splatoon": "v7.30.0.11",
+  "Splatoon": "v7.30.0.12",
   "vnavmesh": "v7.30.0.7",
   "InventoryTools": "v7.30.0.33",
-  "visland": "v7.30.0.8",
+  "visland": "v7.30.0.9",
   "Lifestream": "v7.30.0.20",
-  "SubmarineTracker": "v7.30.0.3",
+  "SubmarineTracker": "v7.30.0.4",
   "YesAlready": "v7.30.0.9",
   "GatherbuddyReborn": "v7.30.0.30",
   "ItemVendorLocation": "v7.30.0.3",
@@ -47,7 +47,7 @@
   "vfaux": "v7.30.0.1",
   "Marketbuddy": "v7.30.0.39",
   "Gearsetter": "v7.30.0.1",
-  "ChilledLeves": "v7.30.0.6",
+  "ChilledLeves": "v7.30.0.7",
   "BOCCHI": "v7.30.0.7",
   "ICE": "v7.30.0.95",
   "TCToolbox": "v7.30.0.54",
@@ -71,5 +71,5 @@
   "TataruPraise": "v7.30.0.3",
   "GilDelta": "v7.30.0.3",
   "HoardFarm": "v7.30.0.6",
-  "SimpleTweaksPlugin": "v7.30.0.14"
+  "SimpleTweaksPlugin": "v7.30.0.15"
 }
