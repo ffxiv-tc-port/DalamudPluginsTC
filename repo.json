@@ -1887,7 +1887,7 @@
     "Author": "WildWolf",
     "Name": "MonsterDex",
     "InternalName": "DeepDungeonDex",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "即時顯示深層迷宮魔物的仇恨類型、威脅程度、狀態弱點及重要機制概覽。\n威脅程度主要供單人攻略參考，資料來自社群蒐集；原名 DeepDungeonDex。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MonsterDex",
@@ -1914,10 +1914,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeepDungeonDex.png",
     "Punchline": "即時顯示深層迷宮魔物資料。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/762002058",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/762002058",
-    "LastUpdate": 1794978407,
-    "Changelog": "- 設定檔讀不進來時先備份原檔再改用預設值，之後儲存不會讓原本的設定直接消失"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840376619",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840376619",
+    "LastUpdate": 1796550970,
+    "Changelog": "- 內建備援資料同步：灰色炸彈改用台服正確的魔物編號，正統優雷卡 51～100 層移除重複的一筆\n- 新安裝（還沒有設定檔）時介面語言預設為繁體中文\n- 目標資訊與樓層指南視窗出現時不再搶走焦點、不再擋住 ESC 與遊戲的關窗\n- 連不上 GitHub 時語言檔也改用內建資料；資料更新後備註不再消失；執行中切換語言，標籤與樓層指南也跟著換\n- 移除沒有用到的程式碼與字型檔（插件行為不變）\n- 建置時資料子模組沒初始化就直接失敗；內建備援資料讀取加鎖、兩種路徑分隔字元都認得\n- 繁中備註太長時改成逐字換行，不再被視窗右緣裁掉"
   },
   {
     "Author": "d87",
