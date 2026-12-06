@@ -1682,7 +1682,7 @@
     "Author": "veyn",
     "Name": "Easier Faux Hollows",
     "InternalName": "vfaux",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "幻巧拼圖求解輔助。以 ezFauxHollows 為基礎，但改用已知圖樣資料庫比對，而非通用求解演算法，因此需要翻開的格數更少。開啟幻巧拼圖介面後會直接在遊戲原生面板上為各格著色：藍色代表已確定的雙劍、黃色代表已確定的箱子或寶箱、紫色代表可能的狐狸，綠色則是目前期望值最高的格子。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vfaux",
@@ -1705,10 +1705,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vfaux.png",
     "Punchline": "以已知圖樣求解幻巧拼圖",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758405083",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758405083",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794907014
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840562871",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840562871",
+    "Changelog": "- 幻巧拼圖：認不得盤面時跳通知說明沒有提示、盤面沒變就不重算、「優先找雙劍」選項會存檔、卸載時還原格子顏色、視窗大小跟著字級\n- 幻巧拼圖盤面改照遊戲自己的查法讀取，改版版面對不上時只會停用不會讓遊戲崩潰；旋轉的箱子不再讓整盤失效、異常紀錄每次開窗最多一行",
+    "LastUpdate": 1796554701
   },
   {
     "Author": "Chalkos",
@@ -2142,7 +2142,7 @@
     "Author": "Felys, aers",
     "Name": "EnemyListDebuffs",
     "InternalName": "EnemyListDebuffs",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "在敵對列表上以圖示與倒數計時顯示你對每個敵人施加的弱化狀態（DoT），多目標時更容易追蹤自己的持續傷害。原始實作由 aers 完成。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EnemyListDebuffs",
@@ -2165,10 +2165,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EnemyListDebuffs.png",
     "Punchline": "追蹤你的 DoT 不該那麼麻煩。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411101",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411101",
-    "LastUpdate": 1794907057,
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840563464",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840563464",
+    "LastUpdate": 1796554689,
+    "Changelog": "- 敵對列表弱化狀態設定視窗：沒有敵人時也顯示測試圖示、拖動時不再每幀存檔、視窗大小跟著字級、更新間隔最低 16 毫秒\n- 敵對列表的列改照遊戲自己的查法找，改版版面對不上時只會停用不會讓遊戲崩潰；建立節點中途失敗會拆乾淨\n- 敵對列表弱化狀態顯示修正：找不到敵人時藏起舊圖示、在 PvP 區重載不再顯示、狀態格掃到 60 格"
   },
   {
     "Author": "MidoriKami",
