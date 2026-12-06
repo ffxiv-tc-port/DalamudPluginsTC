@@ -187,7 +187,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "Avarice",
     "InternalName": "Avarice",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "戰鬥定位輔助疊加層：\n- 標示背後／側面判定範圍與最大近戰距離\n- 顯示玩家攻擊判定像素，命中／未命中可觸發 VFX 或聊天訊息\n- 預測下一輪判定並依職業客製化提示\n- 支援 Splatoon 整合與多套設定檔\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Avarice",
@@ -211,10 +211,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Avarice.png",
     "Punchline": "顯示背後／側面判定範圍與命中回饋",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996582",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812996582",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白；PunishLib 共用設定檔讀不懂時先備份再照常載入，不再整個插件載入失敗",
-    "LastUpdate": 1796048363
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636551",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636551",
+    "Changelog": "- 修正忍者畫焦點目標的預判扇形時讀錯目標的減益，並只計算目前職業的預判\n- 插件卸載與載入收尾更穩：技能追蹤沒啟用過就不在卸載時建立，啟用失敗也不影響其他功能\n- 載入時不再整張建立技能、狀態、特性、敵人資料表，並清掉沒人使用的輔助函式\n- 方位命中判定只處理自己的技能，不再為每個人的每個技能效果先建一份大結構\n- 方位疊加層出錯時改成停止繪製，不再變成蓋住全螢幕、會擋滑鼠的錯誤面板\n- 修正設定視窗停在「統計」分頁、拖到畫面邊緣時可能讓遊戲崩潰\n- 讀取別的插件共享資料改走快取，長時間掛著不再越積越多",
+    "LastUpdate": 1796556066
   },
   {
     "Author": "NeNeppie",
@@ -292,7 +292,7 @@
     "Author": "Kouzukii",
     "Name": "Character Panel Refined",
     "InternalName": "CharacterPanelRefined",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "Character Panel Refined 精簡了角色狀態面板中的無用資訊，並加入了暴擊與直擊機率等實用數值，以及預估輸出傷害，方便比較裝備優劣。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/CharacterPanelRefined",
@@ -317,10 +317,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/CharacterPanelRefined.png",
     "Punchline": "精簡角色面板，只留暴擊、直擊等實用數值。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758409044",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758409044",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794906972
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636713",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636713",
+    "Changelog": "- 裝備等級同步的除錯紀錄只在進出同步時各記一行，不再洗版；清掉沒有用到的程式碼（插件行為不變）\n- 角色視窗開著遇到等級同步時，替代 GCD 列會跟著出現或隱藏；切換「使用遊戲語言」後 GCD 增益名也跟著換\n- 遊戲改版時角色視窗擴充不再整個消失：裝備等級同步偵測對不上只停用那一項並標「?」，預估傷害與道具提示改寫多了版面檢查\n- 角色視窗開著時停用插件不再留下壞掉的說明文字；設定視窗停靠成頁籤時不再打亂其他插件的介面",
+    "LastUpdate": 1796556083
   },
   {
     "Author": "Infi, Anna",
@@ -507,7 +507,7 @@
     "Author": "img02",
     "Name": "Hunt Helper",
     "InternalName": "HuntHelper",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "顯示標記重生點的狩獵地圖、A級討伐車隊記錄器（可匯出/匯入分享）、語音播報、聊天通知，以及S級討伐重生計數器\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/HuntHelper",
@@ -532,10 +532,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/HuntHelper.png",
     "Punchline": "狩獵任務雷達＋車隊記錄器＋通知＋S級討伐輔助工具等一應俱全。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045215",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045215",
-    "Changelog": "- HuntHelper：地圖設定面板、鄰近怪物清單、優先目標標籤、討伐路線視窗與出現點搜尋的寬度與間距照字級縮放，字放大時不再擠在一起",
-    "LastUpdate": 1796544057
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636712",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636712",
+    "Changelog": "- HuntHelper：語音通知改成先訂閱完成事件並加上例外保護，選不到語音時不再中斷\n- HuntHelper：地圖選項改完就存檔、用關閉鈕關地圖後指向菱形會消失、找不到乙太之光時會提示\n- HuntHelper：血量百分比不再顯示成「%%」、/hh2save 存到正確的預設組、空車隊下 /hhn 改印 Nothing Left\n- HuntHelper：別的插件的 IPC 出錯時不再打斷 HuntHelper 載入、卸載與發現通知，列車匯入改在框架執行緒套用\n- HuntHelper：沒選用下載底圖時不再連線檢查底圖版本（預設設定零連線）\n- HuntHelper：視窗繪製出錯時不再把樣式殘留到其他插件的視窗，背景掃描同時暫停、錯誤只記一次\n- HuntHelper：匯入碼先驗過再套用，壞掉或對不上的碼只顯示「沒有可匯入的資料」、不再擲例外\n- HuntHelper：狩獵車隊清單與出現點的「已佔用／記錄中」改存設定目錄，插件更新後不再歸零",
+    "LastUpdate": 1796556062
   },
   {
     "Author": "Critical_Impact",
@@ -747,7 +747,7 @@
     "Author": "JayceOfSpades",
     "Name": "Mini-Mappingway",
     "InternalName": "MiniMappingway",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "在小地圖上顯示好友與公會成員的插件。可在設定中自訂標記樣式，並切換是否顯示好友、公會成員或兩者！圖示由 twitter 上的 @Miendoodle 繪製。感謝 nya 提供的點子！\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MiniMappingway",
@@ -771,10 +771,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/MiniMappingway.png",
     "Punchline": "在小地圖上顯示好友與公會成員的插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212105",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212105",
-    "Changelog": "- PvP 雷達：敵我改用隊伍資料判斷，前線不再把敵人畫成友方色；判不出敵我的玩家改畫灰色",
-    "LastUpdate": 1796547571
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636736",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636736",
+    "Changelog": "- 小地圖每幀畫標記時不再配置記憶體走訪名單（插件行為不變）\n- 發版包不再夾帶用不到的 System.ServiceModel 等 21 個 DLL，清掉沒有用到的舊設定視窗（插件行為不變）\n- 別的插件用數字顏色註冊新來源時，打開設定視窗不再變成錯誤面板；同一格換人時不再沿用前一個人的顏色\n- 介面縮放不是 100% 時小地圖標記與 PvP 雷達不再被裁掉一角；設定視窗跟著字級放大\n- 進住宅室內與同一區域換地圖後，小地圖標記距離不再沿用上一張地圖的比例；載入時不再在背景執行緒讀遊戲介面",
+    "LastUpdate": 1796556064
   },
   {
     "Author": "Jukka",
@@ -2174,7 +2174,7 @@
     "Author": "MidoriKami",
     "Name": "Mappy",
     "InternalName": "Mappy",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.10",
     "Description": "以獨立視窗取代遊戲內建的地圖，按地圖鍵開啟的就是它。輸入 /mappy 開啟設定。\n\n- 地圖視窗可縮放、鎖定、淡出，每種圖示可個別設定是否顯示、大小與顏色\n- 搜尋地圖、乙太之光與興趣點；任務、F.A.T.E.、旗標紀錄各有清單視窗，點一下就置中地圖\n- 好友與公會成員分色顯示；新月島與博茲雅的緊急遭遇戰顯示階段、剩餘時間與參加人數\n- 右鍵「移動到這裡」、點都市傳送網標記傳送（需搭配 Lifestream）\n- 在地圖上畫出 vnavmesh 正在走的路線（需搭配 vnavmesh）\n- 其他插件可以把標記與路線畫到這張地圖上\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Mappy",
@@ -2197,10 +2197,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Mappy.png",
     "Punchline": "取代遊戲內建地圖，可自訂圖示並加上搜尋與清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045614",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045614",
-    "LastUpdate": 1796544053,
-    "Changelog": "- Mappy：設定、危命任務清單、任務清單、旗標紀錄與地圖選擇視窗的間距、列高與視窗最小尺寸照字級縮放，字放大時不再擠在一起"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840637146",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840637146",
+    "LastUpdate": 1796556053,
+    "Changelog": "- 地圖右鍵選單開著時不再每幀查詢 Lifestream／vnavmesh 與掃插件清單；查詢失敗也不再每幀記一行\n- 關地圖時不再當場寫設定檔，改在下一幀由框架執行緒存；卸載時只存一次\n- 插件標記：來源名限 64 字、被拒絕的記錄改成每分鐘最多一行；設定頁「插件標記」分頁也列出以前出現過的來源，可以改開關或移除\n- 地圖繪製時查不到資料表的列，改成當非頭目／提示文字留空，不再讓地圖視窗進錯誤面板\n- 戰爭迷霧貼圖的背景計算出錯時改記一行說明並略過這次更新，地圖底紋被材質模組換成別的尺寸也不會越界\n- 戰爭迷霧：卸載時繪圖 hook 不再有機會擲例外；找不到繪圖指令函式時不再每幀走寫死位移的指標鏈\n- 別的插件放上不存在的圖示時，地圖改畫問號，不再整個變成錯誤面板；設定頁「圖示設定」分頁也不會因此永久打不開\n- 開著危命任務清單、任務清單、旗標清單或地圖選擇視窗時停用或更新 Mappy，不再卸載失敗（之前會讓這場遊戲無法重新載入 Mappy）"
   },
   {
     "Author": "MidoriKami",
