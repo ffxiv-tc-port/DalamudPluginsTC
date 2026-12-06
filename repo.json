@@ -3,7 +3,7 @@
     "Author": "Ottermandias",
     "Name": "Accountant",
     "InternalName": "Accountant",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "記錄多名角色的僱員、飛空艇、潛水艇、乙太轉輪與作物計時器，\n以及其他各種雜項任務進度。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Accountant",
@@ -36,10 +36,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Accountant.png",
     "Punchline": "角色任務計時器。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695166",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695166",
-    "Changelog": "- 清掉重複與沒有作用的程式碼（插件行為不變）\n- 房屋拆除通知改為中文顯示；作物計時的「推測時間」記號不再提早 8 小時消失\n- 作物施肥：選了施肥卻取消時，之後的聊天訊息不再被誤當成那一格的施肥結果\n- 設定視窗：子視窗被裁掉時也正確收尾，排序分頁的拖曳與 ID 堆疊不再不平衡\n- 確認框與選單的偵測：讀文字出錯時照樣交還給遊戲，不會讓遊戲結束；拿掉三條沒人用的視窗掛鉤\n- 遊戲表讀取失敗時只停用那一項，不再讓整個插件載入失敗\n- 從 AutoRetainer 同步時改用角色的原始伺服器，跨服旅行中寫入的角色不再對不上；輪詢出錯時不再每幀重試、也不拖垮其他計時器\n- 修正房屋拆除倒數會越來越快的問題；計時檔判定無效時不再刪檔",
-    "LastUpdate": 1796557242,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867869",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867869",
+    "Changelog": "- 仙人仙彩開獎時刻改為台服的週六 21:00（原本誤算成 20:00）",
+    "LastUpdate": 1796560409,
     "CategoryTags": [
       "Inventory"
     ]
@@ -425,7 +425,7 @@
     "Author": "Snowy, KangasZ",
     "Name": "Eureka Helper",
     "InternalName": "EurekaHelper",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "禁地優雷卡的追蹤與輔助工具，也支援新月島的魔法甕尋寶。輸入 /eurekahelper 開啟。\n\n- 追蹤器：加入或建立社群追蹤器，依區域顯示各 NM 的出現狀態\n- NM 天氣時段提醒、鬧鐘、變異怪物追蹤\n- 聖靈位置紀錄、禁地兵裝進度、兵武塔專用面板\n- 尋寶：依幸運胡蘿蔔或魔法聖靈藥的提示推算寶藏位置，標在畫面與地圖上（畫面標示需搭配 Splatoon）\n- 自動上傳到社群追蹤器的動作全部預設關閉\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EurekaHelper",
@@ -459,10 +459,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EurekaHelper.png",
     "Punchline": "禁地優雷卡的 NM 追蹤器、天氣提醒與尋寶輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840707111",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840707111",
-    "Changelog": "- 送出聊天訊息時先把訊息內容固定住再交給遊戲，避免偶發送出不完整或錯誤的內容",
-    "LastUpdate": 1796557461
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867958",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867958",
+    "Changelog": "- 仇恨範圍：既有的 AggroRanges.json 一次性更新沒動過的預設條目（化石暴龍改名龍化石、被誤登記成視覺型的怪改回正確型別），手動調整過的不碰",
+    "LastUpdate": 1796560421
   },
   {
     "Author": "The Combat Reborn Team",
@@ -1057,8 +1057,8 @@
     "Author": "Sonar Team",
     "Name": "Sonar",
     "InternalName": "SonarPlugin",
-    "AssemblyVersion": "7.30.0.9",
-    "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要主動回報你遇到的危險標的與 F.A.T.E.，需另外開啟（伺服器指定鎖定的項目除外，詳見連線設定的說明）\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "AssemblyVersion": "7.30.0.10",
+    "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要主動回報你遇到的危險標的與 F.A.T.E.，需另外開啟（伺服器指定鎖定的項目除外，詳見連線設定的說明）\n- 連線關閉時與 HuntHelper 的通知重疊；兩個都裝的話，建議只在其中一個開啟聊天通知\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SonarPlugin",
     "Tags": [
@@ -1082,16 +1082,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SonarPlugin.png",
     "Punchline": "追蹤危險標的與 F.A.T.E.，可接收其他玩家的回報。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840363379",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840363379",
-    "Changelog": "- 連線 Sonar 伺服器失敗時寫進 log（原本非同步的連線失敗與連線中的例外都被靜默吞掉）\n- 危險標的清單少建兩個永遠是空的視圖，每 0.4 秒少跑兩次背景篩選\n- 設定頁除錯區塊與 F.A.T.E. 進度條照字級縮放，「關於」頁的插件名不再帶版本號\n- 設定檔缺 Sonar 核心設定段或版本較新時，「全域回報貢獻」不再被靜默打開\n- /sonarload 等隱藏指令的警告不再叫人改用 /sonaron（那其實是打開回報貢獻）\n- 連線設定的說明補上三項會送出的資料：伺服器鎖定的回報、存在確認、完整性檢查\n- 聊天欄的危險標的與 F.A.T.E. 通知改成繁體中文（「A級：…」「F.A.T.E.：…」「已被擊倒」）\n- 宇宙探索地圖不再每 0.4 秒讀取任務公告視窗（上游尚未完成、結果沒有用到）\n- 音效提醒一律在遊戲主執行緒播放：連線收到別人的回報時不再從網路執行緒直接呼叫遊戲音效\n- F.A.T.E. 與地圖名稱改用遊戲內的繁體中文；遊戲裡還沒有的才退回簡體中文，不再顯示日文",
-    "LastUpdate": 1796550666
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868511",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868511",
+    "Changelog": "- AI 聲明檔註明：上游原文只適用上游程式碼，本 fork 的修改含 AI 協作\n- 插件說明與連線設定的說明加註：連線關閉時與 HuntHelper 的通知重疊，建議只在其中一個開聊天通知",
+    "LastUpdate": 1796560446
   },
   {
     "Author": "NightmareXIV",
     "Name": "Splatoon",
     "InternalName": "Splatoon",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "在遊戲世界裡疊加你自訂的圖形與文字，把機制範圍、站位與重要物件標示出來。只顯示在你自己的畫面上，其他玩家看不到。\n\n- 圖形與文字標籤數量不限，可放在固定座標，或跟著物件、玩家移動\n- 依區域、戰鬥狀態等條件自動顯示或隱藏\n- 腳本：在腳本分頁瀏覽可用的腳本清單，逐一按鈕安裝；新安裝的腳本預設停用\n- 清單會標示哪些腳本啟用後會自己操作遊戲\n- /sf 依名稱尋找周遭的物件\n- 插件本身不附帶任何預設，需自行製作或匯入\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Splatoon",
@@ -1116,16 +1116,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Splatoon.png",
     "Punchline": "在遊戲畫面上疊加自訂的範圍、路標與提示。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227430",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840227430",
-    "Changelog": "- 設定備份前段失敗時不再照樣產生空備份檔\n- 腳本載入更穩：初始化失敗不留半套、關遊戲時不載入、監看安裝目錄不再無限重載，過期快取自動清掉\n- 畫面修正：線段擷取座標、AND 模式的名牌圖示條件、注意視窗佇列上限，繪製中途出錯不再弄亂介面\n- 腳本載入失敗清單記對檔案、垃圾桶不會再刪到正常的腳本；腳本快取壞掉時自動重編\n- 設定檔存檔不再丟掉暫時關掉的觸發器、距離限制與凍結設定；匯出字串維持原樣\n- 舊繪製引擎的填色迴圈加上限：極端的錐形角度、甜甜圈寬度或矩形長度不再讓遊戲卡死\n- 匯入欄位為空的圖層不再讓整份設定存不了檔；單一圖層或腳本出錯只略過它自己，其他照常繪製\n- 腳本來源信任判準改比正規化後的網址：帶「..」的連結與非 HEAD 的版本不再被當成可信來源",
-    "LastUpdate": 1796547885
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840869007",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840869007",
+    "Changelog": "- 設定備份只保留最近 20 份，較舊的自動刪除\n- 偵錯分頁的記憶體寫入工具改為只在開發版提供；「Copy difference」只寫一次剪貼簿",
+    "LastUpdate": 1796560472
   },
   {
     "Author": "Infi",
     "Name": "Submarine Tracker",
     "InternalName": "SubmarineTracker",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "+ 追蹤目前的潛水艇配置、航線與所需時間\n+ 潛水艇配置建構器，協助改良配置並最佳化經驗值\n+ 可自訂的返航與維修通知\n+ 內建豐富資訊的 Helpy 助手\n+ 自訂戰利品總覽，含歷史紀錄與匯出功能\n+ 多種疊加層輔助你完成每日任務\n+ 支援多個公會\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SubmarineTracker",
@@ -1150,10 +1150,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SubmarineTracker.png",
     "Punchline": "潛水艇的事，不能說。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226706",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226706",
-    "Changelog": "- 主選單拿掉連到上游翻譯網站的「在地化」項目（原本誤連到 Discord）\n- 航點名稱不再重複字母，解鎖進度與物品出處只列台服已有的航點，地圖名稱改用遊戲內繁中名稱\n- 名稱顯示選「縮寫」不再出錯，公會順序與隱藏設定只在完整讀到資料庫後才整理，InventoryTools 沒回應時只提示一次\n- 戰利品紀錄：日期改用本地時間顯示與篩選，自訂期間沒設結束日＝不限，刪除收藏會存檔，計數讀不到時視窗不再出錯\n- 返回通知：同時返回的多艘潛水艇都會送出 Discord 通知，未登入期間返回的登入後補送，重載插件不再重送舊的；離線模式沒有上傳許可權時改由本機送出\n- 配置器與航線疊加層：計算出錯不再永遠停在「載入中」、升級路線沒有可用組合會說明，「只顯示目前公會」與燃料持有數恢復作用",
-    "LastUpdate": 1796547858
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868172",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868172",
+    "Changelog": "- 停用對第三方網站 infi.ovh 的撈寶資料上傳與離線模式通知，Discord 返回通知一律由本機送出",
+    "LastUpdate": 1796560403
   },
   {
     "Author": "MgAl2O4",
@@ -1373,7 +1373,7 @@
     "Author": "KangasZ",
     "Name": "Skip Cutscene",
     "InternalName": "SkipCutscene",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "跳過已經看過的過場動畫，包含「隨機任務：主線任務」中 50 級三個副本強制播放的那些；啟用後遊戲內「自動跳過已經看過一次的任務內過場動畫」設定不論開關都不再影響\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SkipCutscene",
@@ -1397,10 +1397,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SkipCutscene.png",
     "Punchline": "跳過過場動畫",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840331450",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840331450",
-    "Changelog": "- 載入時三個過場判斷都沒生效（插件整個失效）也在聊天欄提示一次，並列出各自的原因\n- /sc 回應顯示 3 個過場判斷中幾個生效，不足時說明是哪一個、為什麼；載入時只部分生效會在聊天欄提示一次\n- 說明文字更正：啟用後已看過的過場一律跳過，遊戲內「自動跳過已經看過一次的任務內過場動畫」設定不再影響",
-    "LastUpdate": 1796550013
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868544",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868544",
+    "Changelog": "- 載入時套用跳過過場的修改改在遊戲主執行緒進行，避免和正在播放的過場同時改寫",
+    "LastUpdate": 1796560394
   },
   {
     "Author": "MidoriKami",
@@ -1549,7 +1549,7 @@
     "Author": "Usagi, PlusoneChiang",
     "Name": "IINACT",
     "InternalName": "IINACT",
-    "AssemblyVersion": "7.30.0.16",
+    "AssemblyVersion": "7.30.0.17",
     "Description": "在遊戲內執行 FFXIV_ACT_Plugin 解析戰鬥數據，並提供相容 ACT／OverlayPlugin 的 WebSocket 服務給疊加層與紀錄工具使用，不需要另外安裝 ACT。\n- 本身不顯示疊加層；要在遊戲內顯示，需搭配 Crossingway\n- 戰鬥紀錄檔與 FFLogs Uploader 相容，可設定自動刪除舊紀錄\n- 網路資料只讀取，不修改、不送出\n- 對應台服的封包格式，cactbot 疊加層使用繁體中文語系\n- 解析元件會自動下載，只安裝已知版本\n- 輸入 /iinact 開啟主視窗，/endenc 結束目前的戰鬥\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/IINACT",
@@ -1574,10 +1574,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/IINACT.png",
     "Punchline": "免 ACT 的戰鬥數據解析插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840278934",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840278934",
-    "Changelog": "- 改版指南：標出已不適用的舊流程（降到 API 12、三個 remote 合併），語言對照與未知版本行為照現行程式更新\n- 語音提示排隊上限 16 則、Google 語音播放等待設上限；解析元件備援下載加 30 秒逾時\n- 封包與記憶體讀取的錯誤改成節流記錄，職業量表輪詢出錯不再整場停止，並拿掉沒在用的視窗掛鉤\n- 疊加層伺服器：同一個連接埠不再能同時有兩份在聽、卸載時等初始化跑完再拆，並記下各疊加層連線的來源\n- 疊加層查隊伍列表與遊戲介面資料改在遊戲主執行緒讀，等不到 1 秒就回空\n- 戰鬥紀錄檔寫不進去時改成間隔重試，連續失敗 8 次就停寫，不再無限重開\n- 遊戲版本還沒支援時暫停戰鬥解析、不再餵錯資料；解析元件修補中途失敗會自動重新安裝\n- cactbot 使用者資料夾只用本機磁碟上存在的資料夾，其他設定值改用預設資料夾",
-    "LastUpdate": 1796548959
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868799",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868799",
+    "Changelog": "- 疊加層連線來源紀錄改成只記主機名，不再記連線路徑",
+    "LastUpdate": 1796560408
   },
   {
     "Author": "Ice",
@@ -2049,7 +2049,7 @@
     "Author": "daemitus, hiroa, MidoriKami, foophoof",
     "Name": "ZodiacBuddy",
     "InternalName": "ZodiacBuddy",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "以多種方式協助你完成黃道武器（ARR 傳說武器）。點擊武器筆記本內的目標可開啟副本或開地圖並顯示位置、顯示強化進度與「光之加成」提示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ZodiacBuddy",
@@ -2072,10 +2072,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ZodiacBuddy.png",
     "Punchline": "帥氣地完成你的黃道武器。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695598",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695598",
-    "LastUpdate": 1796557243,
-    "Changelog": "- 設定視窗的社群伺服器說明改成實際送出的內容，狀態燈分出「未啟用」與「尚未連線」，寬度隨字級縮放\n- 試煉書點到非目標的地方不再記錯誤\n- 光之加成清單改成執行緒安全的快照，資訊小視窗不再因清單被改而中斷繪製\n- 強化視窗改文字前先確認節點型別，改版換版面時不改動、只記一次警告\n- 讀不到身上裝備時改成靜默隱藏資訊小視窗，不再每幀記錯誤\n- 插件載入失敗時一併停掉光之加成的計時器\n- 修正周邊遺跡群（陣地戰）的光之加成偵測，台服 7.3 進的是新的地區編號"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868771",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840868771",
+    "LastUpdate": 1796560415,
+    "Changelog": "- 移除光之加成已不再使用的社群伺服器回報解析（插件行為不變）\n- 光之加成移除第三方社群伺服器連線，只用本機偵測；之前開過同步的使用者登入時聊天欄會提示一次"
   },
   {
     "Author": "ItsLunaYup",
@@ -2329,7 +2329,7 @@
     "Author": "Asgard, Minmoose and Contributors",
     "Name": "Brio 集體動作姿勢編輯",
     "InternalName": "Brio",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "在集體動作（GPose）中對角色與 NPC 做進階的姿勢、表情與動畫編輯。\n- 擺姿：調整骨骼與臉部表情，可在動畫播放中調整、移動位置而不重置動作\n- 動畫：替演員更換、混合動畫與嘴型，調整播放速度\n- 生成額外的演員、建立自訂光源、編輯角色外觀\n- 控制時間與天氣，播放 XAT 攝影機檔\n- 沒安裝 Penumbra、Glamourer、Customize+ 時相關整合自動略過，姿勢與表情功能不受影響\n- 主視窗與設定已繁體中文化；姿勢、骨骼、動畫的專有名詞維持英文，方便對照社群教學\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Brio",
@@ -2353,10 +2353,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Brio.png",
     "Punchline": "在集體動作（GPose）中編輯角色的姿勢、表情與動畫。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/790749563",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/790749563",
-    "LastUpdate": 1795595827,
-    "Changelog": "- 維護更新（插件本身不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867817",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867817",
+    "LastUpdate": 1796560399,
+    "Changelog": "- 新增設定「允許別的插件凍結物理（記憶體修補）」，預設關：關著時別的插件不能經 IPC 在集體動作中凍結物理"
   },
   {
     "Author": "ffxiv-tc-port",
