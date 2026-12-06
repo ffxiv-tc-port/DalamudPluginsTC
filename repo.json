@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.29",
+    "AssemblyVersion": "7.30.0.30",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,16 +498,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838800731",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838800731",
-    "Changelog": "- 自動採集：登出時自動停止，重新登入（含換角）不會自己接著採；AutoRetainer 多角色模式換角時照舊接續",
-    "LastUpdate": 1796516210
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045384",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045384",
+    "Changelog": "- GatherBuddy：主視窗（輸入框、圖示、鬧鐘、採集組時間、採集紀錄欄寬、說明按鈕）與魚的提示框尺寸照字級縮放，字放大時不再擠在一起",
+    "LastUpdate": 1796544076
   },
   {
     "Author": "img02",
     "Name": "Hunt Helper",
     "InternalName": "HuntHelper",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "顯示標記重生點的狩獵地圖、A級討伐車隊記錄器（可匯出/匯入分享）、語音播報、聊天通知，以及S級討伐重生計數器\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/HuntHelper",
@@ -532,10 +532,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/HuntHelper.png",
     "Punchline": "狩獵任務雷達＋車隊記錄器＋通知＋S級討伐輔助工具等一應俱全。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812547852",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812547852",
-    "Changelog": "- 狩獵車隊的傳送改用 Lifestream：沒裝 Teleporter 插件也能按傳送按鈕（或點選目標、/hhn）直接傳送到最近的乙太之光",
-    "LastUpdate": 1796040784
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045215",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045215",
+    "Changelog": "- HuntHelper：地圖設定面板、鄰近怪物清單、優先目標標籤、討伐路線視窗與出現點搜尋的寬度與間距照字級縮放，字放大時不再擠在一起",
+    "LastUpdate": 1796544057
   },
   {
     "Author": "Critical_Impact",
@@ -1057,7 +1057,7 @@
     "Author": "Sonar Team",
     "Name": "Sonar",
     "InternalName": "SonarPlugin",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要把你遇到的危險標的與 F.A.T.E. 回報出去，需另外開啟\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SonarPlugin",
@@ -1082,10 +1082,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SonarPlugin.png",
     "Punchline": "追蹤危險標的與 F.A.T.E.，可接收其他玩家的回報。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/792964014",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/792964014",
-    "Changelog": "- F.A.T.E. 聊天通知的「跨世界圖示」開關恢復作用（原本誤讀狩獵通知的同名開關）",
-    "LastUpdate": 1795637170
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045466",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045466",
+    "Changelog": "- Sonar：主視窗（分頁列、地圖、詳細資料欄位與按鈕）與設定的狩獵等級欄位間距照字級縮放，字放大時不再擠在一起",
+    "LastUpdate": 1796544100
   },
   {
     "Author": "NightmareXIV",
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652479",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652479",
-    "Changelog": "- 插件載入時重複初始化 ClientStructs 的那段改成失敗也不影響載入\n- 換區或重新載入取消導航網格建置時，剩下的區塊不再繼續在背景建置，建置進度也不再被前一次干擾\n- 遊戲改版後步行／飛行移動或鏡頭轉向失效時，主視窗與 DTR 會列出被停用的項目，不再只在載入時寫一行 log\n- 導航網格快取記下遊戲版本，遊戲改版後各區第一次進入會自動重建，不再沿用改版前的舊網格\n- 寫導航網格快取失敗時不再把剛建好的網格一起丟掉，也不會留下寫到一半的快取檔\n- 讀寫導航網格快取改經緩衝，進入有快取的大地圖時載入約快 3.5 倍\n- 導航網格與尋路排隊時，被取消的請求不再讓後面的工作插隊並行；換區時已作廢的網格讀完也不再發佈",
-    "LastUpdate": 1796493247
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045271",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045271",
+    "Changelog": "- vnavmesh：設定分頁、自訂捷徑分頁與網格參數的欄位寬度照字級縮放，字放大時不再擠在一起",
+    "LastUpdate": 1796544120
   },
   {
     "Author": "Team Wrath",
@@ -2174,7 +2174,7 @@
     "Author": "MidoriKami",
     "Name": "Mappy",
     "InternalName": "Mappy",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "以獨立視窗取代遊戲內建的地圖，按地圖鍵開啟的就是它。輸入 /mappy 開啟設定。\n\n- 地圖視窗可縮放、鎖定、淡出，每種圖示可個別設定是否顯示、大小與顏色\n- 搜尋地圖、乙太之光與興趣點；任務、F.A.T.E.、旗標紀錄各有清單視窗，點一下就置中地圖\n- 好友與公會成員分色顯示；新月島與博茲雅的緊急遭遇戰顯示階段、剩餘時間與參加人數\n- 右鍵「移動到這裡」、點都市傳送網標記傳送（需搭配 Lifestream）\n- 在地圖上畫出 vnavmesh 正在走的路線（需搭配 vnavmesh）\n- 其他插件可以把標記與路線畫到這張地圖上\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Mappy",
@@ -2197,10 +2197,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Mappy.png",
     "Punchline": "取代遊戲內建地圖，可自訂圖示並加上搜尋與清單。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812231763",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812231763",
-    "LastUpdate": 1796034888,
-    "Changelog": "- 跟隨玩家時拖曳地圖，改成只是暫時離開跟隨：放開後角色一移動，地圖就平滑移回角色（可改成閒置幾秒後／地圖失去焦點時，或在設定裡關掉回到原本「一拖就關掉跟隨」）\n- 地圖畫面空白時在中間寫出原因：「這個區域沒有地圖」「正在載入地圖…」「地圖圖片讀取失敗（詳情見記錄檔）」，不再只是一片黑分不出狀況\n- 隱藏視窗邊框時，地圖左上角多一張地點卡：灰色小字是上層地名、下面一行是目前所在的區域；放不下時截斷，滑鼠移上去看完整地點\n- 地圖工具列改成頂部置中的圓角浮動卡片，分成導覽／視角／工具／設定四組，滑鼠離開地圖一秒後淡出；座標改成底部小卡，點角色座標就能複製（Shift＋點擊連地圖名一起複製）\n- 地圖工具列加「標記篩選」按鈕：不用開設定頁，就能暫時關掉某個插件放的標記或路線；有來源被關掉時按鈕右上角亮一個藍點\n- 地圖上同一點有好幾個標記時，滑鼠移上去改成一張整理好的懸停卡：依旗標、任務、插件標記、路線、傳送、連結的順序排，最多 4 列，其餘寫「還有 N 個標記在這裡」\n- 地圖工具列與座標列的高度改成跟著字級放大：預設字型改大時，按鈕不再擠出工具列、座標文字下緣不再被切掉"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045614",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045614",
+    "LastUpdate": 1796544053,
+    "Changelog": "- Mappy：設定、危命任務清單、任務清單、旗標紀錄與地圖選擇視窗的間距、列高與視窗最小尺寸照字級縮放，字放大時不再擠在一起"
   },
   {
     "Author": "MidoriKami",
