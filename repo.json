@@ -817,7 +817,7 @@
     "Author": "NightmareXIV",
     "Name": "NotificationMaster",
     "InternalName": "NotificationMaster",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "遊戲視窗最小化或不在前景時，用系統匣通知、工作列閃爍、音效等方式提醒你遊戲內發生的事件。每種事件可各自開關、設定條件與提醒方式。\n- 副本：配對成功、副本開始、準備確認、戰鬥倒數、過場動畫結束、隊友看完過場動畫\n- 其他：聊天訊息、GP 恢復、釣魚上鉤、連線錯誤、監控名單裡的怪物進入戰鬥、招募隊伍成員異動\n- 接近地圖旗標；抵達目的地（需搭配 vnavmesh）\n- 通知樞紐：其他插件送來的通知，由你設定的路由表決定用哪些方式提醒\n- 可請塔塔露念出提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/NotificationMaster",
@@ -841,10 +841,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/NotificationMaster.png",
     "Punchline": "遊戲視窗最小化或不在前景時，提醒你遊戲內發生的事件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839551989",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839551989",
-    "Changelog": "- 開著 HoardFarm 時另外排別的副本，排到與任務開始照常通知；只有排到天之御柱才不通知",
-    "LastUpdate": 1796533084
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840350960",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840350960",
+    "Changelog": "- 載入時自我檢查寫死的資料表列號，改版後對不上會在 log 寫出是哪一條\n- 整理：音效檔選擇視窗改從目前音檔所在的資料夾開始，HTTP 的 JSON 內容控制字元改成正確的跳脫\n- 通知樞紐分頁註明「目前沒有插件使用」，查詢路由改在鎖內進行\n- 隊友過場通知新增「自己也在看過場時不通知」（預設開）：進副本大家一起看開場過場時不再誤報\n- 聊天規則的正規表示式寫錯時，設定頁會標紅、那條規則略過，不再讓每則訊息都出錯並連帶倒數通知失效\n- 新增「允許其他插件經本插件送 HTTP」開關，預設關：其他插件不能再透過本插件代送任意網址的請求\n- HTTP 通知送失敗時改用 Dalamud 通知提示（同一主機 60 秒一次），不再印到聊天欄\n- 招募通知改成會聽「/pnotify s」暫停，並新增「遊戲在前景時也執行」勾選框\n- 設定檔損壞或某個通知模組啟動失敗時，插件不再整個失效；讀不到的設定檔會先備份再改用預設值",
+    "LastUpdate": 1796550388
   },
   {
     "Author": "Liza Carvelli (Puni.sh)",
