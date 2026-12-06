@@ -1057,8 +1057,8 @@
     "Author": "Sonar Team",
     "Name": "Sonar",
     "InternalName": "SonarPlugin",
-    "AssemblyVersion": "7.30.0.8",
-    "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要把你遇到的危險標的與 F.A.T.E. 回報出去，需另外開啟\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "AssemblyVersion": "7.30.0.9",
+    "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要主動回報你遇到的危險標的與 F.A.T.E.，需另外開啟（伺服器指定鎖定的項目除外，詳見連線設定的說明）\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SonarPlugin",
     "Tags": [
@@ -1082,10 +1082,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SonarPlugin.png",
     "Punchline": "追蹤危險標的與 F.A.T.E.，可接收其他玩家的回報。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045466",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840045466",
-    "Changelog": "- Sonar：主視窗（分頁列、地圖、詳細資料欄位與按鈕）與設定的狩獵等級欄位間距照字級縮放，字放大時不再擠在一起",
-    "LastUpdate": 1796544100
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840363379",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840363379",
+    "Changelog": "- 連線 Sonar 伺服器失敗時寫進 log（原本非同步的連線失敗與連線中的例外都被靜默吞掉）\n- 危險標的清單少建兩個永遠是空的視圖，每 0.4 秒少跑兩次背景篩選\n- 設定頁除錯區塊與 F.A.T.E. 進度條照字級縮放，「關於」頁的插件名不再帶版本號\n- 設定檔缺 Sonar 核心設定段或版本較新時，「全域回報貢獻」不再被靜默打開\n- /sonarload 等隱藏指令的警告不再叫人改用 /sonaron（那其實是打開回報貢獻）\n- 連線設定的說明補上三項會送出的資料：伺服器鎖定的回報、存在確認、完整性檢查\n- 聊天欄的危險標的與 F.A.T.E. 通知改成繁體中文（「A級：…」「F.A.T.E.：…」「已被擊倒」）\n- 宇宙探索地圖不再每 0.4 秒讀取任務公告視窗（上游尚未完成、結果沒有用到）\n- 音效提醒一律在遊戲主執行緒播放：連線收到別人的回報時不再從網路執行緒直接呼叫遊戲音效\n- F.A.T.E. 與地圖名稱改用遊戲內的繁體中文；遊戲裡還沒有的才退回簡體中文，不再顯示日文",
+    "LastUpdate": 1796550666
   },
   {
     "Author": "NightmareXIV",
