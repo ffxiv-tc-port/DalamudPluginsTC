@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.32",
+    "AssemblyVersion": "7.30.0.33",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652969",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837652969",
-    "Changelog": "- Lifestream 忙碌時交易請求交給 Lifestream 拒絕，不再兩個插件同時按同一個交易視窗",
-    "LastUpdate": 1796493207,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818971",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818971",
+    "Changelog": "- 別的插件要 AutoRetainer 讓位時，已經走到傳喚鈴前的僱員任務會中止並自動離開傳喚鈴，不再卡在僱員對話裡等逾時",
+    "LastUpdate": 1796516632,
     "CategoryTags": [
       "Inventory"
     ]
@@ -326,7 +326,7 @@
     "Author": "Infi, Anna",
     "Name": "Chat 2",
     "InternalName": "ChatTwo",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "Chat 2 完整重寫遊戲內建的聊天視窗，分頁、過濾與外觀都能自訂。\n- 分頁數量不限，可讓分頁固定發送到指定頻道，並顯示未讀訊息數\n- 每個分頁可自訂訊息過濾條件；頻道顏色與字型大小可調整\n- 聊天記錄存在本機，可在聊天歷史視窗依日期、頻道與關鍵字搜尋\n- 右鍵玩家名字可傳送好友申請、加入到黑名單\n- 表情符號、側邊欄分頁、截圖模式（隱藏玩家名稱）\n- 網頁介面：可用瀏覽器查看聊天內容（預設關閉）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChatTwo",
@@ -353,10 +353,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChatTwo.png",
     "Punchline": "取代遊戲內建聊天視窗，提供分頁、過濾與歷史搜尋。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837869021",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837869021",
-    "Changelog": "- Chat 2 的繪製慢幀診斷改成設定開關（偏好頁「記錄繪製慢幀診斷」），預設關閉\n- Chat 2 網頁介面多台裝置同時登入時，登入紀錄不再有機率在存檔時出錯\n- Chat 2 網頁介面新產生的密碼改為 10 位數，登入憑證改用安全亂數\n- Chat 2 聊天視窗繪製出錯時，記錄檔改成 30 秒記一次，不再每幀洗版\n- Chat 2 在分頁右鍵選單改名時，不再每打一個字就存一次設定檔\n- Chat 2 設定的「資料庫」與「網頁介面」頁開著時，不再每幀查檔案與電腦名稱\n- Chat 2 彈出的分頁視窗每幀少配置幾個物件\n- Chat 2 中文長訊息的換行位置判斷不再把部分中文字誤當成空白\n- Chat 2 收到不認得的訊息種類時，會在記錄檔留一行說明，不再無聲消失\n- Chat 2 改版後若按 Enter 開聊天的事件格式變了，會在記錄檔留一行說明，不再完全無聲\n- Chat 2 變更字型、字級或斜體後，舊字型會釋放，不再越改越占記憶體\n- Chat 2 登入重整時沒有新訊息的分頁，不再整份重排、重建列索引\n- Chat 2 網頁介面停止時重設密碼，也會讓已登入的裝置全部登出\n- Chat 2 網頁介面埠被占用時改為提示啟動失敗；停止失敗後按鈕不再永久停用\n- Chat 2 兩台串接：另一台要求配對後先離開，這台再按允許時不再作廢原本的配對\n- Chat 2 兩台串接握手最後一步失敗時，會立刻關掉那條連線，不再留著沒人收\n- Chat 2 兩台串接的主機遇到一次連線失敗，不再從此停止接受新連線\n- Chat 2 下載表情失敗時不再把錯誤頁存成快取，壞掉的快取檔下次會重新下載\n- Chat 2 載入時連不上 BetterTTV，仍會用內建的表情清單，不再整場沒有表情\n- Chat 2 某個每幀工作出錯時，不再連帶讓串接收送、延遲存檔等其他每幀工作停擺\n- Chat 2 在收訊息的同時刪除、移動分頁或切換頻道顯示，不再有機率讓那則訊息遺失\n- Chat 2 存資料庫失敗或遇到不認得的訊息種類時，訊息仍會顯示在分頁裡\n- Chat 2 不能再把最後一個分頁刪掉，避免切換分頁快捷鍵讓插件出錯\n- Chat 2 輸入列含中文時，Tab 補全定型文不再出錯，游標也會停在正確位置\n- Chat 2 進階資料庫設定的「Inject 10,000 messages」出錯時不再讓遊戲結束\n- ...and 8 more commits",
-    "LastUpdate": 1796497356
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818863",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818863",
+    "Changelog": "- Chat 2 表情只用插件內建的清單（載入時不再連 BetterTTV）、新安裝預設不顯示表情；Lodestone 字型改成網頁介面或匯出第一次用到才下載\n- Chat 2 網頁介面只送聊天與頻道指令（和兩台串接同一份清單），其他斜線指令與 /li 一律不送、網頁上會說明原因\n- Chat 2 兩台串接的配對加上承諾步驟，擋住同一區網的中間人；兩台都要更新到這一版才能再連上\n- Chat 2 兩台串接的配對金鑰改成加密另存、不再明文放在設定檔；主機可選只在指定的一個區網位址上等連線",
+    "LastUpdate": 1796516580
   },
   {
     "Author": "Nylfae",
@@ -644,7 +644,7 @@
     "Author": "53m1k0l0n/Gidedin (Puni.sh)",
     "Name": "LazyLoot",
     "InternalName": "LazyLoot",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "以指令 /lazy need | greed | pass、拾取視窗旁的按鈕，或自動擲骰（/fulf，預設關閉）對戰利品擲骰；/lazy rolls 叫出擲骰名單，列出誰擲了、誰還沒擲。\n可設定放棄條件、聊天與跳出訊息輸出，以及擲骰延遲。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LazyLoot",
@@ -670,10 +670,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LazyLoot.png",
     "Punchline": "打怪但懶得選骰的擲骰插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837463008",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837463008",
-    "Changelog": "- 手動 /lazy 或擲骰視窗按鈕沒有可擲的戰利品時，聊天欄回一行「目前沒有等待擲骰的戰利品。」（自動擲骰 FULF 照舊保持安靜）\n- 更新 README（程式碼不變）：補上擲骰視窗按鈕、擲骰名單、/lazy rolls 與這一版的改動\n- 設定視窗與搜尋彈窗的欄寬、按鈕、圖示、間距改成跟著字級縮放（字放大時不再擠在一起）\n- 內部整理：重複的判斷收成一處（拾取格空格／HQ 判定、聊天型別遮罩、擲骰視窗位置、六種「已解鎖就放棄」），行為不變\n- 出貨包拿掉沒有用到的 HtmlAgilityPack.dll（約 160 KB）；卸載插件時確實停止設定視窗的繪製\n- 遊戲資料改版後若找不到「請擲骰」或週限任務的訊息，會在聊天欄提示一次並記錄（原本自動擲骰會靜默失效、完全沒有 log）\n- 設定頁「道具間的擲骰延遲」下限改成 1.5 秒並加上說明：實際等待是「至少 1.5 秒」與設定範圍取較大者，低於 1.5 秒的值原本就沒有作用\n- 「放棄目前職業無法使用的道具」：劍術士／騎士武器套組的判斷只認騎士類的套組，不再把一般裝備箱與其他職業的武具當成騎士套組放棄\n- 設定頁與 /fulf 改了就存檔（原本多數選項要等關閉設定視窗或卸載插件才存，中途當機或關遊戲會遺失）\n- /lazy 與 /fulf 的參數改成整個字比對：打錯或看不懂的參數會在聊天欄回一行用法，不再誤判（原本 /fulf none 會開啟自動擲骰、/lazy passive 會全部放棄）\n- 聊天欄訊息繁中化：每週次數限制任務的暫停／解除、「不是目前職業可用而放棄」、「查不到道具而放棄」與 /lazy test 的查詢訊息改成中文\n- 擲骰名單統計（log）加一欄「分配類訊息則數」，用來查分配訊息為什麼從沒對上\n- /lazy test 試算改成與實際擲骰同一套判斷（原本「不處理」規則會顯示需求、不看任務規則），試算不再改動並存檔診斷設定；匯入限制清單時同一 ID 只保留第一筆\n- 擲骰判斷更省資源：只有開了「放棄已解鎖道具」或「放棄已解鎖褪色樂譜」才去查褪色樂譜對應的正本，查過的結果記住\n- 設定視窗開著時更省資源：搜尋道具／任務只在搜尋字串變了才重查，軍票換算只在數值變了才重算\n- 擲骰名單：畫面資料改成內容有變才重建（原本不論有沒有變都每 0.25 秒整份重建，浮動視窗沒顯示也照算），降低記憶體配置\n- 設定頁「新增道具／任務」搜尋彈窗：修正清單區塊少收一次尾，避免介面堆疊錯位\n- 修正載入當下的第一幀可能出錯：每幀處理改到擲骰名單視窗建好之後才開始\n- 設定檔有不合法的值時（例如手動改過），載入時自動修正並記錄，不再每幀出錯；處理聊天訊息出錯時不再連帶讓擲骰名單漏記\n- 每週次數限制任務：自動擲骰關著時也會偵測並暫停 /lazy 與拾取視窗按鈕；暫停中按了會在聊天欄說明、不再偷偷排隊等解除後才擲\n- 擲骰名單：浮動小視窗的關閉鈕現在有效（關掉後本輪不再出現，下一輪拾取再出現；原本按了下一幀又被打開）\n- 自動擲骰：判斷某一件時出錯，改為這一輪跳過那一件並在聊天欄提示，其餘照常擲（原本會一直卡在同一件、後面全部不擲）\n- 自動擲骰：同一件連續 3 次沒擲成就跳過並在聊天欄提示（原本會無限重試、結果件數變成負數）；找不到遊戲擲骰函式時只提示一次並結束這一輪",
-    "LastUpdate": 1796489632
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818751",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818751",
+    "Changelog": "- 查不到道具資料時改當成「未解鎖」：「已解鎖就放棄」不會再因為查不到而放棄那件戰利品，同一件道具在紀錄裡記一行\n- 開了「不對有每週次數限制的道具擲骰」時，有物品規則的道具也照樣不擲（原本物品規則會繞過這條限制）",
+    "LastUpdate": 1796516601
   },
   {
     "Author": "NightmareXIV",
@@ -1339,7 +1339,7 @@
     "Author": "daemitus, croizat",
     "Name": "YesAlready",
     "InternalName": "YesAlready",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "照你設定的清單自動按掉確認對話框，不用每次手動按「是」。\n\n- 自訂清單：依文字比對（支援 /正規表示式/）自動按是／否確認框、「確定」框、選單與對話，可限定區域\n- 內建多種遊戲視窗的自動處理，每種可個別開關：分解、精選、魔晶石鑲嵌、僱員探險委託、老主顧交易、任務準備完成確認等\n- 視窗徽章：在能自動處理的遊戲視窗標題旁顯示徽章，點一下就能開關那些選項（預設關）\n- 玩家交易自動確認：只對白名單裡的對象，或在你手動開始的限時期間內生效（預設關）\n- 按住快捷鍵可暫時停用插件，或強制按「是」\n- 其他插件自動執行時可以讓本插件暫時停手\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/YesAlready",
@@ -1364,10 +1364,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/YesAlready.png",
     "Punchline": "自動點擊你指定的各種確認對話框。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586276",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837586276",
-    "Changelog": "- 內部整理：拿掉沒有用到的程式碼（按著 Esc 時每一幀的多餘配置也一併拿掉），功能不變\n- 其他選項拿掉「隱藏宇宙探索公告」開關：對應的功能目前停用中，勾了也沒有作用\n- 數量輸入框：讀到的上下限型別不對或下限大於上限時這次不自動送出，不會用錯的範圍送出數量\n- 小修：視窗徽章的遊戲函式沒對上時改寫進一般等級的記錄檔；設定視窗列出「被誰暫停」時不再因別的插件同時改清單而出錯；清單選項記錄多一道防護\n- 別的插件（例如巨集）把某項自動按窗關掉時，設定視窗與狀態列提示會列出是哪幾項，記錄檔也會寫一行\n- 「加入上次看到的」：/yesalready lastok 加的規則改放進「確定」分頁；數量分頁的那顆按鈕改成真的建出數量規則\n- 被別的插件暫停期間放開強制「是」鍵後，恢復接手的那一瞬間不會再被當成還按著而直接按「是」\n- 僱員探險派遣與晚出現的確認框：同一扇視窗只按一次，上一扇沒按成的動作不會跑去按下一扇\n- 自訂回呼：同一個視窗有兩條以上啟用的條目、或有條目沒填視窗名稱時，不再對同一個視窗連送好幾次\n- 「限定區域」的規則在讀不到目前區域時（例如剛開遊戲的標題、選角畫面）改成不按，不再當成不限區域照按\n- 老主顧交易自動交納：判斷不出報酬會不會超過持有上限時，改成這個視窗不自動交並在聊天欄提示，不再每一幀報錯\n- 阻擋清單：會自己每秒補回登記的插件（例如 ICE 跑超過兩小時）不再被時間逾時拿掉，YesAlready 不會在它跑到一半時醒來搶按\n- 插件載入的那一瞬間，別的插件來請 YesAlready 暫停某項自動按窗時改回報「還沒準備好」，對方就不會以為它不會按而跟著按",
-    "LastUpdate": 1796491968
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818642",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818642",
+    "Changelog": "- YesAlready 重新載入（含自動更新）時，別的插件登記的暫停與壓制不再消失：重新載入後立刻照原本的剩餘時間接著讓開\n- 交易自動確認：別的插件（例如巨集）用 SetBotherEnabled 把是/否確認框的自動按關掉時，交易的「確定」那一段也跟著不按\n- 是/否規則的「是條件式」改成從確認框的文字抽數字來比較（原本抽的是規則名稱裡的數字，條件幾乎不會照確認框內容成立）",
+    "LastUpdate": 1796516612
   },
   {
     "Author": "KangasZ",
@@ -1617,7 +1617,7 @@
     "Author": "Ice",
     "Name": "Ice's Cosmic Exploration",
     "InternalName": "ICE",
-    "AssemblyVersion": "7.30.0.94",
+    "AssemblyVersion": "7.30.0.95",
     "Description": "宇宙探索自動化：按下開始後自動接取、執行並回報宇宙探索任務，依你勾選的任務與優先順序進行，隨時可停止。\n- 採集、釣魚、製作任務代為完成：採集需搭配 vnavmesh，釣魚需搭配 AutoHook，製作需搭配 Artisan\n- 任務挑選規則：階級順序、沒金星的優先、取得金星後自動停用；任務表可依金星率、平均耗時等效益欄排序\n- 「全職業研究進度」視窗：一頁看各職業的宇宙工具階段與研究項目進度，可直接換到該職業\n- 自動購買宇宙信用點數商店的道具、轉宇宙好運道；達到指定等級或點數時自動停止\n- 機甲行動只顯示資訊（技能範圍、冷卻、事件時間），不施放技能、不走位、不報名\n- 指令 /ice 開啟主視窗，/ice start、/ice stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ICE",
@@ -1640,10 +1640,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ICE.png",
     "Punchline": "自動接取並完成宇宙探索任務，累積研究進度。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837373632",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837373632",
-    "Changelog": "- 機甲協助員自動參加：「多解一個任務」改用該任務最近的 P90 耗時估時（和原本估法取大）、這一輪有製作失敗就不再多解；開多解時 ICE 暫停提前量依估時往前推\n- 限定任務票據補位：票據張數相同時，先挑預估耗時短的任務（再比要不要換職業）；補位那行 log 列出各候選的預估秒數\n- 內部整理：轉盤的中止出口改呼叫排程共用的 AbortToStateCheck，刪掉兩個沒有呼叫點的方法（功能不變）\n- 內部整理：確認框文字改用 ECommons 的 SelectYesno.Text，刪掉兩份自寫的讀字函式（功能不變）\n- 內部整理：角色不可用（登出、讀取中）時，協助員自動施放沒在跑就不再每幀組一次停止原因文字（功能不變）\n- 改版防呆：機甲行動系統訊息列號、加入行動的 Condition 101、確認框比對用的 Addon 列號對不上時，各記一行 Information\n- IPC 新增唯讀端點 ICE.PausedByMechaJoin：分辨「機甲協助員自動參加讓 ICE 暫停中（打完會自動接回）」和「跑完這輪就停」\n- 機甲協助員自動參加：和 NPC 對話時，Talk 視窗翻頁前先確認目標還是機甲行動 NPC（換成別的目標就不翻）\n- 機甲協助員自動參加：判斷「別的插件正在用 vnavmesh 移動你」改問 vnavmesh 在走的是不是 ICE 自己的路（ICE 送過路之後也認得出別人）\n- 機甲協助員自動參加：限定任務「等開放」期間（手上沒有任務）也算安全點，整串要 ICE 暫停時不必等滿 20 分鐘\n- 手動跑一輪與協助員自動參加互不搶：整串在跑時三個「立即跑一輪」按鈕停用並說明；手動那一輪進行中整串先等；偵錯視窗的轉盤／購物鈕也會暫停 YesAlready\n- 機甲協助員自動按「加入行動」：職業不是能工巧匠／大地使者就不按並請你換職業；按下後遊戲回「職業不符／未完成特定任務」就本場不再按\n- 機甲協助員自動參加：讀不準駕駛申請／中選旗標（遊戲改版後位置對不上）時不讓整串開始，並說明原因\n- 機甲協助員：ICE 停下時連帶停下自動參加／自動施放，聊天欄改為照實寫停止原因（不再一律寫「停止或緊急停止」）\n- 內部整理：宇宙信用點道具 ID 兩處字面值改用 Shop_Cosmocredits.CosmocreditItemId（功能不變）\n- /ice only 改了勾選的任務後會存檔（重載插件不再回到舊的勾選）\n- 點數購物：等購買結果時跳出的確認框，只有這次真的送出購物才按「是」，不是購物開的照「未預期的確認框」設定處理（預設取消）\n- 票據換證書與點數購物：買不到／換不成時，這次啟動不再每個任務後都回基地重試（重新開始 ICE 或手動跑一輪才再試）\n- 卸載 ICE 時不再留下擋住 AutoRetainer 最多 5 分鐘的壓制租約\n- 宇宙好運道：開著「轉盤視窗出現就啟動 ICE」時，設定頁的「立即執行一次」不再把整套任務自動化叫起來\n- 內部整理：拿掉三個沒有呼叫點的成員（功能不變）\n- 內部整理：點數購物與票據換證書「立即跑一輪」的共同前提檢查收成一份（功能不變）\n- 內部整理：緊急警報與限定任務空檔填補共用同一段「這個任務用哪個職業做」判斷（功能不變）\n- 內部整理：修理、兌換、研究員、轉盤四種 NPC 的「目前區域找不到 NPC 就中止」收成一個方法（功能不變）\n- 內部整理：商店與兌換視窗的五份 AtkValue 邊界檢查讀取收成一份（功能不變）\n- ...and 1 more commits",
-    "LastUpdate": 1796487968
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818352",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838818352",
+    "Changelog": "- 限定任務票據補位：改成先挑「每分鐘票據」最多的任務（票據 ÷ 你的紀錄裡該任務的平均耗時）；有任務還沒有耗時紀錄時退回「票據多的先」並在聊天欄說明一次；補位那行 log 列出各候選的票據、預估秒數、每分鐘票據\n- 新增「AutoRetainer 探險逾期提醒」（預設關）：ICE 跑的時候，等最久的僱員探險結束超過設定分鐘數就在聊天欄提醒一次，並附「跑一輪就回來」連結；設定頁與浮動視窗也有同一顆按鈕\n- 機甲協助員：ICE 因為沒任務、工具經驗已滿或達到目標而自己停下時，自動參加／自動施放照常繼續（只有按停止、緊急停止、離開區域、出錯才一起停）",
+    "LastUpdate": 1796516613
   },
   {
     "Author": "Liza Carvelli",
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.52",
+    "AssemblyVersion": "7.30.0.53",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837357015",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837357015",
-    "Changelog": "- 前線戰績：結算名單裡找不到自己的場次（多半是遊戲更新後資料讀錯）另存到 unverified 資料夾、不算進報表，模組列上會說明\n- 顯示主線任務進度：記一行冒險筆記標題欄原本的資料型別，供確認遊戲改版後寫入的位置還對不對\n- 全艦隊急停：熱鍵改由插件最先掛上的每幀檢查負責，其他模組每幀出錯也不會讓急停熱鍵失效\n- 公會特效自動使用：全艦隊急停時當場中止，並出現在急停結果的「TC Toolbox 自己」那一列\n- 內部整理：公會特效庫存計數的比對方法補說明為什麼插件內沒人呼叫還留著（功能不變）\n- 內部整理：更正「換 World 面板」查價失敗記錄那段過期的節流說明（功能不變）\n- 查價服務：別的插件一次要超過 500 件時，在記錄裡寫一行說明哪些沒去查（每小時最多一行）\n- 查價服務：等 2 秒再一起送（原本 0.25 秒），ICE 一件一件問價時會併成同一個請求，少用每小時額度\n- 查價服務：查到的市價與「這一小時已送幾個請求」在插件重新載入後接著用，不再一重載就整包重查（新鮮期照舊：有價 6 小時、沒資料 24 小時、失敗 10 分鐘）\n- 查價服務：Universalis 重試也算進「每小時最多 60 個請求」，額度用完就不再重試（10 分鐘後再查），最壞從每小時 240 個降到 60 個\n- 原生視窗快捷列：「回自宅」改成直接請 Lifestream 回個人房屋（插件間呼叫，不再送聊天指令）；Lifestream 忙或沒載入時聊天欄會說明\n- 插件載入時，4 個模組「視窗已經開著就補做一次」改在遊戲主執行緒上做（顯示主線任務進度、天書格子點擊直接開副本、天書奇談換格建議、招募說明可選取）\n- 內部整理：修飾鍵判斷與「選觸發鍵」下拉選單收成一份（功能不變）\n- 內部整理：三個投影台取出模組的急停與「停止＋進度」列收進共用執行器（功能不變）\n- 內部整理：8 個模組「全艦隊急停＝清掉佇列」的同一段程式收成一份（功能不變）\n- 內部整理：問遊戲「夠不夠近能互動」的兩份相同程式收成一份（功能不變）\n- 內部整理：「找背包第一個空格」兩份相同的程式收成一份（功能不變）\n- 內部整理：8 個有獨立視窗的模組停用時收視窗的程式收成一份（功能不變）\n- 內部整理：移除 51 個檔裡沒用到的 using（功能不變）\n- 內部整理：移除沒有任何呼叫點的方法、欄位與常數（功能不變）",
-    "LastUpdate": 1796487654
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838819039",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838819039",
+    "Changelog": "- 插件設定自動備份：存著明文金鑰（API 金鑰、配對金鑰、密碼、權杖）的設定檔不再收進備份，設定頁會列出這次排除了哪些",
+    "LastUpdate": 1796516609
   },
   {
     "Author": "daemitus, MidoriKami",
