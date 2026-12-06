@@ -362,7 +362,7 @@
     "Author": "Nylfae",
     "Name": "Dynamis",
     "InternalName": "Dynamis",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "本插件包含多種透過動態分析輔助遊戲逆向工程與原型製作的工具。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Dynamis",
@@ -384,16 +384,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Dynamis.png",
     "Punchline": "開發/除錯/逆向工程工具與實驗工作台。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410065",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410065",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794907014
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840936120",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840936120",
+    "Changelog": "- IPFD 中斷點：把別人的中斷點例外交回系統這一步只在 Windows 上做，Wine 維持原本行為\n- 更新 README 與 IPC 文件：兩個版本不要同時裝、data.yml 與執行中斷點的台服限制（程式碼不變）\n- 存資源檔改成按下當下就複製內容、插件啟動失敗會記錯誤，並修正幾處例外會讓遊戲結束的路徑\n- IPFD 中斷點：Windows 上停用會讓遊戲凍結的「執行」條件，不再吞掉別人的中斷點例外\n- 記憶體快照只讀可讀的範圍、模組名稱不再標錯，壞位址或超大長度不再讓遊戲結束\n- data.yml 與遊戲版本不符時停用以位址辨識的名稱，改用 ClientStructs 的台服虛擬函式表\n- 滑鼠提示改回浮動提示框，不再把內容插進視窗版面造成列高跳動",
+    "LastUpdate": 1796561592
   },
   {
     "Author": "Nylfae",
     "Name": "Dynamis (with Hosted PowerShell)",
     "InternalName": "DynamisWithSMA",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "本插件包含多種透過動態分析輔助遊戲逆向工程與原型製作的工具，此版本額外內建 PowerShell 主機。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Dynamis",
@@ -416,10 +416,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DynamisWithSMA.png",
     "Punchline": "開發/除錯/逆向工程工具與實驗工作台（含內建 PowerShell）。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410088",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410088",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794907014
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840936136",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840936136",
+    "Changelog": "- IPFD 中斷點：把別人的中斷點例外交回系統這一步只在 Windows 上做，Wine 維持原本行為\n- 更新 README 與 IPC 文件：兩個版本不要同時裝、data.yml 與執行中斷點的台服限制（程式碼不變）\n- 存資源檔改成按下當下就複製內容、插件啟動失敗會記錯誤，並修正幾處例外會讓遊戲結束的路徑\n- IPFD 中斷點：Windows 上停用會讓遊戲凍結的「執行」條件，不再吞掉別人的中斷點例外\n- 記憶體快照只讀可讀的範圍、模組名稱不再標錯，壞位址或超大長度不再讓遊戲結束\n- data.yml 與遊戲版本不符時停用以位址辨識的名稱，改用 ClientStructs 的台服虛擬函式表\n- 滑鼠提示改回浮動提示框，不再把內容插進視窗版面造成列高跳動",
+    "LastUpdate": 1796561592
   },
   {
     "Author": "Snowy, KangasZ",
