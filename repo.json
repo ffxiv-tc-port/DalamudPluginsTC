@@ -747,7 +747,7 @@
     "Author": "JayceOfSpades",
     "Name": "Mini-Mappingway",
     "InternalName": "MiniMappingway",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "在小地圖上顯示好友與公會成員的插件。可在設定中自訂標記樣式，並切換是否顯示好友、公會成員或兩者！圖示由 twitter 上的 @Miendoodle 繪製。感謝 nya 提供的點子！\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MiniMappingway",
@@ -771,10 +771,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/MiniMappingway.png",
     "Punchline": "在小地圖上顯示好友與公會成員的插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758409481",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758409481",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794906981
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212105",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212105",
+    "Changelog": "- PvP 雷達：敵我改用隊伍資料判斷，前線不再把敵人畫成友方色；判不出敵我的玩家改畫灰色",
+    "LastUpdate": 1796547571
   },
   {
     "Author": "Jukka",
@@ -850,7 +850,7 @@
     "Author": "Liza Carvelli (Puni.sh)",
     "Name": "Palace Pal",
     "InternalName": "PalacePal",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "顯示死者宮殿、天之御柱、正統優雷卡中可能的陷阱與寶藏位置。\n\n此插件需要 Splatoon 才能在畫面上繪製各種標示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/PalacePal",
@@ -878,10 +878,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/PalacePal.png",
     "Punchline": "顯示死者宮殿、天之御柱、正統優雷卡中可能的陷阱與寶藏位置。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998018",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998018",
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白；PunishLib 共用設定檔讀不懂時先備份再照常載入，不再整個插件載入失敗",
-    "LastUpdate": 1796048372
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212228",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840212228",
+    "Changelog": "- 清掉舊社群伺服器「上傳點位／回報看過」留下的死碼（插件行為不變，Palantir 照舊只下載）\n- 設定視窗偵錯頁現在看得到 Splatoon 圖層建立失敗的錯誤\n- Splatoon 連上時的回呼不再在背景執行緒改動 Splatoon 的標記清單（出口標記改由主執行緒補送）\n- 改版後魔陶器系統訊息的比對字串若變成空白，那一條比對會停用並記一行，不會把每則系統訊息都當成「全景生效」而藏起陷阱標記\n- 設定視窗的小地圖縮放／透明度、文字字級、未確認標記透明度與回報次數門檻滑桿，寬度跟著字型大小縮放，字放大後標籤不再被擠掉\n- Palantir 的回報次數改存進本機資料庫：伺服器連不上或剛進區還沒下載完時，回報次數門檻照樣生效，低回報的下載點不會全部冒出來（也不會交給 BMR）\n- 匯入選到壞檔時改在聊天欄提示「檔案無效」，設定視窗照常可用；復原匯入改在背景執行，大資料庫按下時畫面不再停頓\n- 設定視窗左上角的圖示改讀插件內附的圖檔，開設定視窗不再連到第三方網站\n- 同一格的陷阱或寶藏點位重複時不再每幀出錯：取第一筆並記一行；同一幀兩個來源回報同一格、匯入檔裡同一格重複都只存一筆\n- 在深層迷宮裡匯入、復原匯入或切換線上／離線模式後，本區標記一兩秒內就重新載入，不必換區；離線模式進新區也會畫出標記\n- 連續兩幀重建圖層時（例如魔陶器狀態來回翻轉），陷阱與寶藏標記不再疊成兩份、顏色變深\n- Splatoon 沒開或重新載入時，深層迷宮標記不再每幀寫錯誤記錄；重新連上後出口、銅寶箱與擬態怪標記不換區也會補回來",
+    "LastUpdate": 1796547584
   },
   {
     "Author": "Haplo064",
