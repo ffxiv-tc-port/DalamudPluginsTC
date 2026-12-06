@@ -116,7 +116,7 @@
     "Author": "Det",
     "Name": "AutoHook",
     "InternalName": "AutoHook",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "自動釣魚：依咬鉤型態與等待時間自動提鉤，並可用預設為每種魚、每種釣餌設定釣法。\n- 自動拋竿、以小釣大、換釣餌，自動施放釣魚技能與使用道具\n- 自動刺魚：依魚的尺寸與速度出手\n- 出海垂釣：上船後整趟自動拋竿、換預設與釣餌；每趟手動開始，走到船邊需搭配 vnavmesh\n- 「天氣與時段」分頁：顯示各種魚的天氣與時間條件，只顯示、不會自動開始或停止釣魚\n- 社群預設：取得其他玩家分享的預設，也能匯出自己的\n- 釣到稀有魚時請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoHook",
@@ -144,16 +144,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoHook.png",
     "Punchline": "自動拋竿、提鉤與刺魚，可為每種魚設定釣法。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837693056",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837693056",
-    "Changelog": "- 出海垂釣：幻海流的換餌改在自動拋竿前送出並確認換上；上船讀取中不再誤判登出；卡住或久等時會提示\n- 歇竿與撒餌取消動畫：送不出去時最多重試 1.5 秒，不再清掉其他排隊中的動作\n- /ahstart：AutoHook 關閉或被其他插件暫停時不再拋竿，並在聊天欄說明是誰暫停的\n- 自動刺魚：全艦隊急停或其他插件暫停 AutoHook 時也會停下\n- 提鉤：勾了「只在大魚獵手未啟用時提鉤」現在會生效；大魚獵手兩格改成互斥\n- 內部整理：移除我方新增檔案裡沒用到的 using（功能不變）\n- 內部整理：移除天氣與條件參數裡沒有任何呼叫點的方法（功能不變）\n- 內部整理：條件式的咬鉤區間判斷與診斷文字合併重複段落（功能不變）\n- 內部整理：每一竿量測資料的歸零寫成一處（功能不變）\n- 內部整理：釣魚規則與換 preset 的診斷行合併重複的判斷式（功能不變）\n- 內部整理：宇宙探索「湊種類型」照提的診斷行改用共用的提鉤名稱對照（功能不變）\n- 內部整理：兩個釣魚量測記錄器共用同一份「鎖內排、鎖外送」的記錄輔助（功能不變）",
-    "LastUpdate": 1796493963
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840980759",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840980759",
+    "Changelog": "- 可搜尋的下拉選單（魚餌、魚、刺魚、預設集等）：修正搜尋框的介面編號衝突（畫面不變）\n- 釣魚預設集分頁：修正表格欄位宣告順序與說明圖示的按鈕編號衝突（畫面不變）",
+    "LastUpdate": 1796562433
   },
   {
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.34",
+    "AssemblyVersion": "7.30.0.35",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552082",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/839552082",
-    "Changelog": "- 背包管理、軍票交換清單、多角色模式、僱員分頁與登入畫面的欄位寬度跟著字型大小縮放，字放大後不再擠成一團",
-    "LastUpdate": 1796533113,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840981929",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840981929",
+    "Changelog": "- 潛水艇規劃與探險規劃視窗：畫面出錯時不再連帶弄亂其他插件的介面（畫面與操作不變）",
+    "LastUpdate": 1796562459,
     "CategoryTags": [
       "Inventory"
     ]
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.119",
+    "AssemblyVersion": "7.30.0.120",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840244793",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840244793",
-    "Changelog": "- 深宮自動走路改用 vnavmesh 帶擁有者的路徑端點：別的插件中途換掉路徑時 BMR 立刻放手，自動收回與卸載也不再停到別人的路\n- BMR 卸載時若 RotationSolverReborn 還停在 BMR 按的暫停上，會先解除暫停\n- 極 火龍狩獵戰：遊戲內解析重播時模組不再讀實機的「墜地」量表、也不再對實機的 RSR 發黑名單／優先目標指令\n- 位移攔截的紀錄在逃生鍵沒設定時改指向設定位置，不再叫人「按住逃生鍵」\n- 例外隔離與診斷：單一循環模組出錯不再讓後面的模組（含自動移動）整幀停擺，AI、首領模組、深宮導航與 IPC 推播的錯誤改成節流記錄\n- AI 跟隨槽號設成範圍外（設定頁輸入框按到 -1）時登入後照常自動開 AI，/bmrai follow 不帶參數只提示不再報錯\n- 新增 IPC 端點 BossMod.Hints.ForbiddenTargets／ForbiddenTargetPriorities：讓自動選目標的插件知道哪些敵人 BMR 標成不要打\n- 設定存檔失敗（檔案被防毒或備份程式鎖住等）時改記警告並自動重試，卸載時也會補寫最後一次沒存進去的設定\n- 任務戰自動尋路：vnavmesh 找不到路或出錯時不再卡住不動也不留紀錄，網格一直沒就緒最多等 5 分鐘、模組結束時停止等待\n- 閃避預判把地上持續存在的危險區（水窪等）算進之後每一波，不再把「下一波只剩水窪裡安全」當成接得上\n- AI 確定不會移動時（禁止移動、騎乘時閒置且在坐騎上、其他插件暫停移動、暫停鍵按著且危險時暫停鍵失效關）不再為了閃避取消詠唱",
-    "LastUpdate": 1796548281,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840982048",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840982048",
+    "Changelog": "- 高貝扎殲滅戰（普通）：補上完整模組，虛空隕星雨的後續落點改在真正判定前畫出",
+    "LastUpdate": 1796562464,
     "CategoryTags": [
       "Jobs"
     ]
@@ -2206,7 +2206,7 @@
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2230,10 +2230,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613774",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613774",
-    "LastUpdate": 1796555685,
-    "Changelog": "- 規則設定視窗的篩選欄位寬度不再影響同一頁後面的元件\n- 格子道具資料改為取不到時回空道具，不再直接解參考道具指標\n- 兵裝庫開著時卸載或更新插件，原生按鈕會回到原位\n- 換角色時不會再用上一個角色的格子設定排新角色的背包\n- 精簡格子補齊與模組設定建構子的註解（插件行為不變）\n- 補格子時不再每格寫一次規則檔；插件載入時不再於背景讀遊戲物品欄資料\n- 匯入規則代碼先檢查格式，不對就整筆取消、現有設定不動\n- 格子設定載入失敗時改成停用該頁並在設定視窗提示，不再每幀寫錯誤記錄\n- 背包本來就排好時不再通知遊戲排序表有變更\n- 查格子規則與篩選不再每次配置記憶體，設定視窗開著與排序時更省"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840982023",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840982023",
+    "LastUpdate": 1796562449,
+    "Changelog": "- 登入時的自動整理改成分散到多個畫面更新執行，減少登入當下的卡頓"
   },
   {
     "Author": "Ice",
