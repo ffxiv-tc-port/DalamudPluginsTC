@@ -1823,7 +1823,7 @@
     "Author": "daemitus, MidoriKami",
     "Name": "ezWondrousTails",
     "InternalName": "WondrousTailsSolver",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "直接在遊戲原生的天書奇談面板上顯示連線機率：依目前已貼上的印花，算出最終貼出 1／2／3 條故事線的機率，並同時列出「重新貼」（消耗 2 奇想點把印花隨機重貼）之後的平均機率。數值會依優於或劣於重貼期望值以不同顏色標示，一眼就能判斷該不該花奇想點重抽。純唯讀計算，不會替你操作。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EzWondrousTails",
@@ -1848,10 +1848,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WondrousTailsSolver.png",
     "Punchline": "在天書奇談面板顯示故事線機率",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410639",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758410639",
-    "LastUpdate": 1794907168,
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613715",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613715",
+    "LastUpdate": 1796555684,
+    "Changelog": "- 天書說明文字剪字加一次性診斷紀錄\n- 天書視窗開著時不再每幀重算機率字串，記憶體配置大幅減少\n- 天書盤面讀不準時改顯示原因，不再顯示錯的機率\n- 天書說明文字剪短時改傳帶結尾 0 的字串"
   },
   {
     "Author": "alydev",
@@ -1987,7 +1987,7 @@
     "Author": "Kouzukii",
     "Name": "Death Recap",
     "InternalName": "DeathRecap",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "快速找出你或隊員的死亡原因！\n\n顯示：\n- 治療\n- 承受傷害\n- 弱化狀態\n- 強化狀態\n- 防護罩\n- 傷害來源身上的昏亂、牽制與雪仇\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ffxiv-deathrecap",
@@ -2012,16 +2012,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeathRecap.png",
     "Punchline": "快速找出你或隊員的死亡原因！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411506",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411506",
-    "LastUpdate": 1794907057,
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613779",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613779",
+    "LastUpdate": 1796555685,
+    "Changelog": "- 死亡回顧的停用區段改用同一個判斷開關，避免日後改動時開關不成對\n- 死亡回顧彈出小視窗的初始位置改在第一次繪製前計算\n- 死亡回顧的封包掛鉤改成插件建構完才啟用，並先判封包類別再查隊伍與物件表\n- 死亡回顧剩下的英文字樣改成繁體中文\n- 死亡回顧的保留時間加上合理範圍，設成 0 或極大值不再清光紀錄或報錯\n- 修正死亡回顧直方圖在視窗太窄或死前只有狀態變化時畫不出來"
   },
   {
     "Author": "Nuffin",
     "Name": "Better Mount Roulette",
     "InternalName": "BetterMountRoulette",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "可自由選擇任意數量的坐騎加入隨機召喚，不再受遊戲「最多 30 隻」或「全部」模式限制。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BetterMountRoulette",
@@ -2040,10 +2040,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/BetterMountRoulette.png",
     "Punchline": "自訂坐騎隨機召喚會選到哪些坐騎。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936443",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936443",
-    "LastUpdate": 1796242849,
-    "Changelog": "- 設定視窗：標題顯示目前角色、一般頁頂端顯示地面／飛行取代狀態，群組沒有啟用坐騎時才顯示警示"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613781",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613781",
+    "LastUpdate": 1796555671,
+    "Changelog": "- 「匯入舊版設定」詢問視窗不再在換角色後改到別的角色，連續登入兩個新角色也不會出錯\n- 每角色坐騎設定在插件卸載、換角色時也會存檔，不再只在關設定視窗時存\n- 角色坐騎設定檔讀不懂時，改在聊天欄與設定視窗說明原因，換角色也不再沿用上一個角色的設定\n- 坐騎圖鑑的飛行坐騎隨機按鈕不再可能改到寵物圖鑑\n- 坐騎隨機被遊戲拒絕後，下一次直接點坐騎時施放條不再誤顯示「隨機坐騎」\n- 飛行坐騎隨機按鈕沒開過時，登入與卸載都不再改寫技能表\n- 在線上重新載入插件時，不再從背景執行緒刷新技能清單\n- 修正 /pbmr help 擲例外、不顯示用法"
   },
   {
     "Author": "daemitus, hiroa, MidoriKami, foophoof",
@@ -2206,7 +2206,7 @@
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2230,10 +2230,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197714",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197714",
-    "LastUpdate": 1796547290,
-    "Changelog": "- 設定檔讀不懂時只重建一份預設值、寫一次檔（插件行為不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613774",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613774",
+    "LastUpdate": 1796555685,
+    "Changelog": "- 規則設定視窗的篩選欄位寬度不再影響同一頁後面的元件\n- 格子道具資料改為取不到時回空道具，不再直接解參考道具指標\n- 兵裝庫開著時卸載或更新插件，原生按鈕會回到原位\n- 換角色時不會再用上一個角色的格子設定排新角色的背包\n- 精簡格子補齊與模組設定建構子的註解（插件行為不變）\n- 補格子時不再每格寫一次規則檔；插件載入時不再於背景讀遊戲物品欄資料\n- 匯入規則代碼先檢查格式，不對就整筆取消、現有設定不動\n- 格子設定載入失敗時改成停用該頁並在設定視窗提示，不再每幀寫錯誤記錄\n- 背包本來就排好時不再通知遊戲排序表有變更\n- 查格子規則與篩選不再每次配置記憶體，設定視窗開著與排序時更省"
   },
   {
     "Author": "Ice",
