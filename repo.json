@@ -578,7 +578,7 @@
     "Author": "electr0sheep, Nuko",
     "Name": "Item Vendor Location",
     "InternalName": "ItemVendorLocation",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "為道具新增右鍵選單選項，可查看該道具可在哪些商人處購買\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ItemVendorLocation",
@@ -602,16 +602,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ItemVendorLocation.png",
     "Punchline": "顯示可購買該道具的商人所在位置",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/764001601",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/764001601",
-    "Changelog": "- 查完商人後，開著選單（傳喚鈴、對話選項、商店分類下拉）時不再每幀大量配置記憶體（標色結果不變）",
-    "LastUpdate": 1795017108
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649873",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649873",
+    "Changelog": "- 移除沒有用到的程式碼與檔案（插件行為不變）\n- 商人所在地圖解不開時，結果視窗改顯示「無地圖座標」，其他插件查詢也只略過那一筆\n- /pvendor 搜尋中途出錯時，聊天欄會提示搜尋失敗，log 也會立刻記下原因\n- 用 /pvendor 查商人後，買到那件道具時描邊與商店染色也會清掉；卸載插件時還原 NPC 描邊\n- 插件啟動時最後才對其他插件開放 IPC，卸載時任一步失敗也不影響其餘清理\n- 插件載入時找 NPC 所在地圖改查對照表，不再每個 NPC 都把整張地圖表掃一遍\n- 遊戲改版後若有個別商人或商店資料對不上，插件仍會載入，只少那一部分\n- 騎士義軍武器與魂武的兌換代價不再重複列出\n- 商店清單染色在取遊戲視窗元件前先核對元件種類，改版換了版面時改成停用該部分並記一行警告\n- 幻象櫃詳細畫面附加價格時，原本文字裡的顏色、圖示等格式不再被弄成亂碼\n- 道具提示視窗的軍票／公會戰績價格改由 Dalamud 的視窗事件改寫，改版時不再靠一條容易對錯的特徵碼\n- 滑過軍票道具或打開幻象櫃詳細畫面後，其他軍隊的補給官不再從查詢結果裡消失",
+    "LastUpdate": 1796556331
   },
   {
     "Author": "Latihas",
     "Name": "LatihasChocobo",
     "InternalName": "LatihasChocobo",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "在金碟遊樂園的陸行鳥競賽中替你操作：加速、轉向、跳躍、使用道具與技能。勾選「啟用」後才會動，預設關閉。\n\n- 自動迴避陷阱與障礙，主動去撿加速道具與寶箱\n- 賽道記憶：逐場累積賽道資料，跑越多場閃避與過彎越準\n- 自動循環報名（選用，預設關）：回到你設定的地點後開啟任務搜尋器按「參加」，陸行鳥競賽等級到 40 級自動停止\n- 賽道路線圖，以及陸行鳥的等級、屬性與技能等即時資訊\n- 使用前需在「按鍵」頁填入和遊戲一致的按鍵設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LatihasChocobo",
@@ -631,11 +631,11 @@
     "LoadPriority": 0,
     "Punchline": "自動跑陸行鳥競賽。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/790749753",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/790749753",
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649749",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649749",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LatihasChocobo.png",
-    "Changelog": "- 維護更新（插件本身不變）",
-    "LastUpdate": 1795595843,
+    "Changelog": "- 「循環間延遲」拆成報名前與進賽道後兩個等待並限制在 1～3600 秒；遊戲改版讀不到競賽資訊時不再整段失效，系統時間被調動也不會卡鍵",
+    "LastUpdate": 1796556334,
     "CategoryTags": [
       "Minigames"
     ]
@@ -715,7 +715,7 @@
     "Author": "apetih",
     "Name": "Logogram Helper",
     "InternalName": "LogogramHelper",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "進入文理融合器後，顯示優雷卡文理技能所有可能組合的數量。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/LogogramHelper",
@@ -738,10 +738,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/LogogramHelper.png",
     "Punchline": "優雷卡文理技能輔助工具。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758406124",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758406124",
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）",
-    "LastUpdate": 1794907117
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649742",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840649742",
+    "Changelog": "- 一鍵放入融合器前先核對文理碎晶庫存與清單排列，不足或對不上就不放並說明原因；庫存讀不到時畫面顯示「?」",
+    "LastUpdate": 1796556344
   },
   {
     "Author": "JayceOfSpades",
@@ -1955,7 +1955,7 @@
     "Author": "Infi, PunishedPineapple",
     "Name": "Waymark Preset Plugin",
     "InternalName": "WaymarkPresetPlugin",
-    "AssemblyVersion": "7.30.0.1",
+    "AssemblyVersion": "7.30.0.2",
     "Description": "可儲存、編輯、放置、匯入、匯出並預覽數量不限的場地標記預設。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WaymarkPresetPlugin",
@@ -1978,10 +1978,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WaymarkPresetPlugin.png",
     "Punchline": "更好用的場地標記管理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411483",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/758411483",
-    "LastUpdate": 1794907188,
-    "Changelog": "- 台服 7.3 改版：版號推進到 7.30（插件功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840650132",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840650132",
+    "LastUpdate": 1796556350,
+    "Changelog": "- 放置場地標記失敗時說明原因（戰鬥中、不在支援的副本、座標不合理）；匯入時拒收座標不合理的預設；設定頁勾選即存檔；指令可指定第 10～30 個存檔位"
   },
   {
     "Author": "Kouzukii",
