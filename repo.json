@@ -1511,7 +1511,7 @@
     "Author": "Styr1x, PlusoneChiang",
     "Name": "Crossingway",
     "InternalName": "Crossingway",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "在遊戲畫面內顯示以 Chromium 渲染的網頁疊加層，全螢幕下也能使用；可顯示 IINACT／ACT 的戰鬥數據、cactbot 時間軸、YouTube 或任意網頁。\n- 每個疊加層可各自設定縮放、不透明度、影格率、鎖定、點擊穿透與靜音\n- 非戰鬥中或 PvP 中自動隱藏\n- 依 ACT／IINACT 是否執行，自動啟用或停用對應的疊加層\n- 每個疊加層可套用自訂 CSS\n- 按設定按鈕或輸入 /cw config 開啟設定\n- 不開 ACT 要顯示戰鬥數據時，需搭配 IINACT\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Crossingway",
@@ -1540,10 +1540,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Crossingway.png",
     "Punchline": "在遊戲畫面上顯示網頁疊加層，例如戰鬥數據。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936341",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/823936341",
-    "Changelog": "- 設定：只有一個疊加層時開設定就直接到它；刪除疊加層要按住 Ctrl",
-    "LastUpdate": 1796242862
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673886",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673886",
+    "Changelog": "- 網頁彈出視窗只開使用者點擊的 http／https 連結並限制同時數量；自訂 CSS 原樣套用（含反斜線跳脫的 CSS 也正確）；遊戲以系統管理員執行時設定頁提示外部網址\n- 渲染行程重啟後疊加層會自動恢復畫面；/cw 指令切靜音、停用、ACT 最佳化會立刻生效；隱藏的疊加層不再吃掉鍵盤輸入",
+    "LastUpdate": 1796556796
   },
   {
     "Author": "Usagi, PlusoneChiang",
@@ -2239,7 +2239,7 @@
     "Author": "Ice",
     "Name": "Explorer's Icebox",
     "InternalName": "ExplorersIcebox",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "協助提升無人島等級或採集各種無人島素材。需要 vnavmesh。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Explorers-Icebox",
@@ -2260,10 +2260,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ExplorersIcebox.png",
     "Punchline": "協助無人島開拓與素材採集。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998601",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/812998601",
-    "LastUpdate": 1796048396,
-    "Changelog": "- 共用函式庫更新：設定存檔先確實寫進磁碟再取代舊檔，電腦異常關機後設定不會變成空白"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673955",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673955",
+    "LastUpdate": 1796556806,
+    "Changelog": "- 主視窗與除錯視窗的寬度改照字級縮放，主視窗不再每幀重算路線物品表，除錯視窗路線檔是空的時不再出錯\n- 載入時不再初始化用不到的東西（繪圖元件改成打開除錯分頁才載入），並移除沒有用到的程式碼（插件行為不變）\n- 設定存檔改成先寫暫存檔再取代，設定檔壞掉時改用預設值照樣載入，拖滑桿不再每幀寫檔\n- 無人島自動化：只在島上才能開始、停止鈕與 /icebox stop 隨時可用，出售改成確認收納袋位置後才賣、逾時重來不會重複賣"
   },
   {
     "Author": "Haselnussbomber",
@@ -2394,8 +2394,8 @@
     "Author": "yagi2",
     "Name": "GilDelta Gil 流水追蹤",
     "InternalName": "GilDelta",
-    "AssemblyVersion": "7.30.0.3",
-    "Description": "常駐 Gil 流水追蹤插件。監控自己的 Gil、每位僱員與公會儲物櫃的變化，自動分類每一筆進出（潛水艇返回、僱員銷售、NPC購買、市場購買、修理、傳送等），透過可自訂的小工具（4 種顯示密度）與六頁儀表板（時間軸／圖表／每日結算／明細／熱力圖／餘額明細）呈現。唯讀——絕不寫回遊戲狀態。七語言介面（英／日／德／法／簡中／韓／繁中）。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
+    "AssemblyVersion": "7.30.0.4",
+    "Description": "常駐 Gil 流水追蹤插件。監控自己的 Gil、每位僱員與公會儲物櫃的變化，自動分類每一筆進出（僱員存入／提領、僱員銷售、NPC購買、市場購買、修理、傳送等），透過可自訂的小工具（4 種顯示密度）與六頁儀表板（時間軸／圖表／每日結算／明細／熱力圖／餘額明細）呈現。唯讀——絕不寫回遊戲狀態。七語言介面（英／日／德／法／簡中／韓／繁中）。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GilDelta",
     "Tags": [
@@ -2419,10 +2419,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GilDelta.png",
     "Punchline": "追蹤自己、僱員與公會儲物櫃的 Gil 流向。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/763126118",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/763126118",
-    "LastUpdate": 1795001108,
-    "Changelog": "- 減少記憶體配置：每 2 秒檢查設定有沒有改動時少配置約六成（何時存檔不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673985",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673985",
+    "LastUpdate": 1796556778,
+    "Changelog": "- 開發筆記：更正過期的描述（分頁數、分類數、資料路徑、log 等級、發版方式）\n- 插件字級調大時，表格欄寬、下拉選單、趨勢圖與視窗大小跟著放大，文字不再被裁掉\n- 開著收支明細、分類頁、每日頁或趨勢浮窗時不再每幀重算整份紀錄\n- 設定頁修正：「重設浮窗位置」按了會生效、語言選「自動」立刻變成遊戲語言、拿掉不會兌現的預告\n- 公會儲物櫃暫時讀不到時沿用上次讀到的餘額（淡色顯示並標讀取時間），帳號總額不再忽高忽低\n- 別的插件送來的分類提示加上長度與數量上限；插件說明不再列「潛水艇返回」\n- AutoRetainer 提領 Gil 時，晚到的僱員那一半也記成「僱員提領」，不再落進「其他」\n- 讀取錢包失敗時改記到 log（每種錯誤一次、之後每小時一行次數），不再無聲無息\n- 紀錄檔更耐用：讀不懂的列整檔重寫前先備份、關遊戲時確實寫完最新內容"
   },
   {
     "Author": "Jukkales",
