@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.43",
+    "AssemblyVersion": "7.30.0.44",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- BossMod 訂閱端註解：明寫 SafeWrapper.None 的理由改成正確的前提\n- 陣亡計時改以完整物件 id 查表\n- IPC 記錄在 Verbose／Debug 等級關閉時不再擷取呼叫堆疊\n- 自動循環讀設定時不再每次新建包裝物件\n- 減少每筆技能效果的記憶體配置；暈眩等遞減計數在效果過期後重新從 1 算起\n- 換職業／換區後的設定更新不再因為等太久而被整筆丟掉\n- 已登入時重新載入插件，快捷列技能替換不再在載入那一刻反覆擲例外\n- 遊戲改版後有遊戲函式解不到時，登入後在聊天欄提示一次哪些功能已停用\n- 自動循環：賢者輸出中插入靈橡清汁給隊友時，不再把選中的目標換成隊友",
+    "Changelog": "- 機工士：死者宮殿 180 層首領在 40%～15% 保留爆發、15% 以下一口氣爆發（門檻與保留技能可調）",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837711594",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837711594",
-    "LastUpdate": 1796494255,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851389273",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851389273",
+    "LastUpdate": 1796748954,
     "CategoryTags": [
       "Jobs"
     ]
