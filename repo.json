@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.47",
+    "AssemblyVersion": "7.30.0.48",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 自動循環：自動單體治療補完隊友後，把選中的目標換回原本那隻敵人（可關，預設開）\n- 自動循環：判定要治療、但治療連擊這一格沒送出任何技能時，記一行「不出招」診斷\n- 學者：新增「46～53 級身邊有敵人時用破陣法」子選項（預設關）\n- 學者：新增「轉化當輸出技（60 級起）」子選項（單體／範圍各一，預設關）；治療模式的轉化可設定乙太超流冷卻與血量門檻（預設照舊不限）\n- 學者：46 級前（含被同步到 45 級以下）範圍連擊不再出手，能力技交給單體連擊，自動循環不會因為還沒學會破陣法卡住約 3 秒\n- 召喚士：彈性即刻詠唱新增「有可復活的隊友時先留給復活」（預設關）；「大毀滅取代綠寶石大毀滅」選項旁加上台服 7.30 的說明\n- 召喚士：60～65 級（含死者宮殿 51 層以後）龍神附體時立刻放死星火光，不再拖到最後才放；灼熱之光選項關掉或秘術師 66 級以上時，能量吸收與潰爛爆發不再永遠不放",
+    "Changelog": "- 騎士：簡易模式不再對快死的雜兵開戰逃反應、減傷不再把 GCD 往後推，68～71 級範圍的安魂祈禱改用聖靈消耗，進階的盾牌猛擊不再打斷連擊\n- 絕槍戰士：簡易單體不再對快死的雜兵或 5 米外開無情，減傷不再把 GCD 往後推，範圍 72 級前不亂打爆發擊、3 隻以下時無情中會放烈牙\n- 絕槍戰士（進階）：無情的「只在首領戰」選項改成首領戰以外依目標血量判斷，不再讓整套爆發停擺\n- 暗黑騎士：人在近戰距離外時，減傷與行屍走肉不再被傷殘擋住；範圍 3 隻以上會把吸血深淵當輸出用；6 級前範圍改打單體連擊\n- 暗黑騎士：10～29 級與暗黑斷掉時也會自動打斷／下踢，70 級前不再為至黑之夜保留 MP，簡易模式雜兵快死時不開掠影示現／血亂\n- 白魔道士：74～75 級百合快滿時改放安慰之心，苦難之心終於放得出來；法令打不到人時不放，醒夢不再被擋；範圍移動中不再硬插能力技\n- 賢者：移動中均衡注藥剩 15 秒以上時不再重複補（秒數可調），範圍治療不再因魂靈風息冷卻中而整段被跳過\n- 賢者：單人時心關給自己，單人深宮開了心關提醒就有心關與拯救\n- 占星術士：簡易模式單體會放占卜了（之前要另外開進階選項才會放），92 級起神諭也跟著放；進階範圍的占卜血量門檻改讀範圍自己的設定",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851583646",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851583646",
-    "LastUpdate": 1796752010,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851612637",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851612637",
+    "LastUpdate": 1796752448,
     "CategoryTags": [
       "Jobs"
     ]
