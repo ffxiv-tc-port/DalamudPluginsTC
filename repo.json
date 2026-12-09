@@ -3,7 +3,7 @@
     "Author": "Ottermandias",
     "Name": "Accountant",
     "InternalName": "Accountant",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "記錄多名角色的僱員、飛空艇、潛水艇、乙太轉輪與作物計時器，\n以及其他各種雜項任務進度。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Accountant",
@@ -36,10 +36,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Accountant.png",
     "Punchline": "角色任務計時器。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867869",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840867869",
-    "Changelog": "- 仙人仙彩開獎時刻改為台服的週六 21:00（原本誤算成 20:00）",
-    "LastUpdate": 1796560409,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856998959",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856998959",
+    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行，顏色說明等長句不再拉成一長條（功能不變）",
+    "LastUpdate": 1796846024,
     "CategoryTags": [
       "Inventory"
     ]
@@ -292,7 +292,7 @@
     "Author": "Kouzukii",
     "Name": "Character Panel Refined",
     "InternalName": "CharacterPanelRefined",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "Character Panel Refined 精簡了角色狀態面板中的無用資訊，並加入了暴擊與直擊機率等實用數值，以及預估輸出傷害，方便比較裝備優劣。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/CharacterPanelRefined",
@@ -317,10 +317,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/CharacterPanelRefined.png",
     "Punchline": "精簡角色面板，只留暴擊、直擊等實用數值。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636713",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636713",
-    "Changelog": "- 裝備等級同步的除錯紀錄只在進出同步時各記一行，不再洗版；清掉沒有用到的程式碼（插件行為不變）\n- 角色視窗開著遇到等級同步時，替代 GCD 列會跟著出現或隱藏；切換「使用遊戲語言」後 GCD 增益名也跟著換\n- 遊戲改版時角色視窗擴充不再整個消失：裝備等級同步偵測對不上只停用那一項並標「?」，預估傷害與道具提示改寫多了版面檢查\n- 角色視窗開著時停用插件不再留下壞掉的說明文字；設定視窗停靠成頁籤時不再打亂其他插件的介面",
-    "LastUpdate": 1796556083
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999156",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999156",
+    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行，長說明不再拉成一長條（功能不變）",
+    "LastUpdate": 1796846003
   },
   {
     "Author": "Infi, Anna",
@@ -920,7 +920,7 @@
     "Author": "Kouzukii",
     "Name": "Price Insight",
     "InternalName": "PriceInsight",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "當你將滑鼠移到道具上時，會在下方顯示該道具的普通品/高品質市場佈告板價格，以及最近一次的成交紀錄。\n價格資料來自 Universalis.app，並會快取 90 分鐘。\n若要重新整理價格，可在滑鼠懸停於道具上時按住 Alt 鍵。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/PriceInsight",
@@ -945,16 +945,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/PriceInsight.png",
     "Punchline": "滑鼠懸停即可查看道具的市場佈告板價格！",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840278538",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840278538",
-    "Changelog": "- 說明文件補上台服版已有的功能：扣稅後實拿、交換後的價格、佈告板資料併入、連續失敗暫停、TCToolbox 共用查價\n- 每小時 Universalis 用量記錄在行尾加上提示視窗更新次數（查價行為不變）\n- 提示視窗不再對重要物品或收藏品閃出別的道具的價格或失敗字樣；在佈告板看到的價格併入快取時不再把短效條目延長成 90 分鐘\n- v3 備援查價先問 Universalis 目前服務哪些世界，不再每次載入逐一試 15 個世界；遇到 429 照伺服器指定的秒數再試，v3 失敗也回報給 TCToolbox\n- 改版準備：提示視窗找不到價格行要用的節點時記一行警告、讀堆疊數量前先判空、世界表第一次用到才建且壞列只略過那個世界\n- 修正查價偶爾卡在「取得中」或「失敗」直到登出：進行中的查詢先登記再送出、結束一定移除；Alt 重整與連續失敗暫停不再留下「重整中」標記\n- 卸載 PriceInsight 時先停掉查價、主動取消提示視窗的監聽，查價結果不會再把價格行放回已卸載的提示視窗；拿掉在終結器執行緒拆提示視窗節點的解構子\n- 每小時 Universalis 用量記錄在行尾加上 Alt 重整件數，以及送出時這次載入已查過／第一次查的件數（查價行為不變）",
-    "LastUpdate": 1796548932
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999227",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999227",
+    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行，長說明不再拉成一長條（功能不變）",
+    "LastUpdate": 1796846001
   },
   {
     "Author": "UnknownX",
     "Name": "QoL Bar",
     "InternalName": "QoLBar",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "此插件旨在為聊天指令或其他插件提供簡單、可自訂且隨時可用的介面，\n減少為達成類似效果而需要使用巨集或佔用快捷列空間的需求。\n\n此插件初次啟動時應會顯示在遊戲視窗底部中央的一個小方框。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/QoLBar",
@@ -979,10 +979,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/QoLBar.png",
     "Punchline": "可自訂的 ImGui 快捷列",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840395789",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840395789",
-    "Changelog": "- 清掉用不到的舊版更新提示視窗與除錯繪圖，圖示貼圖選擇改成共用一份（插件行為不變）\n- 備份分頁開著時不再每幀讀資料夾；編輯指令時離開輸入框才存檔\n- 圓盤選單被裁切時不再多關一層視窗；圖示瀏覽器清單出錯時也會收好捲動與子視窗\n- 送出指令與執行巨集改用 ClientStructs 的遊戲函式位址，改版時跟著 ClientStructs 更新\n- 按鈕指令送出前去掉換行殘留的 \\r、中文長指令不超過聊天框 500 位元組；不以斜線開頭的行一律當發言\n- 別的插件透過 IPC 匯入快捷列時改在遊戲主執行緒處理；條件組搬移／刪除通知失敗不再中斷設定視窗\n- 右鍵開的快捷列與按鈕設定視窗改跟 Dalamud 目前的字型大小\n- 修正未停靠的快捷列停在某些座標時每幀都存一次設定\n- 修正用「//m 編號」執行遊戲巨集時，可能多跑上一個長巨集殘留的行\n- 修正台服有語言版本的圖示顯示不出來、圖示瀏覽器也找不到的問題\n- 修正匯入有缺欄位或怪值的快捷列時，插件可能壞掉、之後載入失敗的問題\n- 匯入只接受 QoL Bar 自己的資料型別，並限制匯入字串解壓後的大小",
-    "LastUpdate": 1796551406
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999237",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999237",
+    "Changelog": "- 快捷列與設定頁的滑鼠提示改成依字級自動換行，長說明不再拉成一長條（功能不變）\n- 移除 GitHub 頁面贊助設定，README 保留原作者致謝",
+    "LastUpdate": 1796845991
   },
   {
     "Author": "Taurenkey, Kagekazu",
@@ -1887,7 +1887,7 @@
     "Author": "WildWolf",
     "Name": "MonsterDex",
     "InternalName": "DeepDungeonDex",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "即時顯示深層迷宮魔物的仇恨類型、威脅程度、狀態弱點及重要機制概覽。\n威脅程度主要供單人攻略參考，資料來自社群蒐集；原名 DeepDungeonDex。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MonsterDex",
@@ -1914,10 +1914,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeepDungeonDex.png",
     "Punchline": "即時顯示深層迷宮魔物資料。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840376619",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840376619",
-    "LastUpdate": 1796550970,
-    "Changelog": "- 內建備援資料同步：灰色炸彈改用台服正確的魔物編號，正統優雷卡 51～100 層移除重複的一筆\n- 新安裝（還沒有設定檔）時介面語言預設為繁體中文\n- 目標資訊與樓層指南視窗出現時不再搶走焦點、不再擋住 ESC 與遊戲的關窗\n- 連不上 GitHub 時語言檔也改用內建資料；資料更新後備註不再消失；執行中切換語言，標籤與樓層指南也跟著換\n- 移除沒有用到的程式碼與字型檔（插件行為不變）\n- 建置時資料子模組沒初始化就直接失敗；內建備援資料讀取加鎖、兩種路徑分隔字元都認得\n- 繁中備註太長時改成逐字換行，不再被視窗右緣裁掉"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999730",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999730",
+    "LastUpdate": 1796846003,
+    "Changelog": "- 設定視窗「儲存」按鈕的致謝提示改成依字級換行，放大字型時不再擠成窄條（功能不變）"
   },
   {
     "Author": "d87",
@@ -1987,7 +1987,7 @@
     "Author": "Kouzukii",
     "Name": "Death Recap",
     "InternalName": "DeathRecap",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "快速找出你或隊員的死亡原因！\n\n顯示：\n- 治療\n- 承受傷害\n- 弱化狀態\n- 強化狀態\n- 防護罩\n- 傷害來源身上的昏亂、牽制與雪仇\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ffxiv-deathrecap",
@@ -2012,10 +2012,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeathRecap.png",
     "Punchline": "快速找出你或隊員的死亡原因！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613779",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840613779",
-    "LastUpdate": 1796555685,
-    "Changelog": "- 死亡回顧的停用區段改用同一個判斷開關，避免日後改動時開關不成對\n- 死亡回顧彈出小視窗的初始位置改在第一次繪製前計算\n- 死亡回顧的封包掛鉤改成插件建構完才啟用，並先判封包類別再查隊伍與物件表\n- 死亡回顧剩下的英文字樣改成繁體中文\n- 死亡回顧的保留時間加上合理範圍，設成 0 或極大值不再清光紀錄或報錯\n- 修正死亡回顧直方圖在視窗太窄或死前只有狀態變化時畫不出來"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999716",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999716",
+    "LastUpdate": 1796846057,
+    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行；停用中的「自動關閉秒數」與篩選按鈕也看得到提示（功能不變）"
   },
   {
     "Author": "Nuffin",
@@ -2142,7 +2142,7 @@
     "Author": "Felys, aers",
     "Name": "EnemyListDebuffs",
     "InternalName": "EnemyListDebuffs",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "在敵對列表上以圖示與倒數計時顯示你對每個敵人施加的弱化狀態（DoT），多目標時更容易追蹤自己的持續傷害。原始實作由 aers 完成。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EnemyListDebuffs",
@@ -2165,10 +2165,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EnemyListDebuffs.png",
     "Punchline": "追蹤你的 DoT 不該那麼麻煩。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840563464",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840563464",
-    "LastUpdate": 1796554689,
-    "Changelog": "- 敵對列表弱化狀態設定視窗：沒有敵人時也顯示測試圖示、拖動時不再每幀存檔、視窗大小跟著字級、更新間隔最低 16 毫秒\n- 敵對列表的列改照遊戲自己的查法找，改版版面對不上時只會停用不會讓遊戲崩潰；建立節點中途失敗會拆乾淨\n- 敵對列表弱化狀態顯示修正：找不到敵人時藏起舊圖示、在 PvP 區重載不再顯示、狀態格掃到 60 格"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999624",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999624",
+    "LastUpdate": 1796845998,
+    "Changelog": "- 設定視窗的兩行說明收進選項旁的說明圖示，滑鼠移上去才顯示（功能不變）"
   },
   {
     "Author": "MidoriKami",
