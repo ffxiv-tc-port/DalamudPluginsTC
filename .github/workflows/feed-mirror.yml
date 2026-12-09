@@ -21,13 +21,15 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   # 只有一個 job、沒有 job 層級的 if:——被 if: 擋掉的 job 顯示成 skipped，
   # 一個「全部 skipped」的 run 在 `gh run list` 看起來跟成功一模一樣。
   # 要跳過就跳過 step，不要跳過 job。
   mirror:
+    permissions:
+      contents: write
     name: mirror releases into repo.json
     # 公開 repo 的 self-hosted job 會被 runner group 擋住、永遠排隊（feed 靜默停更）⇒ 代管機。
     # 選 Windows 不選 Ubuntu：腳本只在 Windows 上驗過（檔名大小寫不敏感、symlink 落成純文字檔）。
