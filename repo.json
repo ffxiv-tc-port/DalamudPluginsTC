@@ -425,7 +425,7 @@
     "Author": "Snowy, KangasZ",
     "Name": "Eureka Helper",
     "InternalName": "EurekaHelper",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "禁地優雷卡的追蹤與輔助工具，也支援新月島的魔法甕尋寶。輸入 /eurekahelper 開啟。\n\n- 追蹤器：加入或建立社群追蹤器，依區域顯示各 NM 的出現狀態\n- NM 天氣時段提醒、鬧鐘、變異怪物追蹤\n- 聖靈位置紀錄、禁地兵裝進度、兵武塔專用面板\n- 尋寶：依幸運胡蘿蔔或魔法聖靈藥的提示推算寶藏位置，標在畫面與地圖上（畫面標示需搭配 Splatoon）\n- 自動上傳到社群追蹤器的動作全部預設關閉\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/EurekaHelper",
@@ -459,10 +459,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/EurekaHelper.png",
     "Punchline": "禁地優雷卡的 NM 追蹤器、天氣提醒與尋寶輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856757488",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856757488",
-    "Changelog": "- 介面精簡：分頁長說明收進說明圖示，注意事項與指令清單改按「說明」開啟，未記錄聖靈的聊天提示合併成一行",
-    "LastUpdate": 1796842145
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856837942",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856837942",
+    "Changelog": "- 副本分頁頂端的說明改成實情：上游停止維護伺服器 ID 功能，本版以台服特徵碼重新啟用，對不上會自動停用\n- 補上繁中：副本分頁頂端的免責聲明（標題與「此功能目前已停止維護…」說明）",
+    "LastUpdate": 1796843432
   },
   {
     "Author": "The Combat Reborn Team",
@@ -850,7 +850,7 @@
     "Author": "Liza Carvelli (Puni.sh)",
     "Name": "Palace Pal",
     "InternalName": "PalacePal",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "顯示死者宮殿、天之御柱、正統優雷卡中可能的陷阱與寶藏位置。\n\n此插件需要 Splatoon 才能在畫面上繪製各種標示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/PalacePal",
@@ -878,10 +878,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/PalacePal.png",
     "Punchline": "顯示死者宮殿、天之御柱、正統優雷卡中可能的陷阱與寶藏位置。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856757971",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856757971",
-    "Changelog": "- 設定視窗精簡：「社群」「匯入」分頁頂端的長說明收進標題旁的說明圖示，滑鼠移上去才顯示；魔陶器細項停用時說明也看得到（功能不變）",
-    "LastUpdate": 1796842166
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856838510",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856838510",
+    "Changelog": "- 補上繁中：設定視窗左側選單（深層迷宮、社群、匯入、除錯、關於）改顯示繁中",
+    "LastUpdate": 1796843458
   },
   {
     "Author": "Haplo064",
@@ -1748,7 +1748,7 @@
     "Author": "Faye",
     "Name": "Better Occult Crescent & Chest Helper Interface",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "讓你在「蜃景幻界新月島」玩得更順手。\n- 不用再自己走路、自己找寶箱。\n- 小巧的 F.A.T.E. 與緊急遭遇戰面板，會顯示該場獎勵，還能自動幫你導航過去。\n- 附贈一個非常違規的「非法模式」，給那些寧可出去曬太陽的人。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BOCCHI",
@@ -1780,10 +1780,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/BOCCHI.png",
     "Punchline": "讓你在「蜃景幻界新月島」玩得更順手。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733732",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733732",
-    "Changelog": "- 介面精簡：過長的選項名稱縮短（原句移到滑鼠移上去的說明最前面），說明框改成會自動換行，仇恨範圍與路徑設定的區塊說明收進標題旁的說明圖示（功能不變）\n- 移除 GitHub 頁面贊助設定，README 保留原作者致謝",
-    "LastUpdate": 1796841765
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856838004",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856838004",
+    "Changelog": "- 補上繁中：設定選項旁「實驗性功能」「可能導致帳號被停權，使用風險自負。」圖示的滑鼠說明",
+    "LastUpdate": 1796843471
   },
   {
     "Author": "ffxiv-tc-port",
