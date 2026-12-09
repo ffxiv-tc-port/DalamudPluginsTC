@@ -43,7 +43,7 @@ jobs:
         run: git config --global core.autocrlf true
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           # 取 main 的最新狀態，不是 run 建立當下的 github.sha：排隊中的 run 輪到它時，
           # 前一個 run 可能已經推了新的 repo.json／release-state.json，從舊 commit 產出會在 rebase 時衝突。
@@ -52,7 +52,7 @@ jobs:
           fetch-depth: 0
 
       - name: Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.13"
 
@@ -60,7 +60,7 @@ jobs:
         shell: bash
         run: |
           # app_token.py 簽 JWT 要 cryptography。
-          python -m pip install --quiet --disable-pip-version-check cryptography
+          python -m pip install --quiet --disable-pip-version-check --require-hashes --only-binary=:all: -r .github/feed-mirror-requirements.txt
           python -c "import cryptography; print('cryptography', cryptography.__version__)"
 
       # needle 只在這一步碰得到；讀不到或格式不對就整輪失敗（大聲），不讓每個外掛
