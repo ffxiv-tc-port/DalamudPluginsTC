@@ -6,6 +6,7 @@
 gh 換成腳本化替身、sleep 換成記錄器；不碰 GitHub、不真的等待。
 """
 import io
+import os
 import pathlib
 import sys
 from contextlib import redirect_stdout
@@ -78,6 +79,76 @@ r, n, sl = run([E500, E422], done_check=lambda: True)
 check("done_check 為真＝上次其實成功，不再重送", n == 1 and r == "", (r, n))
 r, n, sl = run([E500, "ok"], done_check=lambda: False)
 check("done_check 為假照常重送", r == "ok" and n == 2)
+
+print("[寫入權杖分流]")
+
+
+def _with_write_token(value, fn):
+    saved_env, saved_gh_env = os.environ.get("FEED_WRITE_TOKEN"), m._gh_env
+    m._gh_env = lambda: {"GH_TOKEN": "app-read"}
+    try:
+        if value is None:
+            os.environ.pop("FEED_WRITE_TOKEN", None)
+        else:
+            os.environ["FEED_WRITE_TOKEN"] = value
+        return fn()
+    finally:
+        m._gh_env = saved_gh_env
+        if saved_env is None:
+            os.environ.pop("FEED_WRITE_TOKEN", None)
+        else:
+            os.environ["FEED_WRITE_TOKEN"] = saved_env
+
+
+def write_env_used(value):
+    seen = []
+
+    def fake_gh(*args, **kw):
+        seen.append(kw.get("env"))
+        return "ok"
+
+    def go():
+        real_gh = m.gh
+        m.gh = fake_gh
+        try:
+            with redirect_stdout(io.StringIO()):
+                m.gh_write("release", "create", "t")
+        finally:
+            m.gh = real_gh
+        return seen[0]
+    return _with_write_token(value, go)
+
+
+def read_env_used():
+    seen = []
+
+    class Done:
+        returncode, stdout, stderr = 0, "x", ""
+
+    def fake_run(argv, **kw):
+        seen.append(kw.get("env"))
+        return Done()
+
+    def go():
+        real_run = m.subprocess.run
+        m.subprocess.run = fake_run
+        try:
+            m.gh("release", "view", "t")
+        finally:
+            m.subprocess.run = real_run
+        return seen[0]
+    return _with_write_token("ci-write", go)
+
+
+e = write_env_used("ci-write")
+check("設了 FEED_WRITE_TOKEN：寫入的 GH_TOKEN／GITHUB_TOKEN 都用它",
+      bool(e) and e.get("GH_TOKEN") == "ci-write" and e.get("GITHUB_TOKEN") == "ci-write", e and e.get("GH_TOKEN"))
+e = write_env_used(None)
+check("沒設：寫入沿用 _gh_env（本機 release_plugin 行為不變）", e == {"GH_TOKEN": "app-read"}, e)
+e = write_env_used("   ")
+check("只有空白＝當沒設", e == {"GH_TOKEN": "app-read"}, e)
+e = read_env_used()
+check("讀取不受 FEED_WRITE_TOKEN 影響：仍用 _gh_env", e == {"GH_TOKEN": "app-read"}, e)
 
 print("[離開碼]")
 rep = m.MirrorReport(3)

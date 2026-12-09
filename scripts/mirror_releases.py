@@ -259,9 +259,25 @@ def _gh_env():
     return env
 
 
-def gh(*args, check=True):
+def _gh_write_env():
+    """寫入 feed repo（release create／upload）用的環境。
+
+    CI 的讀取 App 只有 Contents 唯讀 ⇒ workflow 把自己的 `github.token`（只管 feed repo、job 層 contents: write）
+    放進 `FEED_WRITE_TOKEN`，寫入改用它；沒設（本機 release_plugin 匯入時）就沿用 `_gh_env()`，行為不變。
+    """
+    token = os.environ.get("FEED_WRITE_TOKEN", "").strip()
+    if not token:
+        return _gh_env()
+    env = os.environ.copy()
+    env["GH_TOKEN"] = token
+    env["GITHUB_TOKEN"] = token
+    return env
+
+
+def gh(*args, check=True, env=None):
     result = subprocess.run([GH, *args], capture_output=True, text=True,
-                            encoding="utf-8", errors="replace", env=_gh_env())
+                            encoding="utf-8", errors="replace",
+                            env=env if env is not None else _gh_env())
     if result.returncode != 0:
         if check:
             raise RuntimeError(f"gh {' '.join(args)} failed:\n{result.stderr}")
@@ -303,7 +319,7 @@ def gh_write(*args, done_check=None):
     attempt = 0
     while True:
         try:
-            return gh(*args)
+            return gh(*args, env=_gh_write_env())
         except RuntimeError as exc:
             if attempt >= len(WRITE_RETRY_DELAYS) or not is_transient_error(str(exc)):
                 raise

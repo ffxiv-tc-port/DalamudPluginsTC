@@ -30,6 +30,8 @@ jobs:
   mirror:
     permissions:
       contents: write
+    # 讀取用的 App 金鑰只放在 feed environment（限 main 分支）；不掛這個環境就拿不到。
+    environment: feed
     name: mirror releases into repo.json
     # 公開 repo 的 self-hosted job 會被 runner group 擋住、永遠排隊（feed 靜默停更）⇒ 代管機。
     # 選 Windows 不選 Ubuntu：腳本只在 Windows 上驗過（檔名大小寫不敏感、symlink 落成純文字檔）。
@@ -84,11 +86,12 @@ jobs:
         id: mirror
         shell: bash
         env:
-          # 刻意用 App token、不用這個 repo 的 GITHUB_TOKEN：維持 private 的來源 repo
-          # （GatherBuddyReborn）只有 App 讀得到；一輪全掃約 220 次 API、每小時 4 輪，
-          # 會撞 GITHUB_TOKEN 每 repo 每小時 1000 次的上限（撞到＝逐外掛 [warn]、feed 靜默少版本）。
-          TCTOOLBOX_APP_ID: ${{ secrets.TCTOOLBOX_APP_ID }}
-          TCTOOLBOX_APP_KEY: ${{ secrets.TCTOOLBOX_APP_KEY }}
+          # 讀取用只有 Contents 唯讀的 App（全 org 安裝；避開 GITHUB_TOKEN 每 repo 每小時 1000 次上限：
+          # 一輪全掃約 220 次 API、每小時 4 輪）；寫入 feed repo（建 release、上傳）改用這個 job 的 github.token。
+          # 環境變數名沿用 app_token.py 讀的那兩個。
+          TCTOOLBOX_APP_ID: ${{ secrets.FEED_APP_ID }}
+          TCTOOLBOX_APP_KEY: ${{ secrets.FEED_APP_KEY }}
+          FEED_WRITE_TOKEN: ${{ github.token }}
           LEAK_GUARD_NEEDLE_FILE: ${{ runner.temp }}/leak-needle.txt
         run: |
           # 刻意不用 `set -e`：離開碼交給下一步判。這裡 abort 會讓腳本已寫進
