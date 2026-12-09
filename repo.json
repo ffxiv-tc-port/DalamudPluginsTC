@@ -116,7 +116,7 @@
     "Author": "Det",
     "Name": "AutoHook",
     "InternalName": "AutoHook",
-    "AssemblyVersion": "7.30.0.31",
+    "AssemblyVersion": "7.30.0.32",
     "Description": "自動釣魚：依咬鉤型態與等待時間自動提鉤，並可用預設為每種魚、每種釣餌設定釣法。\n- 自動拋竿、以小釣大、換釣餌，自動施放釣魚技能與使用道具\n- 自動刺魚：依魚的尺寸與速度出手\n- 出海垂釣：上船後整趟自動拋竿、換預設與釣餌；每趟手動開始，走到船邊需搭配 vnavmesh\n- 「天氣與時段」分頁：顯示各種魚的天氣與時間條件，只顯示、不會自動開始或停止釣魚\n- 社群預設：取得其他玩家分享的預設，也能匯出自己的\n- 釣到稀有魚時請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoHook",
@@ -144,10 +144,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoHook.png",
     "Punchline": "自動拋竿、提鉤與刺魚，可為每種魚設定釣法。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845560691",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845560691",
-    "Changelog": "- 各分頁的數字欄、下拉選單、天氣表欄寬與預設組彈窗按鈕跟著字級放大（字放大時不再擠在一起）；Dalamud 介面縮放不是 100% 時，GP 按鈕不再被推得太右",
-    "LastUpdate": 1796647981
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856811825",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856811825",
+    "Changelog": "- 介面精簡：宇宙探索選項的標籤縮短、原句收進說明圖示，常駐的提示文字改成滑鼠移上去才顯示，說明框會依字級換行（功能不變）",
+    "LastUpdate": 1796843028
   },
   {
     "Author": "кайт машина (Puni.sh)",
@@ -541,7 +541,7 @@
     "Author": "Critical_Impact",
     "Name": "Allagan Tools",
     "InternalName": "InventoryTools",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "追蹤你所有角色、僱員與公會儲物櫃裡的道具，隨時查得到東西放在哪。輸入 /allagantools 開啟。\n\n- 道具清單：用篩選條件建立清單，符合的道具會在背包裡高亮顯示，方便整理與取用\n- 製作規劃：算出所需材料並對照現有庫存；缺的材料標出哪裡買，並可前往商人（需搭配 ItemVendorLocation 與 Lifestream）\n- 市場佈告板價格：透過 Universalis 查詢各世界的價格與成交數\n- 貨幣兌換價值排行：比較各種貨幣換成哪些道具拿到市場上最值錢\n- 道具資訊視窗與滑鼠提示：商人、取得來源、放在哪些地方\n- 任務、怪物、NPC、飛空艇與潛水艇的資料查詢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/InventoryTools",
@@ -569,10 +569,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/InventoryTools.png",
     "Punchline": "追蹤所有角色、僱員與公會儲物櫃的道具，並規劃製作。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229250",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229250",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566806
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812476",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812476",
+    "Changelog": "- 說明標記統一改成灰色說明圖示，停用中的選項也看得到說明；範圍編輯器的長說明收進標題旁的說明圖示（功能不變）",
+    "LastUpdate": 1796843069
   },
   {
     "Author": "electr0sheep, Nuko",
@@ -747,7 +747,7 @@
     "Author": "JayceOfSpades",
     "Name": "Mini-Mappingway",
     "InternalName": "MiniMappingway",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "在小地圖上顯示好友與公會成員的插件。可在設定中自訂標記樣式，並切換是否顯示好友、公會成員或兩者！圖示由 twitter 上的 @Miendoodle 繪製。感謝 nya 提供的點子！\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/MiniMappingway",
@@ -771,10 +771,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/MiniMappingway.png",
     "Punchline": "在小地圖上顯示好友與公會成員的插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636736",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840636736",
-    "Changelog": "- 小地圖每幀畫標記時不再配置記憶體走訪名單（插件行為不變）\n- 發版包不再夾帶用不到的 System.ServiceModel 等 21 個 DLL，清掉沒有用到的舊設定視窗（插件行為不變）\n- 別的插件用數字顏色註冊新來源時，打開設定視窗不再變成錯誤面板；同一格換人時不再沿用前一個人的顏色\n- 介面縮放不是 100% 時小地圖標記與 PvP 雷達不再被裁掉一角；設定視窗跟著字級放大\n- 進住宅室內與同一區域換地圖後，小地圖標記距離不再沿用上一張地圖的比例；載入時不再在背景執行緒讀遊戲介面",
-    "LastUpdate": 1796556064
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812040",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812040",
+    "Changelog": "- 設定頁的攤開說明收進選項旁的說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796842991
   },
   {
     "Author": "Jukka",
@@ -887,7 +887,7 @@
     "Author": "Haplo064",
     "Name": "Pixel Perfect",
     "InternalName": "PixelPerfect",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "自 2020 年起精準顯示站位。深受高難度團隊玩家推薦！\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/PixelPerfect",
@@ -911,10 +911,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/PixelPerfect.png",
     "Punchline": "顯示你的碰撞判定範圍，並提供可自訂功能。深受世界首殺團隊玩家推薦！",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229691",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229691",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566772
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812180",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812180",
+    "Changelog": "- 設定頁的匯入匯出說明收進按鈕旁的說明圖示，滑鼠移上去才顯示；提示框改成會自動換行（功能不變）",
+    "LastUpdate": 1796843008
   },
   {
     "Author": "Kouzukii",
@@ -1057,7 +1057,7 @@
     "Author": "Sonar Team",
     "Name": "Sonar",
     "InternalName": "SonarPlugin",
-    "AssemblyVersion": "7.30.0.12",
+    "AssemblyVersion": "7.30.0.13",
     "Description": "偵測並提醒危險標的（狩獵怪物）與 F.A.T.E.，顯示在清單與追蹤器視窗；開啟連線後還能收到其他 Sonar 使用者的回報。\n- 音效與聊天訊息提醒\n- 「連線 Sonar 伺服器」預設關閉：關著時不連線、不送出任何資料，只顯示你自己遇到的\n- 「全域回報貢獻」預設關閉：要主動回報你遇到的危險標的與 F.A.T.E.，需另外開啟（伺服器指定鎖定的項目除外，詳見連線設定的說明）\n- 連線關閉時與 HuntHelper 的通知重疊；兩個都裝的話，建議只在其中一個開啟聊天通知\n- 輸入 /sonar 開啟主視窗，/sonarconfig 開啟設定\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SonarPlugin",
@@ -1082,10 +1082,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SonarPlugin.png",
     "Punchline": "追蹤危險標的與 F.A.T.E.，可接收其他玩家的回報。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856127766",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856127766",
-    "Changelog": "- Sonar：更新 MessagePack 等通訊套件到修正版，避免伺服器傳來異常資料時插件當掉",
-    "LastUpdate": 1796832272
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812261",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812261",
+    "Changelog": "- Sonar 追蹤器視窗的長說明收進說明圖示；設定頁幾個長提示改成會自動換行（功能不變）",
+    "LastUpdate": 1796843050
   },
   {
     "Author": "NightmareXIV",
@@ -1125,7 +1125,7 @@
     "Author": "Infi",
     "Name": "Submarine Tracker",
     "InternalName": "SubmarineTracker",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "+ 追蹤目前的潛水艇配置、航線與所需時間\n+ 潛水艇配置建構器，協助改良配置並最佳化經驗值\n+ 可自訂的返航與維修通知\n+ 內建豐富資訊的 Helpy 助手\n+ 自訂戰利品總覽，含歷史紀錄與匯出功能\n+ 多種疊加層輔助你完成每日任務\n+ 支援多個公會\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SubmarineTracker",
@@ -1150,10 +1150,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SubmarineTracker.png",
     "Punchline": "潛水艇的事，不能說。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845582009",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845582009",
-    "Changelog": "- 介面間距、欄寬與視窗大小跟著字級放大（字放大時不再擠在一起）",
-    "LastUpdate": 1796648360
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856811967",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856811967",
+    "Changelog": "- 建造器的「資訊」與「可用部件」分頁：長說明收進說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796843027
   },
   {
     "Author": "MgAl2O4",
@@ -2394,7 +2394,7 @@
     "Author": "yagi2",
     "Name": "GilDelta Gil 流水追蹤",
     "InternalName": "GilDelta",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "常駐 Gil 流水追蹤插件。監控自己的 Gil、每位僱員與公會儲物櫃的變化，自動分類每一筆進出（僱員存入／提領、僱員銷售、NPC購買、市場購買、修理、傳送等），透過可自訂的小工具（4 種顯示密度）與六頁儀表板（時間軸／圖表／每日結算／明細／熱力圖／餘額明細）呈現。唯讀——絕不寫回遊戲狀態。七語言介面（英／日／德／法／簡中／韓／繁中）。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GilDelta",
@@ -2419,10 +2419,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GilDelta.png",
     "Punchline": "追蹤自己、僱員與公會儲物櫃的 Gil 流向。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673985",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840673985",
-    "LastUpdate": 1796556778,
-    "Changelog": "- 開發筆記：更正過期的描述（分頁數、分類數、資料路徑、log 等級、發版方式）\n- 插件字級調大時，表格欄寬、下拉選單、趨勢圖與視窗大小跟著放大，文字不再被裁掉\n- 開著收支明細、分類頁、每日頁或趨勢浮窗時不再每幀重算整份紀錄\n- 設定頁修正：「重設浮窗位置」按了會生效、語言選「自動」立刻變成遊戲語言、拿掉不會兌現的預告\n- 公會儲物櫃暫時讀不到時沿用上次讀到的餘額（淡色顯示並標讀取時間），帳號總額不再忽高忽低\n- 別的插件送來的分類提示加上長度與數量上限；插件說明不再列「潛水艇返回」\n- AutoRetainer 提領 Gil 時，晚到的僱員那一半也記成「僱員提領」，不再落進「其他」\n- 讀取錢包失敗時改記到 log（每種錯誤一次、之後每小時一行次數），不再無聲無息\n- 紀錄檔更耐用：讀不懂的列整檔重寫前先備份、關遊戲時確實寫完最新內容"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812828",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812828",
+    "LastUpdate": 1796843014,
+    "Changelog": "- 每日分頁的保留說明收進說明圖示；提示框改成會自動換行，(?) 換成統一的說明圖示（功能不變）"
   },
   {
     "Author": "Jukkales",
@@ -2462,7 +2462,7 @@
     "Author": "Caraxi",
     "Name": "Simple Tweaks Plugin",
     "InternalName": "SimpleTweaksPlugin",
-    "AssemblyVersion": "7.30.0.17",
+    "AssemblyVersion": "7.30.0.18",
     "Description": "收錄聊天、指令、介面、提示、便利性等各類小調整，在不大幅改變遊戲的前提下讓日常操作更順手。每一項都能個別開關，預設全部關閉。\n- 輸入 /tweaks 開啟設定視窗，逐項啟用與設定\n- 例：修正「/target」指令、總是選「是」、HP 條顯示護盾、顯示食物與藥品的預期數值\n- 內建台服用語的繁體中文介面\n- 不上報使用統計\n- 遊戲改版後有項目對不上時，只停用受影響的項目，其他照常運作\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SimpleTweaksPlugin",
@@ -2487,9 +2487,9 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SimpleTweaksPlugin.png",
     "Punchline": "收錄各類可個別開關的小調整，讓日常操作更順手。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845561687",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845561687",
-    "Changelog": "- 設定視窗與各功能設定裡的欄寬、輸入框、按鈕與間距，以及設定視窗、更新日誌視窗的大小跟著字級放大（字放大時不再擠在一起）",
-    "LastUpdate": 1796648000
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812877",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856812877",
+    "Changelog": "- 關閉「顯示功能說明」時，功能說明改收進名稱旁的說明圖示（原本會整段消失）；「鍵盤遊戲模式」「螢幕截圖增強」設定裡的長說明也收進說明圖示",
+    "LastUpdate": 1796843025
   }
 ]
