@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.123",
+    "AssemblyVersion": "7.30.0.124",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851462659",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/851462659",
-    "Changelog": "- 深宮自動喝藥：遇到會扣固定比例 HP 的全體攻擊（例：死者宮殿 180 層黃道隕石）時，等傷害打到再喝治療劑，不再滿血時先喝浪費掉",
-    "LastUpdate": 1796750116,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856881171",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856881171",
+    "Changelog": "- 深層迷宮設定頁的兩段固定說明收進說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796844125,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1229,7 +1229,7 @@
     "Author": "veyn",
     "Name": "vnavmesh",
     "InternalName": "vnavmesh",
-    "AssemblyVersion": "7.30.0.8",
+    "AssemblyVersion": "7.30.0.9",
     "Description": "自動在世界中移動角色的輔助工具，能巧妙地避開各種障礙物。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/vnavmesh",
@@ -1253,10 +1253,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/vnavmesh.png",
     "Punchline": "自動移動吧！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845668107",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845668107",
-    "Changelog": "- 其他插件從背景執行緒叫 vnavmesh 停下或換路徑時，不再偶爾讓那一幀的移動更新中斷\n- 新增「路徑多久沒有進展」的查詢介面，給其他插件判斷卡住用（vnavmesh 自己的行為不變）",
-    "LastUpdate": 1796649698
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880403",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880403",
+    "Changelog": "- 自訂捷徑分頁頂端的長說明收進標題旁的說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796844071
   },
   {
     "Author": "Team Wrath",
@@ -1339,7 +1339,7 @@
     "Author": "daemitus, croizat",
     "Name": "YesAlready",
     "InternalName": "YesAlready",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "照你設定的清單自動按掉確認對話框，不用每次手動按「是」。\n\n- 自訂清單：依文字比對（支援 /正規表示式/）自動按是／否確認框、「確定」框、選單與對話，可限定區域\n- 內建多種遊戲視窗的自動處理，每種可個別開關：分解、精選、魔晶石鑲嵌、僱員探險委託、老主顧交易、任務準備完成確認等\n- 視窗徽章：在能自動處理的遊戲視窗標題旁顯示徽章，點一下就能開關那些選項（預設關）\n- 玩家交易自動確認：只對白名單裡的對象，或在你手動開始的限時期間內生效（預設關）\n- 按住快捷鍵可暫時停用插件，或強制按「是」\n- 其他插件自動執行時可以讓本插件暫時停手\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/YesAlready",
@@ -1364,10 +1364,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/YesAlready.png",
     "Punchline": "自動點擊你指定的各種確認對話框。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845560918",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845560918",
-    "Changelog": "- 「其他選項」分頁的快捷鍵、搜尋框與數字欄寬度，以及主視窗、條件列表、區域列表的初始大小跟著字級放大（字放大時不再擠在一起）",
-    "LastUpdate": 1796647982
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880407",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880407",
+    "Changelog": "- 各分頁的操作說明與條件式數字說明改成灰色說明圖示，滑鼠移上去才顯示、長句會自動換行（功能不變）",
+    "LastUpdate": 1796844054
   },
   {
     "Author": "KangasZ",
@@ -1477,7 +1477,7 @@
     "Author": "NightmareXIV",
     "Name": "TextAdvance",
     "InternalName": "TextAdvance",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "跑任務加速插件：\n- 自動跳過任務對話字幕與過場動畫\n- 自動確認任務接取與完成\n- 自動處理委託視窗與相關互動\n- 可整合 Splatoon 標示任務物件、vnavmesh 自動導航至任務目標\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TextAdvance",
@@ -1502,10 +1502,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TextAdvance.png",
     "Punchline": "跑任務加速工具，自動跳過過場動畫",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837723833",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837723833",
-    "Changelog": "- 任務目標標記與尋找器都沒開時，不再每幀走完整張物件表；除錯頁「Stop stress test」沒開過壓力測試時不再擲例外\n- /at mtq 的背景尋路加上等待上限，插件卸載或遊戲關閉中不再回呼\n- 自動填充請求多格時，等上一格的道具選單真的收掉才開下一格，第 2 格起不再卡約 1 秒\n- 自動填充請求選 NQ／HQ 時改讀選單每一項對應的背包格再選，不再用位置猜；讀不出品質就這扇窗不填並提示\n- 前往旗標／指定地點時先確認 vnavmesh 網格好了沒，沒好就直接提示原因，不再卡一下才報「移動失敗」\n- TextAdvance 每幀處理出錯時不再每幀把錯誤堆疊洗進聊天欄：同一個錯誤只提示一次，詳情寫進記錄檔\n- 以物易物殘疊合併的程式契約改寫：「等兩格變了」驗的是本機背包，不是伺服器回應\n- 以物易物殘疊合併的說明補上「開店時也會先合併這家店所需道具」，第一次開店先合併與自動退回時在聊天欄提示\n- 其他插件暫停 TextAdvance 的那一幀起，跳過對話與自動挑選任務獎勵就不再點下去\n- 自動填充請求（RF）在暫停、關閉或按住暫時停用鍵後立刻停手，不再把已排好的填格做完\n- 自動導航沒有真的開始走時，不再空等 10 分鐘：約 3 秒後重送路徑，重送 5 次仍不動就放棄並在聊天欄提示\n- 停止移動（/at mtqstop、進度條右鍵、其他插件呼叫停止）在沒勾導航時也會真的停下自己送出的路徑，而且只停自己的\n- 自動挑選任務獎勵改成不靠特徵碼：先確認獎勵清單的元件型別才選，改版後版面對不上就這次不挑、不會當機",
-    "LastUpdate": 1796494534
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880868",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880868",
+    "Changelog": "- 地區設定分頁「全域啟用會覆蓋各地區設定」的長說明收進選項旁的說明圖示，滑鼠移上去才顯示（功能不變）\n- 移除 GitHub 頁面贊助設定，README 保留原作者致謝",
+    "LastUpdate": 1796844047
   },
   {
     "Author": "Styr1x, PlusoneChiang",
