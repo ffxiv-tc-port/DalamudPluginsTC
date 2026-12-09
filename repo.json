@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.67",
+    "AssemblyVersion": "7.30.0.68",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,16 +72,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229734",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229734",
-    "Changelog": "- 移除關於分頁的贊助按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566809
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735638",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735638",
+    "Changelog": "- 介面精簡：概觀與各分頁的長說明收進說明圖示或「需要幫助？」視窗，專家解算器的長選項改成短標籤（功能不變）",
+    "LastUpdate": 1796841801
   },
   {
     "Author": "Herculezz",
     "Name": "AutoDuty",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "7.30.0.33",
+    "AssemblyVersion": "7.30.0.34",
     "Description": "讓角色沿著內建路線自動通過副本：按下開始後才接手，隨時可停止。可用親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。\n- 需搭配 vnavmesh、BossModReborn 與一款戰鬥循環插件（WrathCombo，或 BossModReborn 的自動循環）\n- 自動升等：依等級挑選合適的副本循環練等，可自動換上最佳裝備\n- 排程器：多個副本依序跑，可存成播放清單重複使用\n- 輪次之間可自動修理、精製魔晶石、分解、籌備稀有品繳交，並交給 AutoRetainer 處理僱員\n- 同一場副本死亡達設定次數會自動停下；自己停下時發出通知，可搭配 TataruPraise 語音提醒\n- 指令 /ad 開啟主視窗，/ad start、/ad stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoDuty",
@@ -107,10 +107,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoDuty.png",
     "Punchline": "沿著內建路線自動通過副本，戰鬥交給戰鬥插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845667813",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845667813",
-    "Changelog": "- 副本中走向指定物件時卡住不再無限等待：vnavmesh 回報 15 秒沒有進展就重新尋路，兩次仍走不動就跳過這一步並在聊天欄提示（需搭配新版 vnavmesh）",
-    "LastUpdate": 1796649690
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733715",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733715",
+    "Changelog": "- 缺少相依插件、找不到路徑檔的提示縮成一行，完整說明移到旁邊的說明圖示；資訊分頁與日誌分頁的長段說明也收起來（功能不變）",
+    "LastUpdate": 1796841780
   },
   {
     "Author": "Det",
@@ -153,7 +153,7 @@
     "Author": "кайт машина (Puni.sh)",
     "Name": "AutoRetainer",
     "InternalName": "AutoRetainer",
-    "AssemblyVersion": "7.30.0.37",
+    "AssemblyVersion": "7.30.0.38",
     "Description": "自動處理僱員探險與公會工坊的遠航探索：到期就收回成果並重新派出。輸入 /autoretainer 開啟。\n\n- 僱員探險：在傳喚鈴前自動收取探險成果並重新委託，可順便存提 Gil、把指定物品賣掉或交給僱員保管\n- 潛水艇與飛空艇：返航後自動收回並重新出航，內建航線規劃；可自動補買桶裝青磷水（預設關）\n- 多角色模式：輪流登入各角色處理到期的僱員與遠航探索；「跑一輪就回來」處理完自動換回原本的角色\n- 籌備稀有品：前往大國防聯軍繳交，並照兌換清單花掉軍票（需搭配 Lifestream）\n- 角色列表顯示各角色的軍票、理符受理限額等額度，快滿時在列上看得見\n- 探險或遠航返航時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoRetainer",
@@ -175,10 +175,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoRetainer.png",
     "Punchline": "自動收發僱員探險與公會潛水艇、飛空艇的遠航探索。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/848299156",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/848299156",
-    "Changelog": "- 遊戲啟動時自動登入等不到標題畫面時，不再連帶取消「啟動時開啟多角色模式」，並在聊天欄提示",
-    "LastUpdate": 1796695522,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735239",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735239",
+    "Changelog": "- 設定頁頂端的長說明收進說明圖示，滑鼠移上去看全文、點一下展開；第二個遊戲實例的警告視窗改為中文（功能不變）",
+    "LastUpdate": 1796841801,
     "CategoryTags": [
       "Inventory"
     ]
@@ -326,7 +326,7 @@
     "Author": "Infi, Anna",
     "Name": "Chat 2",
     "InternalName": "ChatTwo",
-    "AssemblyVersion": "7.30.0.16",
+    "AssemblyVersion": "7.30.0.17",
     "Description": "Chat 2 完整重寫遊戲內建的聊天視窗，分頁、過濾與外觀都能自訂。\n- 分頁數量不限，可讓分頁固定發送到指定頻道，並顯示未讀訊息數\n- 每個分頁可自訂訊息過濾條件；頻道顏色與字型大小可調整\n- 聊天記錄存在本機，可在聊天歷史視窗依日期、頻道與關鍵字搜尋\n- 右鍵玩家名字可傳送好友申請、加入到黑名單\n- 表情符號、側邊欄分頁、截圖模式（隱藏玩家名稱）\n- 網頁介面：可用瀏覽器查看聊天內容（預設關閉）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ChatTwo",
@@ -353,10 +353,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ChatTwo.png",
     "Punchline": "取代遊戲內建聊天視窗，提供分頁、過濾與歷史搜尋。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230105",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230105",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566848
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735677",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735677",
+    "Changelog": "- 設定頁的灰色說明文字收進說明圖示，滑鼠移上去或點一下才展開，可勾「顯示全部說明」",
+    "LastUpdate": 1796841762
   },
   {
     "Author": "Nylfae",
@@ -679,7 +679,7 @@
     "Author": "NightmareXIV",
     "Name": "Lifestream",
     "InternalName": "Lifestream",
-    "AssemblyVersion": "7.30.0.22",
+    "AssemblyVersion": "7.30.0.23",
     "Description": "用 /li 指令、傳送面板或地圖，快速前往其他世界、城內乙太之晶與住宅。\n- 跨界傳送：/li <世界名稱> 前往其他世界或資料中心；/li 不帶參數會回到自己原本的世界\n- 城內乙太之晶：/li <目的地>，或直接點區域地圖上的城內乙太之晶標記\n- 快捷目的地：市場佈告板、個人房屋、公會房屋、公寓、旅店、大國防聯軍、無人島、新月島、渴望灣與行星法恩娜等\n- 傳送面板與收藏視窗（/li panel）：搜尋、收藏與備註傳送點；乙太之光可設定自訂落點，抵達後自動走過去（需搭配 vnavmesh）\n- 地址簿、自訂指令別名、經好友名單前往好友的房屋（/li friend <好友名字>）\n- /li stop 中止目前所有傳送與移動\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Lifestream",
@@ -706,10 +706,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Lifestream.png",
     "Punchline": "用指令或面板快速前往其他世界、城內乙太之晶與住宅。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845669008",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845669008",
-    "Changelog": "- 飛行導航卡住不再空等 10 分鐘：vnavmesh 回報 30 秒沒有進展就從目前位置重算路線，兩次仍沒進展就停下並在聊天欄提示未抵達（需搭配新版 vnavmesh）",
-    "LastUpdate": 1796649662
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735501",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735501",
+    "Changelog": "- 設定頁、自訂地點與旅行封鎖分頁的長說明收進說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796841789
   },
   {
     "Author": "apetih",
@@ -780,7 +780,7 @@
     "Author": "Jukka",
     "Name": "NecroLens",
     "InternalName": "NecroLens",
-    "AssemblyVersion": "7.30.0.6",
+    "AssemblyVersion": "7.30.0.7",
     "Description": "深層迷宮輔助工具。提供怪物雷達、仇恨、視野範圍等各種資訊。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/NecroLens",
@@ -808,10 +808,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/NecroLens.png",
     "Punchline": "真正的死靈術士永遠瞭若指掌深層迷宮……其他人只是用了高科技而已！",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197524",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197524",
-    "Changelog": "- 內部整理：移除沒有用到的服務、欄位與函式（插件行為不變）\n- 介面：自動開箱說明加註與 Bossmod Reborn 擇一；主視窗字放大時不再被裁；翻譯回報改指本 org\n- 陷阱名稱改成跟著語言設定切換；怪物資料載入失敗時 log 會記下原因\n- 深層迷宮判定：地圖清單之外再認遊戲資料表標成深層迷宮的地圖，日後新地圖不必等插件更新\n- /pomander：換層讀取中改成提示現在不能用；巡禮道第一個專屬魔陶器也找得到\n- 系統訊息比對：「無法獲得更多的…將其重新放回了寶箱中」單行版本改成比對得到\n- 擬態怪：新梯段或資料未知時，自動開箱不開銀、金寶箱；補上依名稱認擬態怪與友方\n- 自動開箱：關掉疊加層也照樣會開箱；深宮內重新載入插件不再洗出錯誤\n- 自動開箱：銅寶箱改回走近到約 3 米才開，沒開到會再試幾次",
-    "LastUpdate": 1796547305
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735337",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735337",
+    "Changelog": "- 設定頁的長說明收進選項旁的說明圖示，滑鼠移上去才顯示；頂端新增「顯示全部說明」（功能不變）",
+    "LastUpdate": 1796841742
   },
   {
     "Author": "NightmareXIV",
@@ -1091,7 +1091,7 @@
     "Author": "NightmareXIV",
     "Name": "Splatoon",
     "InternalName": "Splatoon",
-    "AssemblyVersion": "7.30.0.14",
+    "AssemblyVersion": "7.30.0.15",
     "Description": "在遊戲世界裡疊加你自訂的圖形與文字，把機制範圍、站位與重要物件標示出來。只顯示在你自己的畫面上，其他玩家看不到。\n\n- 圖形與文字標籤數量不限，可放在固定座標，或跟著物件、玩家移動\n- 依區域、戰鬥狀態等條件自動顯示或隱藏\n- 腳本：在腳本分頁瀏覽可用的腳本清單，逐一按鈕安裝；新安裝的腳本預設停用\n- 清單會標示哪些腳本啟用後會自己操作遊戲\n- /sf 依名稱尋找周遭的物件\n- 插件本身不附帶任何預設，需自行製作或匯入\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Splatoon",
@@ -1116,10 +1116,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Splatoon.png",
     "Punchline": "在遊戲畫面上疊加自訂的範圍、路標與提示。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229660",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841229660",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566845
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735670",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735670",
+    "Changelog": "- 介面精簡：受信任儲存庫頁與腳本「已註冊元素」頁的長說明收進說明圖示，滑鼠移上去才顯示（風險警告仍留在畫面上，功能不變）",
+    "LastUpdate": 1796841789
   },
   {
     "Author": "Infi",
@@ -1262,7 +1262,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.57",
+    "AssemblyVersion": "7.30.0.58",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1289,12 +1289,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 學者：吸取能量提早一個 GCD 開始清乙太超流的層數，中間插了治療時乙太超流轉好也不會因為手上還有層數而晚放\n- 學者：毒化系照目標最近的掉血速度判斷，預計活不到毒化回本（比打一發毀滅系多）的怪就不上，改打毀滅系；首領戰與估不出來時照舊上，可在毒化選項裡關掉\n- 新增共用的「目標還能活幾秒」估計（依最近 10 秒的掉血速度推算），供循環判斷要不要對快死的怪上持續傷害；估不出來時一律照舊\n- 學者：46～53 級「身邊有敵人時用破陣法」選項不再順手拉到旁邊還沒開打的怪，5 米內有目前目標以外、還沒開打的敵人時照舊打毀滅\n- 武士：一般連擊的月光、花車站錯方向時也會先開真北（進階模式要勾真北子項），不再只限明鏡止水期間\n- 賢者：勾了「發炎配心神風息」時，發炎滿兩層就先放一發，不再扣著等心神風息讓充能白走\n- 毒蛇劍士：首領戰中蛇靈氣 15 秒內就要轉好時，不再先把靈力值花在祖靈降臨上，留給蛇靈氣時的兩次祖靈降臨；飛蛇連尾擊的保留層數設得比上限還多時改成照上限減一\n- 機工士：死者宮殿 180 層爆發前閘門也會等聖級治療劑冷卻好（沒帶或讀不到冷卻就不等）\n- 機工士：虹吸彈與跳彈射擊快要滿層時不再等工具技，先放一發避免浪費（低等級最明顯）\n- 赤魔道士：非首領戰的目標血量低於 25% 時不開鼓勵與魔元化（可調，0＝照舊每次都開；首領戰與爆發時段不受影響）",
+    "Changelog": "- 技能組合清單只顯示名稱，說明收進說明圖示，滑鼠移上去或點一下才展開，可勾「顯示全部說明」",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/855093677",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/855093677",
-    "LastUpdate": 1796815953,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733924",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733924",
+    "LastUpdate": 1796841753,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1303,7 +1303,7 @@
     "Author": "cycleapple",
     "Name": "XIV 寶物地圖工具小幫手",
     "InternalName": "XivTreasureParty",
-    "AssemblyVersion": "7.30.0.11",
+    "AssemblyVersion": "7.30.0.12",
     "Description": "Dalamud 插件版本的 FFXIV 繁中寶物地圖工具小幫手。可與網頁版（https://cycleapple.github.io/xiv-tc-treasure-finder/）使用者混合組隊，即時同步同一份清單。支援建立/加入房間、手動新增寶物地圖、打開寶物地圖時自動選取、遊戲內開地圖打旗標、以自訂頻道指令（例如 /p 或 /cwl1）發送可點擊地圖連結、順序調整、完成勾選等。另外若有安裝 Mappy，可把隊伍清單裡尚未完成的藏寶點「全部」同時畫到 Mappy 的地圖上（不只一次一個旗標）。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/XivTreasureParty",
@@ -1330,10 +1330,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/XivTreasureParty.png",
     "Punchline": "繁中寶物地圖組隊協作，與網頁版即時共享同一個房間。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845827841",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/845827841",
-    "Changelog": "- 主視窗可以縮得更小：最小高度從 420 降到約 210，藏起整欄時最小寬度也跟著變窄",
-    "LastUpdate": 1796652234
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735639",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856735639",
+    "Changelog": "- 介面精簡：臨時伺服器與確認視窗的固定說明收進說明圖示，滑鼠說明會自動換行，狀態文字改用統一配色（功能不變）",
+    "LastUpdate": 1796841756
   },
   {
     "Author": "daemitus, croizat",
@@ -1714,7 +1714,7 @@
     "Author": "Chalkos",
     "Name": "Marketbuddy",
     "InternalName": "Marketbuddy",
-    "AssemblyVersion": "7.30.0.39",
+    "AssemblyVersion": "7.30.0.40",
     "Description": "市場佈告板上架、改價與下架的操作輔助。每個動作都要你自己按下才開始，不會被遊戲事件或別的插件觸發；補上架、巡檢與多角色重掛預設關閉。\n- 調整價格：一併開啟市場上的標價與交易履歷，點一列就填入比它低 1 Gil 的價格；按住 Ctrl 沿用剪貼簿的價格，按住 Shift 暫時略過\n- 批次重掛與下架：按一下依市場最低價重新定價這位僱員的商品，也可逐一拜訪所有僱員；附異常低價保護，可改參考最近成交價（預設關）\n- 全僱員補上架、背包上架到有空位的僱員（手動開始、預設關）：逐名僱員把你勾選的道具上架，可指定不自動上架的道具\n- 跨世界價格巡檢（手動開始、預設關）：在每個世界按一次掃描，查自己掛售中道具的當地行情；只查價，不改價、不買\n- 多角色重掛（每一輪都要你手動啟動、預設關）需搭配 AutoRetainer；巡檢涵蓋所有角色需搭配 InventoryTools，換世界需搭配 Lifestream\n- 指令 /mbuddy 開啟設定視窗，/mbuddy survey 開啟巡檢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Marketbuddy",
@@ -1739,16 +1739,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Marketbuddy.png",
     "Punchline": "市場佈告板上架、改價、下架與比價的操作輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838956955",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/838956955",
-    "Changelog": "- Marketbuddy 查到的 Universalis 最近成交行情會交給 TCToolbox 共用，查詢失敗時也會告訴 TCToolbox「Universalis 不穩」（重掛、上架與定價方式都不變）",
-    "LastUpdate": 1796519719
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733525",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733525",
+    "Changelog": "- 設定頁精簡：太長的選項名稱縮短，原本的完整句子收進滑鼠提示與說明圖示，「(?)」改成說明圖示（功能不變）",
+    "LastUpdate": 1796841770
   },
   {
     "Author": "Faye",
     "Name": "Better Occult Crescent & Chest Helper Interface",
     "InternalName": "BOCCHI",
-    "AssemblyVersion": "7.30.0.7",
+    "AssemblyVersion": "7.30.0.8",
     "Description": "讓你在「蜃景幻界新月島」玩得更順手。\n- 不用再自己走路、自己找寶箱。\n- 小巧的 F.A.T.E. 與緊急遭遇戰面板，會顯示該場獎勵，還能自動幫你導航過去。\n- 附贈一個非常違規的「非法模式」，給那些寧可出去曬太陽的人。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BOCCHI",
@@ -1780,10 +1780,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/BOCCHI.png",
     "Punchline": "讓你在「蜃景幻界新月島」玩得更順手。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561138",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/837561138",
-    "Changelog": "- 返回營地與魔路傳送：等走到魔路旁最多 30 秒，到不了就照原流程往下並在聊天視窗提示，不再空等 10 分鐘\n- 幸運胡蘿蔔巡迴：黃金財寶箱 15 秒沒出現或 20 秒沒開成就放棄這一根、接著跑，不再拖到整趟巡迴判定卡住而停下\n- 寶箱巡迴讀不到或對不上寶箱生成點、或規劃路線出錯時，改成停下並在聊天視窗說原因，不再卡住或誤報「跑完了」\n- 自動打怪／寶箱模組在設定裡取消「啟用」時，正在跑的自動打怪或寶箱巡迴會一併停下並在聊天視窗說明\n- 倒地／登出自動停止與急停排隊改在每一幀最先檢查：別的功能出錯時這些安全停止照樣生效\n- 新月島外不再處理聊天訊息：離島後每則聊天不再多跑一次經驗值比對",
-    "LastUpdate": 1796490656
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733732",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856733732",
+    "Changelog": "- 介面精簡：過長的選項名稱縮短（原句移到滑鼠移上去的說明最前面），說明框改成會自動換行，仇恨範圍與路徑設定的區塊說明收進標題旁的說明圖示（功能不變）\n- 移除 GitHub 頁面贊助設定，README 保留原作者致謝",
+    "LastUpdate": 1796841765
   },
   {
     "Author": "ffxiv-tc-port",
