@@ -1022,7 +1022,7 @@
     "Author": "daemitus, croizat",
     "Name": "Something Need Doing",
     "InternalName": "SomethingNeedDoing",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "擴充遊戲的巨集系統：巨集不限行數，還能用 Lua 寫腳本。輸入 /snd 開啟。\n\n- 相容遊戲原生巨集語法，另外擴充等待、迴圈、條件等指令與修飾詞\n- 可同時執行多個巨集，隨時暫停、恢復或停止，也能指定迴圈次數\n- Lua 腳本可讀取角色、背包、任務、副本等狀態，操作遊戲視窗，並呼叫其他插件\n- Lua 可控制 AutoRetainer 與 ICE（需另外安裝這兩個插件），也能讀深層迷宮的樓層狀態\n- 巨集跑完或出錯停下時可請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SomethingNeedDoing",
@@ -1045,10 +1045,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SomethingNeedDoing.png",
     "Punchline": "不限行數的巨集與 Lua 腳本，可同時執行多個。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841228146",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841228146",
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）",
-    "LastUpdate": 1796566901,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793147",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793147",
+    "Changelog": "- 設定頁的舊版巨集匯入說明收進說明圖示，滑鼠移上去才顯示；說明頁的展開箭頭不再畫成缺字（功能不變）",
+    "LastUpdate": 1796842744,
     "CategoryTags": [
       "Utility"
     ]
@@ -1193,7 +1193,7 @@
     "Author": "veyn, croizat",
     "Name": "Visland",
     "InternalName": "visland",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.10",
     "Description": "自動化採集、開拓工坊排班等無人島相關作業。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/visland",
@@ -1220,10 +1220,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/visland.png",
     "Punchline": "自動化無人島各項活動",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226681",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840226681",
-    "Changelog": "- 開拓工房請求整合：「最小／最大」系列模式換掉的改成當天最後一份排程，補出來的生產日不再打掉中間那份\n- 採集路線：IPC 與 exectemp 開始的路線照第一步的尋路設定走；採集點標記配對修正；第一步也能「在上方／下方插入」\n- 出口、耕地、牧場：事件處理器指標為空時不再解參考（出口這一次不出售並寫 log，除錯頁畫「?」）\n- 採集路線匯入：剪貼簿內容格式不對時一律在聊天欄說明，不再從視窗繪製擲出錯誤；匯入的空白欄位補回預設\n- 採集：自動採集沒開時，打開採集視窗不再排入用不到的等待工作，也不再在視窗關掉後留下錯誤或 20 秒逾時\n- 採集路線與一鍵巡島改用 vnavmesh 帶擁有者的移動端點，停的時候只停 visland 自己送的路徑\n- 一鍵巡島：途中 YesAlready 壓不住了就停下；停止與急停時停 vnavmesh 出錯也確實停得下來\n- 採集路線：副本暫停後因逾時、回到別張地圖或沒開自動接續而不接續時，在聊天欄提示路線維持暫停與接續方法\n- 開拓工房：排程分頁的待辦步驟擲例外或等不到無人島資料時，不再讓整頁一直停用\n- 採集路線：精選結果與精製魔晶石確認框改成先請 YesAlready 讓開再按，兩個插件不會同一扇窗各按一次\n- 介面：缺料總表的需求範圍、採集路線進階選項等下拉選單的開關次數修正，不再開了沒關或關兩次\n- 採集路線：開始新路線時先收掉正在跑的那條並清掉暫停，暫停時不會再被推著往航點走\n- 採集路線：航點比站得到的地面高一點時也算到點，不再在站位上跳兩下後停下路線\n- 採集路線：精製魔晶石、精選、傳送、換職業、上坐騎、互動、等採集力不再無限重試，卡住時跳過或停下並在聊天欄說明",
-    "LastUpdate": 1796547851
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793336",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793336",
+    "Changelog": "- 無人島工坊設定與巡島的長說明收進選項旁的說明圖示，滑鼠移上去才顯示（功能不變）",
+    "LastUpdate": 1796842730
   },
   {
     "Author": "veyn",
@@ -2362,7 +2362,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "塔塔露誇獎",
     "InternalName": "TataruPraise",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "遊戲裡發生事情的時候，用塔塔露的聲音喊一句極短的提示——「完美收工！」「後面！」「排到了！」。不是要太多對話，只是要有聲音。每個情境一句、全部 8 個字以內，情境有副本完成／升等／登入／Gil 里程碑／血量低／背後有人／收到密語／副本排到／組隊邀請／交易請求等，各自獨立開關（預設全部關閉）。播的是事先合成好的語音檔，執行期完全不連網。語音來自本機的 GPT-SoVITS 橋接（預設 http://127.0.0.1:9882），沒有橋接就只是不出聲，不會卡遊戲。設定視窗可以直接編輯每個情境的短句；資訊列上有一格，點一下切換總開關。指令 /tataru 開啟設定視窗，/tataru test 試播一句。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TataruPraise",
@@ -2385,10 +2385,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TataruPraise.png",
     "Punchline": "遊戲裡有事發生就喊一句極短提示，純本機、預設全關。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197244",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840197244",
-    "LastUpdate": 1796547279,
-    "Changelog": "- 設定視窗的滑桿改成放開時才存檔、情境描述的說明框會自動換行；清掉沒人用的舊程式並更新說明文件\n- 別的插件要塔塔露念的句子（例如 AutoRetainer 的「注意！」）會記下來一起預合成，改短句也不會再把它們的語音刪掉；換聲線後可一鍵全部重新合成\n- 前線的兩條 PvP 警示（被大量敵人標記、敵人從後面來）現在真的會響：改用遊戲的隊伍資料判敵我"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856792812",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856792812",
+    "LastUpdate": 1796842723,
+    "Changelog": "- 設定視窗的長說明收進說明圖示，滑鼠移上去或點一下才顯示，另加「顯示全部說明」（功能不變）"
   },
   {
     "Author": "yagi2",
