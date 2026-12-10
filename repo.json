@@ -1339,7 +1339,7 @@
     "Author": "daemitus, croizat",
     "Name": "YesAlready",
     "InternalName": "YesAlready",
-    "AssemblyVersion": "7.30.0.11",
+    "AssemblyVersion": "7.30.0.12",
     "Description": "照你設定的清單自動按掉確認對話框，不用每次手動按「是」。\n\n- 自訂清單：依文字比對（支援 /正規表示式/）自動按是／否確認框、「確定」框、選單與對話，可限定區域\n- 內建多種遊戲視窗的自動處理，每種可個別開關：分解、精選、魔晶石鑲嵌、僱員探險委託、老主顧交易、任務準備完成確認等\n- 視窗徽章：在能自動處理的遊戲視窗標題旁顯示徽章，點一下就能開關那些選項（預設關）\n- 玩家交易自動確認：只對白名單裡的對象，或在你手動開始的限時期間內生效（預設關）\n- 按住快捷鍵可暫時停用插件，或強制按「是」\n- 其他插件自動執行時可以讓本插件暫時停手\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/YesAlready",
@@ -1364,10 +1364,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/YesAlready.png",
     "Punchline": "自動點擊你指定的各種確認對話框。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880407",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856880407",
-    "Changelog": "- 各分頁的操作說明與條件式數字說明改成灰色說明圖示，滑鼠移上去才顯示、長句會自動換行（功能不變）",
-    "LastUpdate": 1796844054
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860835355",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860835355",
+    "Changelog": "- 修正「確定」「數值」「自訂」分頁按住滑鼠時記錄檔出現介面斷言錯誤（功能不變）",
+    "LastUpdate": 1796914043
   },
   {
     "Author": "KangasZ",
@@ -1714,7 +1714,7 @@
     "Author": "Chalkos",
     "Name": "Marketbuddy",
     "InternalName": "Marketbuddy",
-    "AssemblyVersion": "7.30.0.44",
+    "AssemblyVersion": "7.30.0.45",
     "Description": "市場佈告板上架、改價與下架的操作輔助。每個動作都要你自己按下才開始，不會被遊戲事件或別的插件觸發；補上架、巡檢與多角色重掛預設關閉。\n- 調整價格：一併開啟市場上的標價與交易履歷，點一列就填入比它低 1 Gil 的價格；按住 Ctrl 沿用剪貼簿的價格，按住 Shift 暫時略過\n- 批次重掛與下架：按一下依市場最低價重新定價這位僱員的商品，也可逐一拜訪所有僱員；附異常低價保護，可改參考最近成交價（預設關）\n- 全僱員補上架、背包上架到有空位的僱員（手動開始、預設關）：逐名僱員把你勾選的道具上架，可指定不自動上架的道具\n- 跨世界價格巡檢（手動開始、預設關）：在每個世界按一次掃描，查自己掛售中道具的當地行情；只查價，不改價、不買\n- 多角色重掛（每一輪都要你手動啟動、預設關）需搭配 AutoRetainer；巡檢涵蓋所有角色需搭配 InventoryTools，換世界需搭配 Lifestream\n- 指令 /mbuddy 開啟設定視窗，/mbuddy survey 開啟巡檢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Marketbuddy",
@@ -1739,10 +1739,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Marketbuddy.png",
     "Punchline": "市場佈告板上架、改價、下架與比價的操作輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860554831",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860554831",
-    "Changelog": "- 重新定價時最低價是自己另一筆掛單，改成把這一格降到同價，不再略過",
-    "LastUpdate": 1796909849
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860834994",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/860834994",
+    "Changelog": "- 多角色重掛被登出或斷線中止時，還沒輪到的角色也列進「只重跑跳過的」，下次登入在聊天欄提示還剩幾個角色沒做（不會自動開始）\n- 批次上架、背包上架巡迴與快速上架不再挑遊戲不讓上架的道具（投影過、精煉度不是 0%、耐久度不滿），面板顯示不讓上架幾件",
+    "LastUpdate": 1796914023
   },
   {
     "Author": "Faye",
