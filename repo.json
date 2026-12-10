@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.69",
+    "AssemblyVersion": "7.30.0.70",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856940831",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856940831",
-    "Changelog": "- 修正一條說明的詞序：技能與狀態名稱填進句子時放錯位置\n- 解算器設定頁精簡：專家解算器與 Raphael 剩下的長選項改成短標籤，完整句子收進旁邊的說明圖示（功能不變）",
-    "LastUpdate": 1796845054
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647395",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647395",
+    "Changelog": "- 設定頁、清單編輯器、模擬器與巨集編輯器的欄寬和視窗大小跟著字型大小縮放（功能不變）",
+    "LastUpdate": 1796876606
   },
   {
     "Author": "Herculezz",
@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.31",
+    "AssemblyVersion": "7.30.0.32",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856901257",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856901257",
-    "Changelog": "- 三個長選項名稱縮短（塔塔露出聲、沿用 AutoHook 的 preset、GP 留給最佳加成採集點），原句移到滑鼠提示的第一段（功能不變）",
-    "LastUpdate": 1796844451
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646495",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646495",
+    "Changelog": "- 釣魚計時器、主視窗最小寬度、刺魚清單圖示與幾個輸入框寬度跟著字型大小縮放，字放大後不再擠成一團",
+    "LastUpdate": 1796876596
   },
   {
     "Author": "img02",
@@ -578,7 +578,7 @@
     "Author": "electr0sheep, Nuko",
     "Name": "Item Vendor Location",
     "InternalName": "ItemVendorLocation",
-    "AssemblyVersion": "7.30.0.5",
+    "AssemblyVersion": "7.30.0.6",
     "Description": "為道具新增右鍵選單選項，可查看該道具可在哪些商人處購買\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ItemVendorLocation",
@@ -602,10 +602,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/ItemVendorLocation.png",
     "Punchline": "顯示可購買該道具的商人所在位置",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840887574",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840887574",
-    "Changelog": "- 從結果視窗查到的商人描邊與商店清單標色，關掉結果視窗就清除（換區域不清）",
-    "LastUpdate": 1796560772
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646228",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646228",
+    "Changelog": "- 設定視窗的下拉選單與輸入框寬度、設定與商人結果視窗的尺寸跟著字級放大（字放大時不再擠在一起）",
+    "LastUpdate": 1796876569
   },
   {
     "Author": "Latihas",
@@ -817,7 +817,7 @@
     "Author": "NightmareXIV",
     "Name": "NotificationMaster",
     "InternalName": "NotificationMaster",
-    "AssemblyVersion": "7.30.0.9",
+    "AssemblyVersion": "7.30.0.10",
     "Description": "遊戲視窗最小化或不在前景時，用系統匣通知、工作列閃爍、音效等方式提醒你遊戲內發生的事件。每種事件可各自開關、設定條件與提醒方式。\n- 副本：配對成功、副本開始、準備確認、戰鬥倒數、過場動畫結束、隊友看完過場動畫\n- 其他：聊天訊息、GP 恢復、釣魚上鉤、連線錯誤、監控名單裡的怪物進入戰鬥、招募隊伍成員異動\n- 接近地圖旗標；抵達目的地（需搭配 vnavmesh）\n- 通知樞紐：其他插件送來的通知，由你設定的路由表決定用哪些方式提醒\n- 可請塔塔露念出提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/NotificationMaster",
@@ -841,10 +841,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/NotificationMaster.png",
     "Punchline": "遊戲視窗最小化或不在前景時，提醒你遊戲內發生的事件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856940009",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856940009",
-    "Changelog": "- GP 恢復頁：「容許誤差」的說明移到容許誤差旁的說明圖示（原本掛在「若附近沒有可能的採集點則不通知」上），設定視窗與該頁的寬度跟著字型大小縮放（功能不變）",
-    "LastUpdate": 1796844992
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646506",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646506",
+    "Changelog": "- 設定頁其餘分頁的欄寬與位置跟著字型大小縮放：接近地圖標記、抵達、隊友過場、拉怪、聊天訊息、通知樞紐、音效與 HTTP（功能不變）",
+    "LastUpdate": 1796876590
   },
   {
     "Author": "Liza Carvelli (Puni.sh)",
@@ -1159,7 +1159,7 @@
     "Author": "MgAl2O4",
     "Name": "TriadBuddy",
     "InternalName": "TriadBuddy",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "九宮幻卡解牌工具。\n- 小遊戲進行時提示下一步最佳出牌（NPC 對戰；玩家對戰與錦標賽需在設定指定對手卡組，或用選拔規則讀到的候選卡）\n- 玩家對戰與錦標賽的紅藍方是自動推測，判斷錯時可在狀態視窗手動交換\n- 選拔規則的錦標賽：建議每組選哪一個\n- 對戰前評估所有牌組預設\n- NPC 牌組優化器\n- 為卡牌收藏視窗新增更多細節\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/FFTriadBuddyDalamud",
@@ -1180,11 +1180,11 @@
     "LoadPriority": 0,
     "Punchline": "九宮幻卡解牌助手",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695264",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/840695264",
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646046",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646046",
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TriadBuddy.png",
-    "Changelog": "- 插件說明補上玩家對戰與錦標賽提示（紅藍方可能要手動交換），開發文件照現況更正\n- 卡片收錄判定改用 ClientStructs 的函式與 UIState 位址，少兩條自寫特徵碼（行為不變）\n- 牌組編輯視窗：開著時不再每幀配置節點陣列與卡片字串，卸載時把變暗的卡圖亮度還原\n- 卸載時中止牌組最佳化（暫停中也放得開），釋放視窗的搜尋過濾器，最佳化視窗最小尺寸不再在介面縮放時放大兩次\n- 視窗讀取更穩：單一讀取器出錯不再讓其他遊戲視窗停止更新，卡圖路徑與元件節點逐層判空，卡片收藏說明框第一幀就定位\n- PvP／大賽對局：對手最差落點改為評估藍方所有可出的牌，換場時重設紅藍方判定，牌桌讀不到時不再每幀記錯誤\n- 選拔大賽選牌建議：重開選牌視窗時直接顯示上次的建議，讀到不完整的候選先重讀、不再蓋掉存檔",
-    "LastUpdate": 1796557233,
+    "Changelog": "- 介面尺寸改成跟著 Dalamud 字型大小縮放（字放大時卡片搜尋、牌組搜尋、狀態與 NPC 統計視窗不再被截斷）",
+    "LastUpdate": 1796876605,
     "CategoryTags": [
       "Minigames"
     ]
@@ -1955,7 +1955,7 @@
     "Author": "Infi, PunishedPineapple",
     "Name": "Waymark Preset Plugin",
     "InternalName": "WaymarkPresetPlugin",
-    "AssemblyVersion": "7.30.0.4",
+    "AssemblyVersion": "7.30.0.5",
     "Description": "可儲存、編輯、放置、匯入、匯出並預覽數量不限的場地標記預設。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WaymarkPresetPlugin",
@@ -1978,16 +1978,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WaymarkPresetPlugin.png",
     "Punchline": "更好用的場地標記管理",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230659",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230659",
-    "LastUpdate": 1796566775,
-    "Changelog": "- 移除介面上的贊助連結與按鈕（原作者致謝保留在 README）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647089",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647089",
+    "LastUpdate": 1796876597,
+    "Changelog": "- 介面尺寸改成跟著 Dalamud 字型大小縮放（字放大時設定、說明、編輯器與地圖視窗的間距和最小尺寸一起放大）"
   },
   {
     "Author": "Kouzukii",
     "Name": "Death Recap",
     "InternalName": "DeathRecap",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "快速找出你或隊員的死亡原因！\n\n顯示：\n- 治療\n- 承受傷害\n- 弱化狀態\n- 強化狀態\n- 防護罩\n- 傷害來源身上的昏亂、牽制與雪仇\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/ffxiv-deathrecap",
@@ -2012,10 +2012,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeathRecap.png",
     "Punchline": "快速找出你或隊員的死亡原因！",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999716",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856999716",
-    "LastUpdate": 1796846057,
-    "Changelog": "- 設定視窗的滑鼠提示改成依字級自動換行；停用中的「自動關閉秒數」與篩選按鈕也看得到提示（功能不變）"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647063",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647063",
+    "LastUpdate": 1796876597,
+    "Changelog": "- 設定視窗、死亡通知彈出視窗與死亡回顧視窗的尺寸和欄寬跟著字級放大（字放大時不再塞不下）"
   },
   {
     "Author": "Nuffin",
@@ -2206,7 +2206,7 @@
     "Author": "MidoriKami",
     "Name": "SortaKinda",
     "InternalName": "SortaKinda",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "依照你的需求整理物品欄，並維持指定的排序方式。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/SortaKinda",
@@ -2230,10 +2230,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/SortaKinda.png",
     "Punchline": "全面自訂物品欄排序方式。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230528",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/841230528",
-    "LastUpdate": 1796566836,
-    "Changelog": "- 移除 GitHub 頁面贊助設定，README 保留原作者致謝\n- 登入時設定檔內容沒變就不再重寫，減少登入當下的卡頓"
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647070",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647070",
+    "LastUpdate": 1796876596,
+    "Changelog": "- 設定、規則設定與使用教學視窗的按鈕、間距、視窗大小跟著字級放大（字放大時不再擠在一起）"
   },
   {
     "Author": "Ice",
