@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.70",
+    "AssemblyVersion": "7.30.0.71",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,16 +72,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647395",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858647395",
-    "Changelog": "- 設定頁、清單編輯器、模擬器與巨集編輯器的欄寬和視窗大小跟著字型大小縮放（功能不變）",
-    "LastUpdate": 1796876606
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858710454",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858710454",
+    "Changelog": "- 素材表設定的 9 個「預設隱藏某欄」收進一顆按鈕，畫面更簡潔（功能不變）\n- 一般設定把消耗品、修理、任務搜尋器和完成通知分組收起來，畫面更簡潔（功能不變）\n- 專家解算器的進階選項分成四組收起來，畫面更簡潔（功能不變）",
+    "LastUpdate": 1796877875
   },
   {
     "Author": "Herculezz",
     "Name": "AutoDuty",
     "InternalName": "AutoDuty",
-    "AssemblyVersion": "7.30.0.35",
+    "AssemblyVersion": "7.30.0.36",
     "Description": "讓角色沿著內建路線自動通過副本：按下開始後才接手，隨時可停止。可用親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。\n- 需搭配 vnavmesh、BossModReborn 與一款戰鬥循環插件（WrathCombo，或 BossModReborn 的自動循環）\n- 自動升等：依等級挑選合適的副本循環練等，可自動換上最佳裝備\n- 排程器：多個副本依序跑，可存成播放清單重複使用\n- 輪次之間可自動修理、精製魔晶石、分解、籌備稀有品繳交，並交給 AutoRetainer 處理僱員\n- 同一場副本死亡達設定次數會自動停下；自己停下時發出通知，可搭配 TataruPraise 語音提醒\n- 指令 /ad 開啟主視窗，/ad start、/ad stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoDuty",
@@ -107,16 +107,16 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoDuty.png",
     "Punchline": "沿著內建路線自動通過副本，戰鬥交給戰鬥插件。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856920138",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856920138",
-    "Changelog": "- 回報問題視窗的說明把表情符號改成「按讚」（原本顯示成〓）",
-    "LastUpdate": 1796844745
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709482",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709482",
+    "Changelog": "- 主分頁與疊加層的快捷動作只顯示有啟用的，未啟用的改成一行計數（指著看是哪幾項、去哪裡開）",
+    "LastUpdate": 1796877854
   },
   {
     "Author": "Det",
     "Name": "AutoHook",
     "InternalName": "AutoHook",
-    "AssemblyVersion": "7.30.0.33",
+    "AssemblyVersion": "7.30.0.34",
     "Description": "自動釣魚：依咬鉤型態與等待時間自動提鉤，並可用預設為每種魚、每種釣餌設定釣法。\n- 自動拋竿、以小釣大、換釣餌，自動施放釣魚技能與使用道具\n- 自動刺魚：依魚的尺寸與速度出手\n- 出海垂釣：上船後整趟自動拋竿、換預設與釣餌；每趟手動開始，走到船邊需搭配 vnavmesh\n- 「天氣與時段」分頁：顯示各種魚的天氣與時間條件，只顯示、不會自動開始或停止釣魚\n- 社群預設：取得其他玩家分享的預設，也能匯出自己的\n- 釣到稀有魚時請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoHook",
@@ -144,10 +144,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoHook.png",
     "Punchline": "自動拋竿、提鉤與刺魚，可為每種魚設定釣法。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856900957",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856900957",
-    "Changelog": "- 預設組產生器視窗補上繁中",
-    "LastUpdate": 1796844451
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709411",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709411",
+    "Changelog": "- 設定分頁的宇宙探索選項與介面選項各自收成一組，畫面更簡潔（功能不變）",
+    "LastUpdate": 1796877848
   },
   {
     "Author": "кайт машина (Puni.sh)",
@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.32",
+    "AssemblyVersion": "7.30.0.33",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646495",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858646495",
-    "Changelog": "- 釣魚計時器、主視窗最小寬度、刺魚清單圖示與幾個輸入框寬度跟著字型大小縮放，字放大後不再擠成一團",
-    "LastUpdate": 1796876596
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709757",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709757",
+    "Changelog": "- 除錯頁籤改成在設定裡開啟才顯示，自動採集的通知選項另收成一組（功能不變）",
+    "LastUpdate": 1796877876
   },
   {
     "Author": "img02",
@@ -1193,7 +1193,7 @@
     "Author": "veyn, croizat",
     "Name": "Visland",
     "InternalName": "visland",
-    "AssemblyVersion": "7.30.0.10",
+    "AssemblyVersion": "7.30.0.11",
     "Description": "自動化採集、開拓工坊排班等無人島相關作業。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/visland",
@@ -1220,10 +1220,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/visland.png",
     "Punchline": "自動化無人島各項活動",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793336",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856793336",
-    "Changelog": "- 無人島工坊設定與巡島的長說明收進選項旁的說明圖示，滑鼠移上去才顯示（功能不變）",
-    "LastUpdate": 1796842730
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709609",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709609",
+    "Changelog": "- 主視窗的 Log 分頁併進 Debug，路線進階選項分組收起（功能不變）",
+    "LastUpdate": 1796877840
   },
   {
     "Author": "veyn",
@@ -1714,7 +1714,7 @@
     "Author": "Chalkos",
     "Name": "Marketbuddy",
     "InternalName": "Marketbuddy",
-    "AssemblyVersion": "7.30.0.41",
+    "AssemblyVersion": "7.30.0.42",
     "Description": "市場佈告板上架、改價與下架的操作輔助。每個動作都要你自己按下才開始，不會被遊戲事件或別的插件觸發；補上架、巡檢與多角色重掛預設關閉。\n- 調整價格：一併開啟市場上的標價與交易履歷，點一列就填入比它低 1 Gil 的價格；按住 Ctrl 沿用剪貼簿的價格，按住 Shift 暫時略過\n- 批次重掛與下架：按一下依市場最低價重新定價這位僱員的商品，也可逐一拜訪所有僱員；附異常低價保護，可改參考最近成交價（預設關）\n- 全僱員補上架、背包上架到有空位的僱員（手動開始、預設關）：逐名僱員把你勾選的道具上架，可指定不自動上架的道具\n- 跨世界價格巡檢（手動開始、預設關）：在每個世界按一次掃描，查自己掛售中道具的當地行情；只查價，不改價、不買\n- 多角色重掛（每一輪都要你手動啟動、預設關）需搭配 AutoRetainer；巡檢涵蓋所有角色需搭配 InventoryTools，換世界需搭配 Lifestream\n- 指令 /mbuddy 開啟設定視窗，/mbuddy survey 開啟巡檢視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Marketbuddy",
@@ -1739,10 +1739,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Marketbuddy.png",
     "Punchline": "市場佈告板上架、改價、下架與比價的操作輔助。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856919801",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856919801",
-    "Changelog": "- 即時掛單面板的滑鼠提示依字級自動換行，長說明不再拉成一整條；設定頁帶數字的說明不再每幀重組（功能不變）",
-    "LastUpdate": 1796844727
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709300",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858709300",
+    "Changelog": "- 設定頁的即時掛單欄位勾選收成可展開的一行，價格巡檢的兩個進階滑桿與頁尾狀態也收起來，畫面更簡潔（功能不變）",
+    "LastUpdate": 1796877834
   },
   {
     "Author": "Faye",
@@ -1789,7 +1789,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "TC Toolbox",
     "InternalName": "TCToolbox",
-    "AssemblyVersion": "7.30.0.60",
+    "AssemblyVersion": "7.30.0.61",
     "Description": "台服自製的工具箱，把許多獨立的小功能做成模組，在設定視窗逐一開關。只有少數純顯示、只寫紀錄或備份設定的模組預設開啟，其餘預設關閉。\n- 背包・裝備：右鍵快速搬移道具、交易視窗右鍵放入道具、背包一鍵收納、僱員批次取回、製作清單缺料與採買\n- 戰鬥・小隊：隊員招募的過濾、排序與自動刷新，F.A.T.E. 總覽與導航，天書奇談換格建議，紛爭前線目標面板與戰績\n- 公會・生活：角色總覽、公會合建素材一鍵全交、公會特效自動使用、自動園圃作業、自動餵食陸行鳥\n- 介面・雜項：周邊玩家統計、換世界與副本區面板、DailyDuty 未完成任務清單、插件設定自動備份\n- 急停模組：開啟後可用熱鍵或 /tcstopall 把所有會自己動的插件一次叫停\n- 指令 /tctoolbox 開啟設定視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/TCToolbox",
@@ -1814,10 +1814,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/TCToolbox.png",
     "Punchline": "台服自製工具箱：背包、戰鬥、公會與介面的小功能模組。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856959077",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/856959077",
-    "Changelog": "- 說明與提示裡畫不出來的紅點、圖釘符號改成紅色「●」與「※」（文字不變）",
-    "LastUpdate": 1796845412
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858710233",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/858710233",
+    "Changelog": "- 已啟用模組的設定改成列尾［設定］小標籤，點一下才展開，清單少了一整行一整行的設定列（功能不變）",
+    "LastUpdate": 1796877846
   },
   {
     "Author": "daemitus, MidoriKami",
