@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.127",
+    "AssemblyVersion": "7.30.0.128",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864697671",
-    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864697671",
-    "Changelog": "- 死者宮殿 180 層：黃道隕石不再觸發預測減傷（減傷對它無效，不浪費策動、親疏自行）；過 15% 前的停手窗從 15.8% 放寬到 16.5%\n- 深層迷宮首領層：開打前與復生重打時自動用復生、強化自身、強化防禦；死者宮殿 180 層黃道隕石前先算好血量喝藥，補不到會寫紀錄（預設開，可在設定關）",
-    "LastUpdate": 1796981855,
+    "DownloadLinkInstall": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864757281",
+    "DownloadLinkUpdate": "https://api.github.com/repos/ffxiv-tc-port/DalamudPluginsTC/releases/assets/864757281",
+    "Changelog": "- 深層迷宮繞怪改進：已進怪的範圍時只禁止往更深處走、寶箱被怪的範圍蓋住時先去別處、傳送裝置被蓋住時在外面等；卡住才放寬只算真的被擋住的停頓（三項皆預設開，可在設定取消）\n- 深層迷宮首領層自動用復生、強化自身、強化防禦新增樓層門檻：預設只在最後 50 層的首領層用（死者宮殿 151～200、天之御柱與正統優雷卡 51～100、朝聖者之路 50～99），設 0＝每個首領層都用",
+    "LastUpdate": 1796982869,
     "CategoryTags": [
       "Jobs"
     ]
