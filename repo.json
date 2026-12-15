@@ -116,7 +116,7 @@
     "Author": "Det",
     "Name": "AutoHook",
     "InternalName": "AutoHook",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "自動釣魚：依咬鉤型態與等待時間自動提鉤，並可用預設為每種魚、每種釣餌設定釣法。\n- 自動拋竿、以小釣大、換釣餌，自動施放釣魚技能與使用道具\n- 自動刺魚：依魚的尺寸與速度出手\n- 出海垂釣：上船後整趟自動拋竿、換預設與釣餌；每趟手動開始，走到船邊需搭配 vnavmesh\n- 「天氣與時段」分頁：顯示各種魚的天氣與時間條件，只顯示、不會自動開始或停止釣魚\n- 社群預設：取得其他玩家分享的預設，也能匯出自己的\n- 釣到稀有魚時請塔塔露出聲提醒（需搭配 TataruPraise）\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/AutoHook",
@@ -144,10 +144,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/AutoHook.png",
     "Punchline": "自動拋竿、提鉤與刺魚，可為每種魚設定釣法。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoHook-v7.30.0.36/AutoHook.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoHook-v7.30.0.36/AutoHook.zip",
-    "Changelog": "- 新增選項：preset 找不到目前釣餌的規則時，可以選擇不使用全域 preset\n- 修正開始釣魚時強制起始餌換不上（例如背包裡沒有），仍用身上的餌拋竿\n- 修正離開宇宙探索後，野外釣魚仍可能套用宇宙任務的提鉤規則\n- 修正勾了「GP 不足就放掉魚」時，不符合雙重／三重提鉤條件的咬鉤也被放掉\n- 修正用游動餌釣魚時，套用到上一條釣起的魚的提鉤設定\n- 修正匯出再匯入 preset 後設定跑掉：關掉的自動拋竿變回開啟、動作優先順序改變",
-    "LastUpdate": 1797316924
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoHook-v7.30.0.37/AutoHook.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/AutoHook-v7.30.0.37/AutoHook.zip",
+    "Changelog": "- preset 編輯區頂端顯示目前使用中的 preset；編輯的不是使用中那份時，可直接按「設為使用中」\n- 每次咬鉤在插件記錄寫一行「提鉤決策」：查規則用的釣餌、規則來源、咬鉤力道與秒數、最後動作，回報問題更好查",
+    "LastUpdate": 1797320212
   },
   {
     "Author": "кайт машина (Puni.sh)",
@@ -468,7 +468,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "GatherBuddy Reborn",
     "InternalName": "GatherbuddyReborn",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "採集與釣魚的助手：用物品名稱找出採集點與釣場，追蹤限時採集點的出現時間與天氣，並可自動採集。\n- 自動採集（啟用後才開始）：依清單自動導航、採集並收滿指定數量，途中可自動精選、精製魔晶石與修理；需搭配 vnavmesh，跨區移動可搭配 Lifestream，釣魚可搭配 AutoHook\n- 自動採集清單：可從 TeamCraft 匯入，其他插件也能把缺的素材加進來（例如 Artisan）；限時採集點的道具會顯示預估還要多久才採得完\n- 提醒與採集視窗：依採集點出現時間與天氣提醒，可自訂多組採集清單快速切換\n- 釣魚計時器、刺魚輔助工具、釣魚紀錄與統計\n- 指令 /gbr 開啟主視窗，/gather <物品名稱> 標出最近的採集點並傳送過去\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/GatherbuddyReborn",
@@ -498,10 +498,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/GatherbuddyReborn.png",
     "Punchline": "查詢採集點與釣場，並可自動導航採集。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.36/GatherbuddyReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.36/GatherbuddyReborn.zip",
-    "Changelog": "- 修正自動採集清單放了查不到釣場的魚時整份清單都不會動：現在會略過並在聊天欄提示，其他項目照常採集\n- 修正自動採集清單放了刺魚時顯示「沒有站位紀錄」並整個停掉：現在會略過刺魚並在聊天欄提示，其他項目照常採集",
-    "LastUpdate": 1797317201
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.37/GatherbuddyReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/GatherbuddyReborn-v7.30.0.37/GatherbuddyReborn.zip",
+    "Changelog": "- 修正自動採集清單只剩還沒到時段的魚時直接停下，現在會等到時段再釣",
+    "LastUpdate": 1797320249
   },
   {
     "Author": "img02",
