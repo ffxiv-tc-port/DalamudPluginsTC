@@ -1,0 +1,11 @@
+# feed-mirror.yml 用 pip install --require-hashes -r 安裝這份；scripts/app_token.py 簽 JWT 需要 cryptography。
+# 範圍：Windows amd64、CPython 3.13 的完整相依（cryptography -> cffi -> pycparser）。
+# 升版時：pip download --only-binary=:all: --platform win_amd64 --python-version 3.13 --implementation cp --abi cp313 cryptography
+# 再對抓到的檔跑 pip hash --algorithm sha256，並與 PyPI 公布的 digest 比對。
+cryptography==51.0.1 \
+    --hash=sha256:4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854 \
+    --hash=sha256:f2fba05f966c2b3e7f04b7978ffaf79c6c857d1535b8345968bd81958ff3f89b
+cffi==2.1.1 \
+    --hash=sha256:1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d
+pycparser==3.12 \
+    --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
