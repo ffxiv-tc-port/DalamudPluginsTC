@@ -988,7 +988,7 @@
     "Author": "Taurenkey, Kagekazu",
     "Name": "Saucy",
     "InternalName": "Saucy",
-    "AssemblyVersion": "7.30.0.28",
+    "AssemblyVersion": "7.30.0.29",
     "Description": "金碟遊樂園多款小遊戲的自動化與輔助。\n- 九宮幻卡：自動對戰、出牌與重賽，追蹤缺卡與 NPC 解鎖狀態，可自動出售重複的卡片\n- 仙人微彩自動翻格並選出最佳的線；仙人仙彩自動填入號碼，扣款確認仍由你自己按\n- G.A.T.E.：暴風倖存者、空軍裝甲駕駛員、搶救小雛鳥大作戰等小遊戲自動化，可依時段走去報名（各有開關）\n- 金碟遊樂園導航：選擇活動地點自動前往；需搭配 vnavmesh，沒裝時改在地圖上標出目的地\n- 金碟幣收益統計；/saucy stop 一次停下所有自動化\n- 指令 /saucy 開啟主視窗\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Saucy",
@@ -1010,10 +1010,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Saucy.png",
     "Punchline": "自動化金碟遊樂園的小遊戲與九宮幻卡。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.28/Saucy.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.28/Saucy.zip",
-    "Changelog": "- 孤樹無援／礦脈探索直送：樹結束但沒砍倒時不再翻倍；耐久變化對不上時礦脈不翻倍；兩台直送不再互相拆掉\n- 登高跳跳樂：停止／急停後這一場的「自動移動」也一起停；暫時拿掉「現場讀碰撞計算」選項；預算路線讀取降頻\n- 登高跳跳樂：新增「開始預算路線（本場）」，照預先算好的路線拿獎盃並跑到終點；讀不到或跑不通時改用舊的自動移動＋跳躍\n- 授權改為 AGPL-3.0-or-later（原作的 BSD-3 聲明保留在 LICENSE.BSD-3.md）\n- 礦脈探索：新增自動遊玩（自動停力量表、依挖掘手感找礦脈）與直送模式（預設關，每次手動按開始）",
-    "LastUpdate": 1798106346,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.29/Saucy.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Saucy-v7.30.0.29/Saucy.zip",
+    "Changelog": "- 搶救小雛鳥大作戰：拿掉沒有效果的路徑記錄、重播與手動標記路線，改成按「開始自動攀登」照預先算好的路線走、跳到雛鳥身邊並救出\n- 登高跳跳樂：「開始預算路線」移到頁面上方、沒啟用或不在場內時直接寫出原因；拿掉舊的「自動移動＋跳躍」開關（只留作預算路線跑不通時的退路）與除錯頁的跳跳樂路徑記錄、搶救小雛鳥大作戰跳躍測試",
+    "LastUpdate": 1798210095,
     "CategoryTags": [
       "Minigames"
     ]
