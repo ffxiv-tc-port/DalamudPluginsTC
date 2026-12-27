@@ -53,13 +53,9 @@ _dry_run = False
 # InternalName -> source repo (owner/name)
 SOURCE_REPOS = {
     "TataruPraise": "ffxiv-tc-port/TataruPraise",
-    "Meddle.Plugin": "ffxiv-tc-port/Meddle",
-    "Brio": "ffxiv-tc-port/Brio",
-    "ScrollableTabs": "ffxiv-tc-port/ScrollableTabs",
     "BOCCHI": "ffxiv-tc-port/BOCCHI",
     "Marketbuddy": "ffxiv-tc-port/Marketbuddy",
     "vfaux": "ffxiv-tc-port/vfaux",
-    "Gearsetter": "ffxiv-tc-port/Gearsetter",
     "ICE": "ffxiv-tc-port/ICE",
     "ChilledLeves": "ffxiv-tc-port/ChilledLeves",
     "AutoHook": "ffxiv-tc-port/AutoHook",
@@ -106,10 +102,6 @@ SOURCE_REPOS = {
     "SkipCutscene": "ffxiv-tc-port/SkipCutscene",
     "DailyDuty": "ffxiv-tc-port/DailyDuty",
     "Questionable": "ffxiv-tc-port/Questionable",
-    # GatheringPathRenderer 是 Questionable repo 底下的第二個出貨 root（同一個 tag
-    # 的 release.yml 一次建兩組資產），跟 Dynamis/DynamisWithSMA 完全同構——見上面
-    # DynamisWithSMA 的註解。
-    "GatheringPathRenderer": "ffxiv-tc-port/Questionable",
     "TextAdvance": "ffxiv-tc-port/TextAdvance",
     "Crossingway": "ffxiv-tc-port/Crossingway",
     "IINACT": "ffxiv-tc-port/IINACT",
@@ -118,12 +110,9 @@ SOURCE_REPOS = {
     # repo 名是 MonsterDex，出貨的 InternalName 是 DeepDungeonDex（上游自己就這樣分），
     # 與 EzWondrousTails／WondrousTailsSolver 同形。
     "DeepDungeonDex": "ffxiv-tc-port/MonsterDex",
-    "ExplorersIcebox": "ffxiv-tc-port/Explorers-Icebox",
     "Mappy": "ffxiv-tc-port/Mappy",
     "SortaKinda": "ffxiv-tc-port/SortaKinda",
     "EnemyListDebuffs": "ffxiv-tc-port/EnemyListDebuffs",
-    "ZodiacBuddy": "ffxiv-tc-port/ZodiacBuddy",
-    "HighFpsPhysicsPlugin": "ffxiv-tc-port/xivlauncher_physics_plugin",
     "PeepingTom": "ffxiv-tc-port/PeepingTom",
     "BigPlayerDebuffs": "ffxiv-tc-port/BigPlayerDebuffs",
     "WaymarkPresetPlugin": "ffxiv-tc-port/WaymarkPresetPlugin",
@@ -140,13 +129,9 @@ SOURCE_REPOS = {
 ICON_PATHS = {
     "TataruPraise": "TataruPraise/Assets/Icon.png",
     "TCToolbox": "images/icon.png",
-    "Meddle.Plugin": "icon.png",
-    "Brio": "Resources/Images/BrioIcon.png",
-    "ScrollableTabs": "ScrollableTabs/Assets/Icon.png",
     "BOCCHI": "assets/icon.png",
     "Marketbuddy": "Marketbuddy/Marketbuddy.png",
     "vfaux": "icon.png",
-    "Gearsetter": "Gearsetter/Gearsetter.png",
     "ICE": "Data/Icon.png",
     "ChilledLeves": "Data/Icon.png",
     "EurekaHelper": "EurekaHelper/Resources/icon.png",
@@ -204,9 +189,7 @@ ICON_PATHS = {
     # (converted RGB->RGBA to avoid the broken-icon-question-mark bug).
     "WondrousTailsSolver": "res/icon.png",
     "DeepDungeonDex": "DeepDungeonDex/icon.png",
-    "ExplorersIcebox": "Data/icon.png",
     "EnemyListDebuffs": "images/icon.png",
-    "ZodiacBuddy": "images/icon.png",
     "PeepingTom": "icon.png",
     "BigPlayerDebuffs": "images/icon.png",
     "WaymarkPresetPlugin": "docs/Images/icon.png",
@@ -223,8 +206,6 @@ ICON_PATHS = {
     "Mappy": "images/icon.png",
     "SortaKinda": "images/icon.png",
     "BetterMountRoulette": "images/icon.png",
-    "HighFpsPhysicsPlugin": "images/icon.png",
-    # GatheringPathRenderer: 刻意不在這裡列——上游的 repo 裡從沒放過圖示檔，也沒有第三方圖示可以借。
     # 留空不是遺漏：manifest 沒有 IconUrl 時 Dalamud 會退到內建的通用圖示，不是破圖。
 }
 

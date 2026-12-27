@@ -1,6 +1,6 @@
 # DalamudPluginsTC
 
-台服（TC，Traditional Chinese client）專用的第三方 Dalamud 插件庫，目前收錄並持續維護 **73 個**對應台服客戶端的插件（來自 71 個 fork repo）。
+台服（TC，Traditional Chinese client）專用的第三方 Dalamud 插件庫，目前收錄並持續維護 **65 個**對應台服客戶端的插件（來自 64 個 fork repo）。
 
 台服目前使用的 Dalamud 為 **API Level 13**，而多數插件的官方版本已隨國際服前進到更新的 API 等級，無法直接在台服安裝。這個插件庫維護這些插件對應 **台服現行版本（API13）** 的相容分支，並**已完成全面繁體中文化**（介面採台服官方譯名、對照官方遊戲資料表校訂）。
 
@@ -82,14 +82,12 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | [**Chilled Leves**](https://github.com/ffxiv-tc-port/ChilledLeves) | [LeontopodiumNivale14](https://github.com/LeontopodiumNivale14/ChilledLeves) | 理符任務輔助：排好要做的理符，自動前往 NPC 領取與交納；另有採集職理符刷取與受理限額提醒。需搭配 vnavmesh。 |
 | [**Ice's Cosmic Exploration**](https://github.com/ffxiv-tc-port/ICE) | [LeontopodiumNivale14](https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration) | 宇宙探索自動化：自動接取與回報任務，搭配 Artisan、vnavmesh、AutoHook 完成製作、採集與釣魚；機甲行動只顯示資訊。 |
 | [**visland**](https://github.com/ffxiv-tc-port/visland) | [awgil](https://github.com/awgil/ffxiv_visland) | 無人島開拓自動化：錄製／播放採集路線、耕地與牧場領取、屯貨倉庫與產品交易、開拓工坊排程，另有缺料總表。 |
-| [**Explorer's Icebox**](https://github.com/ffxiv-tc-port/Explorers-Icebox) | [LeontopodiumNivale14](https://github.com/LeontopodiumNivale14/Explorers-Icebox) | 無人島採集自動化：跑內建路線刷開拓經驗或採集素材，快滿時自動到產品交易出售。需搭配 vnavmesh。 |
 
 ### 任務與移動
 
 | 插件 | 上游 | 說明 |
 |------|------|------|
 | [**Questionable**](https://github.com/ffxiv-tc-port/Questionable) | [PunishXIV](https://github.com/PunishXIV/Questionable) | 自動接取並完成任務：導航到任務地點、處理對話與互動，戰鬥與任務戰鬥可交給 BossMod。需搭配 vnavmesh、TextAdvance 與 Lifestream。 |
-| [**GatheringPathRenderer**](https://github.com/ffxiv-tc-port/Questionable) | [PunishXIV](https://github.com/PunishXIV/Questionable) | Questionable 附屬的開發用插件，把採集點位畫出來檢視。 |
 | [**TextAdvance**](https://github.com/ffxiv-tc-port/TextAdvance) | [NightmareXIV](https://github.com/NightmareXIV/TextAdvance) | 任務推進輔助：自動確認任務接取與交付、跳過字幕與過場動畫，並可選用 Splatoon 顯示任務目標指示、用 vnavmesh 自動走到任務地點。 |
 | [**AutoDuty**](https://github.com/ffxiv-tc-port/AutoDuty) | [ffxivcode](https://github.com/ffxivcode/AutoDuty) | 自動幫你跑副本，支援親信戰友、劇情輔助器、冒險者分隊、多變迷宮或一般模式。需搭配 BossModReborn、vnavmesh 與一款戰鬥循環插件（WrathCombo 或 BossMod AutoRotation）使用。 |
 | [**YesAlready**](https://github.com/ffxiv-tc-port/YesAlready) | [PunishXIV](https://github.com/PunishXIV/YesAlready) | 依你設定的文字（可用正規表示式）自動點選確認框、選單與對話，並內建分解、僱員派遣、任務準備完成確認等常見視窗的自動處理。 |
@@ -97,7 +95,6 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | [**Lifestream**](https://github.com/ffxiv-tc-port/Lifestream) | [NightmareXIV](https://github.com/NightmareXIV/Lifestream) | 一個指令跨世界、資料中心、分線與住宅區傳送；也可點擊地圖上的城內乙太之晶快速傳送，或自動走／飛到自訂落點。 |
 | [**vnavmesh**](https://github.com/ffxiv-tc-port/vnavmesh) | [awgil](https://github.com/awgil/ffxiv_navmesh) | 建構地圖導航網格並自動尋路移動角色（地面與飛行），供 Questionable、AutoDuty 等插件透過 IPC 呼叫；不會替你上坐騎。 |
 | [**Skip Cutscene**](https://github.com/ffxiv-tc-port/SkipCutscene) | [KangasZ](https://github.com/KangasZ/SkipCutscene) | 幫助你跳過「隨機任務：主線任務」中 50 級三個副本強制播放的過場動畫。 |
-| [**Zodiac Buddy**](https://github.com/ffxiv-tc-port/ZodiacBuddy) | [foophoof](https://github.com/foophoof/ZodiacBuddy) | 2.0 傳說武器（黃道武器）製作助手：任務手冊目標定位與傳送捷徑、新星／黃道勇士進度視窗。 |
 
 ### 金碟與小遊戲
 
@@ -127,7 +124,6 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | 插件 | 上游 | 說明 |
 |------|------|------|
 | [**Allagan Tools**](https://github.com/ffxiv-tc-port/InventoryTools) | [Critical-Impact](https://github.com/Critical-Impact/InventoryTools) | 追蹤所有角色、僱員與公會倉庫的道具，提供篩選清單、製作規劃、市場佈告板查價與各種資料查詢視窗。 |
-| [**Gearsetter**](https://github.com/ffxiv-tc-port/Gearsetter) | [VeraNala](https://github.com/VeraNala/Gearsetter) | 瀏覽各職業可以裝備的所有裝備，並列出你目前套裝還能升級的部位。 |
 | [**Chat 2**](https://github.com/ffxiv-tc-port/ChatTwo) | [Infiziert90](https://github.com/Infiziert90/ChatTwo) | 完整重寫遊戲內建聊天視窗：無限分頁、彈性過濾、可搜尋的聊天記錄資料庫。 |
 | [**QoL Bar**](https://github.com/ffxiv-tc-port/QoLBar) | [UnknownX7](https://github.com/UnknownX7/QoLBar) | 自訂按鈕列：把聊天指令、巨集與其他插件的介面放在隨時可按的列上，不必佔用快捷列。 |
 | [**DailyDuty**](https://github.com/ffxiv-tc-port/DailyDuty) | [MidoriKami](https://github.com/MidoriKami/DailyDuty) | 追蹤每日與每週任務的完成狀況並提醒，部分項目可一鍵帶你前往。 |
@@ -141,9 +137,6 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | [**Peeping Tom**](https://github.com/ffxiv-tc-port/PeepingTom) | [Caraxi](https://github.com/Caraxi/PeepingTom) | 顯示誰正在以你為目標，可保留紀錄、在對方頭上標示，被鎖定時發出提醒。 |
 | [**Simple Tweaks**](https://github.com/ffxiv-tc-port/SimpleTweaksPlugin) | [Caraxi](https://github.com/Caraxi/SimpleTweaksPlugin) | 一百多項生活便利小調整（介面、提示框、聊天、指令等），各自開關、預設全部關閉；台服移植版不上報使用統計。 |
 | [**Better Mount Roulette**](https://github.com/ffxiv-tc-port/BetterMountRoulette) | [CMDRNuffin](https://github.com/CMDRNuffin/BetterMountRoulette) | 從自訂坐騎分組隨機召喚。 |
-| [**High FPS Physics**](https://github.com/ffxiv-tc-port/xivlauncher_physics_plugin) | [ItsLunaYup](https://github.com/ItsLunaYup/xivlauncher_physics_plugin) | 修正高幀率下布料與頭髮的物理效果異常（把物理效果更新頻率限制在設定值）。 |
-| [**ScrollableTabs**](https://github.com/ffxiv-tc-port/ScrollableTabs) | [Haselnussbomber](https://github.com/Haselnussbomber/ScrollableTabs) | 用滑鼠滾輪切換遊戲介面中的分頁（物品欄、兵裝庫、人物、坐騎一覽等）。 |
-| [**Brio**](https://github.com/ffxiv-tc-port/Brio) | [Etheirys](https://github.com/Etheirys/Brio) | 集體動作（GPose）的姿勢、動畫、光源、外觀與場景編輯工具。 |
 | [**TataruPraise**](https://github.com/ffxiv-tc-port/TataruPraise) | 自製 | 遊戲裡發生事情時用塔塔露的聲線喊一句極短的提示，也讓其他插件透過 IPC 叫它出聲；需要本機 GPT-SoVITS 語音橋接。 |
 
 ### 開發工具
@@ -152,7 +145,6 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 |------|------|------|
 | [**Dynamis**](https://github.com/ffxiv-tc-port/Dynamis) | [Exter-N](https://github.com/Exter-N/Dynamis) | 給開發者的逆向工程與除錯工具箱：物件檢視器、特徵碼掃描、不必外接除錯器的中斷點（IPFD）。 |
 | [**Dynamis (with Hosted PowerShell)**](https://github.com/ffxiv-tc-port/Dynamis) | [Exter-N](https://github.com/Exter-N/Dynamis) | 內建 PowerShell 的 Dynamis 版本。 |
-| [**Meddle**](https://github.com/ffxiv-tc-port/Meddle) | [PassiveModding](https://github.com/PassiveModding/Meddle) | 把遊戲內角色模型與場景匯出成 glTF，搭配 MeddleTools Blender 附加元件使用（製作／開發工具）。 |
 
 ## 共用函式庫
 
@@ -194,7 +186,6 @@ Dalamud 本體另外還有這些原生與綁定相依（只在重建 Dalamud 時
 | [**KamiToolKit**](https://github.com/ffxiv-tc-port/KamiToolKit) | [MidoriKami](https://github.com/MidoriKami/KamiToolKit) | 原生 UI 節點函式庫——直接繪製遊戲自己的 UI 元件而不是 ImGui | `DailyDuty`、`EzWondrousTails`、`SortaKinda`、`TCToolbox` |
 | [**CriticalCommonLib**](https://github.com/ffxiv-tc-port/CriticalCommonLib) | [Critical-Impact](https://github.com/Critical-Impact/CriticalCommonLib) | 物品／容器／僱員資料的快取與查詢層 | `InventoryTools` |
 | [**AllaganLib**](https://github.com/ffxiv-tc-port/AllaganLib) | [Critical-Impact](https://github.com/Critical-Impact/AllaganLib) | Allagan Tools 的共用套件：遊戲資料表封裝、NPC／商店／道具來源快取、表單與表格元件、Universalis 查價 | `CriticalCommonLib`、`InventoryTools` |
-| [**LLib**](https://github.com/ffxiv-tc-port/LLib) | [alydevs](https://github.com/alydevs/LLib) | Dalamud 插件共用輔助（設定視窗、ImGui 小元件） | `Gearsetter` |
 | [**KamiLib**](https://github.com/ffxiv-tc-port/KamiLib) | [MidoriKami](https://github.com/MidoriKami/KamiLib) | 角色設定、指令與選擇清單視窗等共用元件 | `DailyDuty`、`Mappy`、`SortaKinda` |
 | [**NightmareUI**](https://github.com/ffxiv-tc-port/NightmareUI) | [NightmareXIV](https://github.com/NightmareXIV/NightmareUI) | ImGui 介面元件（含支援台服的世界選單） | `AutoRetainer`、`Lifestream`、`Splatoon`、`TextAdvance` |
 | [**NightmareUI.OtterGuiWrapper**](https://github.com/ffxiv-tc-port/NightmareUI.OtterGuiWrapper) | [NightmareXIV](https://github.com/NightmareXIV/NightmareUI.OtterGuiWrapper) | NightmareUI 的 OtterGui 清單轉接層 | `AutoRetainer`、`Lifestream` |
