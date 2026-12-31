@@ -86,6 +86,7 @@ SOURCE_REPOS = {
     "LazyLoot": "ffxiv-tc-port/LazyLoot",
     "MiniMappingway": "ffxiv-tc-port/MiniMappingway",
     "NecroLens": "ffxiv-tc-port/NecroLens",
+    "DeepDungeonLens": "ffxiv-tc-port/DeepDungeonLens",
     "NotificationMaster": "ffxiv-tc-port/NotificationMaster",
     "PalacePal": "ffxiv-tc-port/PalacePal",
     "PixelPerfect": "ffxiv-tc-port/PixelPerfect",
@@ -155,6 +156,8 @@ ICON_PATHS = {
     "CharacterPanelRefined": "CharacterPanelRefined/images/icon.png",
     "HuntHelper": "Images/icon.png",
     "NecroLens": "icon.png",
+    # DeepDungeonLens: repo 內沒有圖示，icons/DeepDungeonLens.png 暫用 NecroLens 的圖；抓不到只 warn、沿用 icons/ 舊檔。
+    "DeepDungeonLens": "icon.png",
     "NotificationMaster": "NotificationMaster/images/icon.png",
     "PalacePal": "Assets/palacepal_icon.png",
     "PixelPerfect": "images/icon.png",
