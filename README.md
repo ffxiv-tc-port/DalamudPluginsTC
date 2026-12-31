@@ -63,7 +63,6 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | 插件 | 上游 | 說明 |
 |------|------|------|
 | [**Hunt Helper**](https://github.com/ffxiv-tc-port/HuntHelper) | [img02](https://github.com/img02/HuntHelper) | 狩獵雷達地圖與重生點、狩獵列車記錄（可匯出匯入）、聊天與語音通知，以及 S 階級觸發計數器。 |
-| [**Sonar**](https://github.com/ffxiv-tc-port/SonarPlugin) | [FFXIV-Sonar](https://github.com/FFXIV-Sonar/SonarDistrib) | 偵測並提醒危險標的與 F.A.T.E.；打開「連線 Sonar 伺服器」（預設關）後可與其他 Sonar 使用者互相分享回報。 |
 | [**Eureka Helper**](https://github.com/ffxiv-tc-port/EurekaHelper) | [KangasZ](https://github.com/KangasZ/EurekaHelper) | 禁地優雷卡的 NM 追蹤器、天氣時間與鬧鐘、聖靈與尋寶輔助，也支援新月島的魔法甕尋寶。 |
 | [**Logogram Helper**](https://github.com/ffxiv-tc-port/LogogramHelper) | [apetih](https://github.com/apetih/LogogramHelper) | 開啟優雷卡文理融合器時，列出各文理技能的配方與可合成數量，並可一鍵填入文理碎晶。 |
 | [**NecroLens**](https://github.com/ffxiv-tc-port/NecroLens) | [Jukkales](https://github.com/Jukkales/NecroLens) | 深層迷宮 ESP 透視：顯示怪物的感知範圍與朝向，以及寶箱、陷阱、傳送裝置等物件。 |

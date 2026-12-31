@@ -91,7 +91,6 @@ SOURCE_REPOS = {
     "PixelPerfect": "ffxiv-tc-port/PixelPerfect",
     "PriceInsight": "ffxiv-tc-port/PriceInsight",
     "QoLBar": "ffxiv-tc-port/QoLBar",
-    "SonarPlugin": "ffxiv-tc-port/SonarPlugin",
     "AvantGarde": "ffxiv-tc-port/AvantGarde",
     "Dynamis": "ffxiv-tc-port/Dynamis",
     # Dynamis 的 release.yml 一個 tag 出兩個插件（Dynamis 與內含 PowerShell 的變體），共用同一顆 release；
@@ -170,8 +169,6 @@ ICON_PATHS = {
     "LazyLoot": "images/icon.png",
     "QoLBar": "images/icon.png",
     "MiniMappingway": "images/icon.png",
-    # SonarPlugin: no local icon asset upstream (only an external CDN IconUrl);
-    # icons/SonarPlugin.png is manually sourced from assets.ffxivsonar.com/dalamud/logo.png.
     # SkipCutscene: upstream never shipped a plugin icon at all; sourced a
     # thematically-fitting placeholder (FFXIV's "Sprint" action icon) via
     # v2.xivapi.com/api/asset (same technique as LatihasChocobo's icon).
