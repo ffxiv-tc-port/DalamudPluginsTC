@@ -3,7 +3,7 @@
     "Author": "Ottermandias",
     "Name": "Accountant",
     "InternalName": "Accountant",
-    "AssemblyVersion": "7.30.0.11",
+    "AssemblyVersion": "7.30.0.12",
     "Description": "記錄多名角色的僱員、飛空艇、潛水艇、乙太轉輪與作物計時器，\n以及其他各種雜項任務進度。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Accountant",
@@ -36,10 +36,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Accountant.png",
     "Punchline": "角色任務計時器。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Accountant-v7.30.0.11/Accountant.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Accountant-v7.30.0.11/Accountant.zip",
-    "Changelog": "- 公會資料讀取失敗時，若設定資料夾本身無法存取會讓插件載入失敗的問題修正",
-    "LastUpdate": 1797420579,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Accountant-v7.30.0.12/Accountant.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Accountant-v7.30.0.12/Accountant.zip",
+    "Changelog": "- 計時資料改用安全寫檔：存檔途中斷電或當機，不會再留下壞掉的資料檔",
+    "LastUpdate": 1798749032,
     "CategoryTags": [
       "Inventory"
     ]
@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.80",
+    "AssemblyVersion": "7.30.0.81",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.80/Artisan.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.80/Artisan.zip",
-    "Changelog": "- 修正：製作清單裡不能簡易製作的配方會被自動勾上簡易製作，做出來不衝品質也沒地方取消\n- 清單項目勾了簡易製作但還不能簡易製作時，聊天欄會說明這次只做進展、不衝品質，以及怎麼取消\n- 修正：使用 SirenCraft 時，製作清單的剩餘時間會少算\n- 修正：製作清單超過 16 種配方時，使用 SirenCraft 每次估時間都會卡住畫面\n- 修正：使用傳喚鈴等忙碌狀態下，製作清單不再硬換職業而整張中止，會等忙碌結束再接著做\n- 內部整理：更新 Raphael 求解器，補上兩項求解修正（現有配方的求解結果不變）",
-    "LastUpdate": 1798734150
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.81/Artisan.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.81/Artisan.zip",
+    "Changelog": "- 修正：必須滿品質的配方，有些用「堅信」剛好做得完，Raphael 求解器卻說無解",
+    "LastUpdate": 1798749070
   },
   {
     "Author": "Herculezz",
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.181",
+    "AssemblyVersion": "7.30.0.182",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.181/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.181/BossModReborn.zip",
-    "Changelog": "- 自動深層迷宮：陷阱與寶藏資料可由 DeepDungeonLens 提供，沒有它時照舊改問 PalacePal",
-    "LastUpdate": 1798738781,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.182/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.182/BossModReborn.zip",
+    "Changelog": "- 自動深層迷宮：新增「去路整個在怪的範圍內時：把牠引到範圍外打」，傳送裝置已開則改為等空檔（預設關）\n- 自動深層迷宮：已經走進還沒發現你的怪的範圍時，會先退到範圍外再重新規劃路線（新選項，預設開）\n- 修正剛進入深層迷宮的瞬間，AI 提示會有一幀整批沒算出來的問題",
+    "LastUpdate": 1798749091,
     "CategoryTags": [
       "Jobs"
     ]
@@ -817,7 +817,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "DeepDungeonLens",
     "InternalName": "DeepDungeonLens",
-    "AssemblyVersion": "7.30.0.3",
+    "AssemblyVersion": "7.30.0.4",
     "Description": "深層迷宮顯示插件，整合 NecroLens（疊加層、資訊面板、開箱）、MonsterDex（怪物資訊、樓層指南）與 PalacePal（陷阱與寶藏位置；社群資料只下載、不上傳）。怪物資料內建，不在執行期下載。\n舊插件還裝著時，對應的功能會自動停用、不會重複顯示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/DeepDungeonLens",
@@ -846,10 +846,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeepDungeonLens.png",
     "Punchline": "深層迷宮透視：怪物仇恨範圍、寶箱、陷阱、怪物資訊一次看。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.3/DeepDungeonLens.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.3/DeepDungeonLens.zip",
-    "Changelog": "- 修正 PalacePal 設定匯入失敗：主設定、顯示細項、我方確認點改成各自匯入，一個讀不懂不影響其他",
-    "LastUpdate": 1798738678
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.4/DeepDungeonLens.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.4/DeepDungeonLens.zip",
+    "Changelog": "- 減少不在深層迷宮時的記憶體用量（原本每一幀都會多配置一小塊）",
+    "LastUpdate": 1798749014
   },
   {
     "Author": "NightmareXIV",
