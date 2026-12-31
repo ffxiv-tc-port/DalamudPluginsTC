@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.180",
+    "AssemblyVersion": "7.30.0.181",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.180/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.180/BossModReborn.zip",
-    "Changelog": "- 修正亞歷山大第一王防毒系統 X：死刑目標倒地時 AI 提示可能出錯\n- 修正被連線小怪追趕時雷達與提示可能整場消失的問題；首領模組因繪製錯誤停用時會在聊天欄提示\n- 天之御柱 80 層：首領的閃雷連鎖範圍改照連線順序顯示，連線讀不到時維持原本的推算順序",
-    "LastUpdate": 1798734217,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.181/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.181/BossModReborn.zip",
+    "Changelog": "- 自動深層迷宮：陷阱與寶藏資料可由 DeepDungeonLens 提供，沒有它時照舊改問 PalacePal",
+    "LastUpdate": 1798738781,
     "CategoryTags": [
       "Jobs"
     ]
@@ -817,7 +817,7 @@
     "Author": "ffxiv-tc-port",
     "Name": "DeepDungeonLens",
     "InternalName": "DeepDungeonLens",
-    "AssemblyVersion": "7.30.0.2",
+    "AssemblyVersion": "7.30.0.3",
     "Description": "深層迷宮顯示插件，整合 NecroLens（疊加層、資訊面板、開箱）、MonsterDex（怪物資訊、樓層指南）與 PalacePal（陷阱與寶藏位置；社群資料只下載、不上傳）。怪物資料內建，不在執行期下載。\n舊插件還裝著時，對應的功能會自動停用、不會重複顯示。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/DeepDungeonLens",
@@ -846,10 +846,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/DeepDungeonLens.png",
     "Punchline": "深層迷宮透視：怪物仇恨範圍、寶箱、陷阱、怪物資訊一次看。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.2/DeepDungeonLens.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.2/DeepDungeonLens.zip",
-    "Changelog": "- 新增探索統計與每層用時紀錄，主視窗加上「剩餘／預估還需」：統計只存在本機、不上傳",
-    "LastUpdate": 1798714481
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.3/DeepDungeonLens.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/DeepDungeonLens-v7.30.0.3/DeepDungeonLens.zip",
+    "Changelog": "- 修正 PalacePal 設定匯入失敗：主設定、顯示細項、我方確認點改成各自匯入，一個讀不懂不影響其他",
+    "LastUpdate": 1798738678
   },
   {
     "Author": "NightmareXIV",
@@ -1266,7 +1266,7 @@
     "Author": "Team Wrath",
     "Name": "Wrath Combo",
     "InternalName": "WrathCombo",
-    "AssemblyVersion": "7.30.0.83",
+    "AssemblyVersion": "7.30.0.84",
     "Description": "把連擊與互斥技能整合到單一按鍵的職業循環插件，PvE、PvP 皆可用。\n- 多數職業提供單鍵循環，也可逐項自訂要整合哪些技能\n- 自動循環：依設定自動執行輸出與治療循環；治療職業與赤魔道士等可自動復活倒地的隊友\n- 搭配 BossModReborn：依模組預告打斷或眩暈危險讀條、在死刑與全體傷害前開減傷，要求停手的機制期間暫停出招\n- 搭配 DailyDuty：怪物通緝令自動開打指定的目標可在戰鬥外直接出手\n- 可作為 AutoDuty 的戰鬥循環\n- 指令 /wrath 開啟主視窗，/wrath auto 切換自動循環\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/WrathCombo",
@@ -1293,12 +1293,12 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/WrathCombo.png",
-    "Changelog": "- 技能目標重導：定時清除過期目標時每份只記一行診斷，不再累積節流紀錄\n- PvP：快速淨化每次判斷要不要淨化時不再配置記憶體\n- 技能目標重導：治療與減傷技能每次重新登記改按的目標時不再配置記憶體\n- 白魔道士：單體主循環開著時，快捷列每一格判斷替換技能不再每次配置記憶體",
+    "Changelog": "- 敵人能不能被暈眩、加重的資料可由 DeepDungeonLens 提供，沒有它時照舊改問 MonsterDex",
     "Punchline": "把連擊與互斥技能整合到單一按鍵，並可自動循環。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.83/WrathCombo.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.83/WrathCombo.zip",
-    "LastUpdate": 1798346843,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.84/WrathCombo.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/WrathCombo-v7.30.0.84/WrathCombo.zip",
+    "LastUpdate": 1798738714,
     "CategoryTags": [
       "Jobs"
     ]
