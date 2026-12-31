@@ -48,7 +48,7 @@
     "Author": "Taurenkey (Puni.sh)",
     "Name": "Artisan",
     "InternalName": "Artisan",
-    "AssemblyVersion": "7.30.0.79",
+    "AssemblyVersion": "7.30.0.80",
     "Description": "製作輔助插件：依巨集或內建解算器自動按製作技能，並能成批製作。輸入 /artisan 開啟。\n\n- 自動製作：標準與專家配方解算器、Raphael 最佳解、自訂巨集，附模擬器可先試算\n- 製作清單：依序製作多項配方，可從僱員補貨、自動修理、精製魔晶石，也能從 Teamcraft 匯入\n- 搜尋配方：依名稱、職業、等級、星級等條件篩選，填想要幾個成品，勾選多筆一次加入清單\n- 耐力模式：重複製作同一配方，製作之間自動補食物與藥品\n- 清單「開工前」檢查：作業精度、加工精度、素材與背包格位夠不夠\n- 缺的素材可一鍵交給 GatherBuddy Reborn 採集，或依世界列出採購清單（只顯示、不代買）\n- 公會工坊的專案可轉成製作清單\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Artisan",
@@ -72,10 +72,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Artisan.png",
     "Punchline": "自動執行製作技能，支援製作清單與耐力模式。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.79/Artisan.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.79/Artisan.zip",
-    "Changelog": "- SirenCraft（實驗）設定新增子選項「指定為 Raphael 的配方也改用 SirenCraft」：預設關，只在自動使用 SirenCraft 開啟時可用\n- 解算器設定新增「配方支援時自動使用 SirenCraft（實驗）」：預設關，開啟後沒指定解算器的配方優先用 SirenCraft\n- 新增實驗解算器「SirenCraft（實驗）」：預設不選，只有在配方設定的解算器下拉手動指定才會用\n- 收錄 SirenCraft 製作求解器原始碼與權重檔（MIT，授權聲明一併附上）",
-    "LastUpdate": 1798693045
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.80/Artisan.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Artisan-v7.30.0.80/Artisan.zip",
+    "Changelog": "- 修正：製作清單裡不能簡易製作的配方會被自動勾上簡易製作，做出來不衝品質也沒地方取消\n- 清單項目勾了簡易製作但還不能簡易製作時，聊天欄會說明這次只做進展、不衝品質，以及怎麼取消\n- 修正：使用 SirenCraft 時，製作清單的剩餘時間會少算\n- 修正：製作清單超過 16 種配方時，使用 SirenCraft 每次估時間都會卡住畫面\n- 修正：使用傳喚鈴等忙碌狀態下，製作清單不再硬換職業而整張中止，會等忙碌結束再接著做\n- 內部整理：更新 Raphael 求解器，補上兩項求解修正（現有配方的求解結果不變）",
+    "LastUpdate": 1798734150
   },
   {
     "Author": "Herculezz",
@@ -253,7 +253,7 @@
     "Author": "The Combat Reborn Team",
     "Name": "Bossmod Reborn",
     "InternalName": "BossModReborn",
-    "AssemblyVersion": "7.30.0.179",
+    "AssemblyVersion": "7.30.0.180",
     "Description": "戰鬥機制輔助插件：在雷達上畫出場地、敵人與即將到來的危險區，並提示機制怎麼處理。\n- 雷達與機制提示：依首領模組畫出各種 AOE、站位與解法；沒有專屬模組的討伐殲滅戰、大型任務與迷宮挑戰，也會畫出場地與照讀條猜出的危險區。\n- AI 移動與閃避：依安全區自動走位、閃避與選目標。預設在插件載入時開啟，你可以在 AI 設定關閉，或按住暫停鍵（預設 Alt）暫時自己走位；不建議與陌生玩家同隊時使用。\n- 自動循環與減傷：內建循環預設與冷卻計劃器；也可以只用「預測減傷」在全體傷害與死刑之前先開減傷，和其他循環插件並行。\n- 深層迷宮與寶物庫：小地圖、自動走到傳送點與寶箱、迴避已知陷阱，寶物庫的獎勵怪優先打。\n- 給其他插件的介面：提供傷害預告、停手時機、打斷目標與位移落點安全等查詢，可搭配 WrathCombo、AutoDuty 等插件。\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/BossmodReborn",
@@ -280,10 +280,10 @@
     ],
     "Punchline": "畫出副本機制的危險區與解法提示，並可由 AI 自動閃避",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.179/BossModReborn.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.179/BossModReborn.zip",
-    "Changelog": "- 自動深層迷宮：「也不主動開打內建名單裡的敵人」加上正統優雷卡 91～98 層的正統無人機（只在身上沒有能喝的藥時）\n- 自動深層迷宮：補上幾個 30 碼以上、躲得掉的大範圍招式（死者宮殿吸蝕、天之御柱 4 招、正統優雷卡 3 招）",
-    "LastUpdate": 1798714570,
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.180/BossModReborn.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/BossModReborn-v7.30.0.180/BossModReborn.zip",
+    "Changelog": "- 修正亞歷山大第一王防毒系統 X：死刑目標倒地時 AI 提示可能出錯\n- 修正被連線小怪追趕時雷達與提示可能整場消失的問題；首領模組因繪製錯誤停用時會在聊天欄提示\n- 天之御柱 80 層：首領的閃雷連鎖範圍改照連線順序顯示，連線讀不到時維持原本的推算順序",
+    "LastUpdate": 1798734217,
     "CategoryTags": [
       "Jobs"
     ]
@@ -1448,7 +1448,7 @@
     "Author": "liza, qstxiv, & various contributors",
     "Name": "Questionable",
     "InternalName": "Questionable",
-    "AssemblyVersion": "7.30.0.36",
+    "AssemblyVersion": "7.30.0.37",
     "Description": "自動跑任務的插件：按下開始後依序導航到任務目標，處理對話、互動與戰鬥，隨時可停止。\n- 支援主線與支線任務、部分友好部族任務與採集類任務\n- 需搭配 vnavmesh、Lifestream、TextAdvance，以及一款戰鬥插件（BossModReborn 等）\n- 友好部族日常：一次排多個任務時先做最近的目標，排入的任務全部交完就停下\n- 自動接續（預設關）：沒有任務可做時繼續等下一個任務\n- 走到需要手動處理的步驟會停下並提示，可搭配 NotificationMaster 跳系統通知、TataruPraise 出聲提醒\n- 指令 /qst 開啟任務視窗，/qst start、/qst stop 開始與停止\n\n【相容性】台服艦隊版：只搭配 ffxiv-tc-port 發行的 Dalamud 測試；請勿與其他插件庫的同名插件混用（版號與設定結構不同）。詳見插件庫說明。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/ffxiv-tc-port/Questionable",
@@ -1472,10 +1472,10 @@
     "IconUrl": "https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/icons/Questionable.png",
     "Punchline": "自動導航並完成主線、支線等任務。",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.36/Questionable.zip",
-    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.36/Questionable.zip",
-    "Changelog": "- 對話框：問句比對樣板改為共用，不再每開一次對話框就重建一次，減少記憶體配置",
-    "LastUpdate": 1798225861
+    "DownloadLinkInstall": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.37/Questionable.zip",
+    "DownloadLinkUpdate": "https://github.com/ffxiv-tc-port/DalamudPluginsTC/releases/download/Questionable-v7.30.0.37/Questionable.zip",
+    "Changelog": "- 路線：Yok Huy 友好部族每日任務 5363 的交談對象高度修正，不再因找不到路線而停住（7.35 開放後適用）",
+    "LastUpdate": 1798734227
   },
   {
     "Author": "NightmareXIV",
