@@ -65,10 +65,7 @@ https://raw.githubusercontent.com/ffxiv-tc-port/DalamudPluginsTC/main/repo.json
 | [**Hunt Helper**](https://github.com/ffxiv-tc-port/HuntHelper) | [img02](https://github.com/img02/HuntHelper) | 狩獵雷達地圖與重生點、狩獵列車記錄（可匯出匯入）、聊天與語音通知，以及 S 階級觸發計數器。 |
 | [**Eureka Helper**](https://github.com/ffxiv-tc-port/EurekaHelper) | [KangasZ](https://github.com/KangasZ/EurekaHelper) | 禁地優雷卡的 NM 追蹤器、天氣時間與鬧鐘、聖靈與尋寶輔助，也支援新月島的魔法甕尋寶。 |
 | [**Logogram Helper**](https://github.com/ffxiv-tc-port/LogogramHelper) | [apetih](https://github.com/apetih/LogogramHelper) | 開啟優雷卡文理融合器時，列出各文理技能的配方與可合成數量，並可一鍵填入文理碎晶。 |
-| [**NecroLens**](https://github.com/ffxiv-tc-port/NecroLens) | [Jukkales](https://github.com/Jukkales/NecroLens) | 深層迷宮 ESP 透視：顯示怪物的感知範圍與朝向，以及寶箱、陷阱、傳送裝置等物件。 |
-| [**DeepDungeonLens**](https://github.com/ffxiv-tc-port/DeepDungeonLens) | 本艦隊自製（整合 NecroLens、MonsterDex 的功能） | 深層迷宮整合插件：怪物仇恨範圍、巡邏方向、寶箱、陷阱疊加層與怪物資訊、樓層指南，可匯入 NecroLens／MonsterDex 設定。 |
-| [**MonsterDex**](https://github.com/ffxiv-tc-port/MonsterDex) | [wolfcomp](https://github.com/wolfcomp/MonsterDex) | 深層迷宮魔物圖鑑：即時顯示魔物的仇恨類型、威脅程度、狀態弱點與重要機制概覽。原名 DeepDungeonDex。 |
-| [**Palace Pal**](https://github.com/ffxiv-tc-port/PalacePal) | [PunishXIV](https://github.com/PunishXIV/PalacePal) | 在死者宮殿、天之御柱、正統優雷卡標示可能的陷阱與受詛咒藏寶箱位置，社群資料只下載不上傳。需搭配 Splatoon。 |
+| [**DeepDungeonLens**](https://github.com/ffxiv-tc-port/DeepDungeonLens) | 本艦隊自製（整合 NecroLens、MonsterDex、Palace Pal 的功能，三者已退役） | 深層迷宮整合插件：怪物仇恨範圍、巡邏方向、寶箱、陷阱與寶藏位置、深宮地圖、怪物資訊與樓層指南，可匯入舊三個插件的設定。 |
 | [**HoardFarm**](https://github.com/ffxiv-tc-port/HoardFarm) | [Jukkales](https://github.com/Jukkales/HoardFarm) | 在天之御柱自動反覆挖埋藏的寶藏（手動開始、預設關閉、可急停）。需搭配 vnavmesh。 |
 | [**BOCCHI**](https://github.com/ffxiv-tc-port/BOCCHI) | [OhKannaDuh](https://github.com/OhKannaDuh/BOCCHI) | 蜃景幻界新月島輔助：F.A.T.E.／緊急遭遇戰面板與提醒、寶箱與幸運胡蘿蔔雷達，以及手動開始、可急停的島上自動化。 |
 

@@ -85,10 +85,8 @@ SOURCE_REPOS = {
     "HuntHelper": "ffxiv-tc-port/HuntHelper",
     "LazyLoot": "ffxiv-tc-port/LazyLoot",
     "MiniMappingway": "ffxiv-tc-port/MiniMappingway",
-    "NecroLens": "ffxiv-tc-port/NecroLens",
     "DeepDungeonLens": "ffxiv-tc-port/DeepDungeonLens",
     "NotificationMaster": "ffxiv-tc-port/NotificationMaster",
-    "PalacePal": "ffxiv-tc-port/PalacePal",
     "PixelPerfect": "ffxiv-tc-port/PixelPerfect",
     "PriceInsight": "ffxiv-tc-port/PriceInsight",
     "QoLBar": "ffxiv-tc-port/QoLBar",
@@ -107,9 +105,6 @@ SOURCE_REPOS = {
     "IINACT": "ffxiv-tc-port/IINACT",
     "TCToolbox": "ffxiv-tc-port/TCToolbox",
     "WondrousTailsSolver": "ffxiv-tc-port/EzWondrousTails",
-    # repo 名是 MonsterDex，出貨的 InternalName 是 DeepDungeonDex（上游自己就這樣分），
-    # 與 EzWondrousTails／WondrousTailsSolver 同形。
-    "DeepDungeonDex": "ffxiv-tc-port/MonsterDex",
     "Mappy": "ffxiv-tc-port/Mappy",
     "SortaKinda": "ffxiv-tc-port/SortaKinda",
     "EnemyListDebuffs": "ffxiv-tc-port/EnemyListDebuffs",
@@ -155,11 +150,9 @@ ICON_PATHS = {
     "ItemVendorLocation": "Images/icon.png",
     "CharacterPanelRefined": "CharacterPanelRefined/images/icon.png",
     "HuntHelper": "Images/icon.png",
-    "NecroLens": "icon.png",
-    # DeepDungeonLens: repo 內沒有圖示，icons/DeepDungeonLens.png 暫用 NecroLens 的圖；抓不到只 warn、沿用 icons/ 舊檔。
+    # DeepDungeonLens: repo 內沒有圖示，icons/DeepDungeonLens.png 沿用已退役 NecroLens 的圖；抓不到只 warn、沿用 icons/ 舊檔。
     "DeepDungeonLens": "icon.png",
     "NotificationMaster": "NotificationMaster/images/icon.png",
-    "PalacePal": "Assets/palacepal_icon.png",
     "PixelPerfect": "images/icon.png",
     "PriceInsight": "images/icon.png",
     "AvantGarde": "Images/icon.png",
@@ -188,7 +181,6 @@ ICON_PATHS = {
     # the actual upstream icon at github.com/qstxiv/icons/raw/main/Questionable.png
     # (converted RGB->RGBA to avoid the broken-icon-question-mark bug).
     "WondrousTailsSolver": "res/icon.png",
-    "DeepDungeonDex": "DeepDungeonDex/icon.png",
     "EnemyListDebuffs": "images/icon.png",
     "PeepingTom": "icon.png",
     "BigPlayerDebuffs": "images/icon.png",
